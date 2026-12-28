@@ -1,0 +1,9 @@
+{
+	"name": "AI names",
+	"description": { "short": "Suggests names for a character", "full": "Adds a button to the AI block of the character sheet: describe the character in a few words and choose from eight names. Needs the AI extension and one AI mod (on this phone, Gemini or OpenRouter)." },
+	"title": "Names",
+	"who": "Who is it?",
+	"whoHint": "a smuggler from the harbour",
+	"setting": "World or style",
+	"settingHint": "dark fantasy, Slavic names"
+}

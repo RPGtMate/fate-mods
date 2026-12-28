@@ -1,0 +1,45 @@
+{
+	"appVersion": ">=2.0.0",
+	"author": {
+		"github": "RPGtMate",
+		"name": "RPGtMate"
+	},
+	"capabilities": [
+		"sheetComponents"
+	],
+	"config": {
+		"groups": [],
+		"options": [
+			{
+				"default": 8,
+				"id": "max-level",
+				"limits": {
+					"min": 3,
+					"max": 10,
+					"step": 1
+				},
+				"name": "t.config.max-level.name",
+				"tooltip": "t.config.max-level.tooltip",
+				"type": "number"
+			}
+		]
+	},
+	"description": {
+		"full": "t.description.full",
+		"short": "t.description.short"
+	},
+	"entry": "bundle.mjs",
+	"id": "rpgtmate@approaches",
+	"languages": [
+		"en",
+		"ru"
+	],
+	"loadPriority": 100,
+	"name": "t.name",
+	"sdk": "^3.0.0",
+	"tags": [
+		"character-sheet",
+		"fate-accelerated"
+	],
+	"version": "1.0.0"
+}

@@ -1,0 +1,3913 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T19:35:53.792Z",
+  "blocklist": {},
+  "mods": [
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 200,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai"
+      ],
+      "version": "1.0.1",
+      "latestVersion": "1.0.1",
+      "publishedAt": "2026-12-28T19:35:47.357Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai/1.0.1/bundle.mjs",
+          "sha256": "d18ead942a26eab9ae082c0aede61a930d84f33604107c51e80d6fe9ecbb34e4",
+          "size": 43774
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai/1.0.1/manifest.json",
+          "sha256": "b6a2ab37d5f0e49027c68cf2532f8e8331d0a7cdb672264e44d477496a82a688",
+          "size": 398
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai/1.0.1/translations/en.json",
+          "sha256": "4fd7476235fc84555c03d27010fb6c0cee9e4f84ab8c4460674bd55e6fe14496",
+          "size": 1915
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai/1.0.1/translations/ru.json",
+          "sha256": "e11ac655542f83646e03fc729448e4766faf98c3f6b283fff50be69e60a99d3f",
+          "size": 3255
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai/1.0.1/README.md",
+          "sha256": "983febf854daef408281761cd3edc7cf69132d9abe75e386490e3eec853b5b93",
+          "size": 1935
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai/1.0.1/CHANGELOG.md",
+          "sha256": "c336098c62e640bef26eebc5804f1023ef8186559f3d05403256829acb170bfe",
+          "size": 152
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai/1.0.1/README.md",
+      "versions": [
+        "1.0.1"
+      ],
+      "releases": {
+        "1.0.1": {
+          "version": "1.0.1",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai/1.0.1/CHANGELOG.md",
+              "sha256": "c336098c62e640bef26eebc5804f1023ef8186559f3d05403256829acb170bfe",
+              "size": 152
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai/1.0.1/README.md",
+              "sha256": "983febf854daef408281761cd3edc7cf69132d9abe75e386490e3eec853b5b93",
+              "size": 1935
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai/1.0.1/bundle.mjs",
+              "sha256": "d18ead942a26eab9ae082c0aede61a930d84f33604107c51e80d6fe9ecbb34e4",
+              "size": 43774
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai/1.0.1/manifest.json",
+              "sha256": "b6a2ab37d5f0e49027c68cf2532f8e8331d0a7cdb672264e44d477496a82a688",
+              "size": 398
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai/1.0.1/translations/en.json",
+              "sha256": "4fd7476235fc84555c03d27010fb6c0cee9e4f84ab8c4460674bd55e6fe14496",
+              "size": 1915
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai/1.0.1/translations/ru.json",
+              "sha256": "e11ac655542f83646e03fc729448e4766faf98c3f6b283fff50be69e60a99d3f",
+              "size": 3255
+            }
+          }
+        }
+      },
+      "kind": "extension",
+      "strings": {
+        "en": {
+          "name": "AI",
+          "short": "Lets other mods use an AI: on this phone or online",
+          "full": "Adds AI support to the app: one place to choose which AI answers, and a small block on the character sheet with everything that AI mods can do. On its own it does nothing. Install one mod for the AI itself (on this phone, Gemini or OpenRouter) and the mods for what it should help with. Everything it writes is a suggestion that you accept, correct or ignore."
+        },
+        "ru": {
+          "name": "ИИ",
+          "short": "Позволяет другим дополнениям работать с ИИ на телефоне или онлайн",
+          "full": "Добавляет поддержку ИИ в приложение: единый выбор ИИ и блок на листе персонажа со всеми функциями дополнений с ИИ. Само по себе это дополнение ничего не делает. Установите одно дополнение для самого ИИ («ИИ на телефоне», Gemini или OpenRouter) и дополнения для нужных задач. Любой ответ — лишь предложение: вы можете принять его, исправить или пропустить."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@multiplayer",
+      "languages": [
+        "ar",
+        "be",
+        "bn",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fr",
+        "he",
+        "hi",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "zh"
+      ],
+      "loadPriority": 100,
+      "name": "t.tabGame",
+      "sdk": "^3.1.0",
+      "tags": [
+        "multiplayer"
+      ],
+      "version": "2.0.0",
+      "latestVersion": "2.0.0",
+      "publishedAt": "2026-12-28T19:35:47.877Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/bundle.mjs",
+          "sha256": "54f78f8da922c7adc52ca85ccb7c5ad5af075366243daccbbe72041009015fcf",
+          "size": 115302
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/manifest.json",
+          "sha256": "1bd5d9afb70c8c7d7776bb4d087bd8639cdc778a8c1bf50948530f77d32352a6",
+          "size": 643
+        },
+        "translations/ar.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ar.json",
+          "sha256": "7a23491cc6f8d5a7b3a9704762380177f85eef27e05371b23e9151dc5a372fca",
+          "size": 7162
+        },
+        "translations/be.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/be.json",
+          "sha256": "a0d3878090ae735f5b27839be9db6e9658bf39be308b9e08067aa7a4e1e45c51",
+          "size": 7756
+        },
+        "translations/bn.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/bn.json",
+          "sha256": "64646dd6ac4fa57167131fff807623d3483adf2cefe4534b621c087858a3feb8",
+          "size": 9313
+        },
+        "translations/cs.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/cs.json",
+          "sha256": "0e3747731d24f642ad89b1d8985818047baf71054e090f155724db081461d77b",
+          "size": 5505
+        },
+        "translations/da.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/da.json",
+          "sha256": "8ca757a887ae580bcd05e51cf635c50edd21d0d0de0cab6b641617e75c4f3515",
+          "size": 5742
+        },
+        "translations/de.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/de.json",
+          "sha256": "2b407ffa8cb4f91f34792b6c11c7f748a540263b2e4ee1bb16691e7394955a2b",
+          "size": 5827
+        },
+        "translations/el.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/el.json",
+          "sha256": "899ab75d8a2d5b181c8e7e06f802543e36bb14d124d508f946e4c0019a2d03ce",
+          "size": 8548
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/en.json",
+          "sha256": "abf52e2e98452c7d070f4b1b7d89e4733e5a911a524df1e0bed40059ba7b037d",
+          "size": 5273
+        },
+        "translations/es.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/es.json",
+          "sha256": "6fef0cfe7613b7a3575f4a77d64c20c16805d2dff8eefef64b66e5ccece0d11e",
+          "size": 5894
+        },
+        "translations/fa.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fa.json",
+          "sha256": "1d38cd8f31aff0cf798500fbbf7893ec1e2c0fcbd5e5968752ca8f40161fe21e",
+          "size": 7656
+        },
+        "translations/fi.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fi.json",
+          "sha256": "44a3c8d4cc9d56548498ff7715fd4f359ccccbdcfbd48d047d3fc7688903f28a",
+          "size": 5824
+        },
+        "translations/fr.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fr.json",
+          "sha256": "61754a61e37e2a4d170ac2f5a0ed86c3f7b2d343694710ce7a3250ac9e91c13f",
+          "size": 6039
+        },
+        "translations/he.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/he.json",
+          "sha256": "08e7d2c8c379bd4ef4538a9318a6a4bb42591c1e1c1a5ad7e95bfcce400cb4b9",
+          "size": 6984
+        },
+        "translations/hi.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/hi.json",
+          "sha256": "c14fedd9639438428402761a2058338ce38c67b01b106221887b906b8de95a23",
+          "size": 9409
+        },
+        "translations/id.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/id.json",
+          "sha256": "30773b7906d5402830098e94ed794e72ffa1a860cd4fd10f236b6ea9f28ec06d",
+          "size": 5633
+        },
+        "translations/it.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/it.json",
+          "sha256": "3961b5bb9026c2ec331197b78a78ec7c87c5b7242f2f7a292e563122591e22e0",
+          "size": 5869
+        },
+        "translations/ja.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ja.json",
+          "sha256": "f6216b53e50ba78975152e7c407bc70ad9fc43bc553a1349834f59223ccc954f",
+          "size": 6788
+        },
+        "translations/ko.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ko.json",
+          "sha256": "bd54e299c8a6c61287c81d622220a5c167e056287626624e60c8053724e6dcb3",
+          "size": 6253
+        },
+        "translations/nl.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/nl.json",
+          "sha256": "811804bfeef51816812764f2717cbe4bd084c38960b06f7048051aa8a67bca37",
+          "size": 5800
+        },
+        "translations/no.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/no.json",
+          "sha256": "146ad833e5b67032ba54e1514fa1d1882ac55d15e9c962564c959b372ecb9394",
+          "size": 5627
+        },
+        "translations/pl.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pl.json",
+          "sha256": "af3299b16101a91275798fdaeb5d57b25d1e43a10abb5e7f74ec05ad99cd0b33",
+          "size": 5541
+        },
+        "translations/pt.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pt.json",
+          "sha256": "faabcca08e169194039d1fc9c5d8fa13feb3106272ff3e90c9260e0190acc90a",
+          "size": 5703
+        },
+        "translations/ro.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ro.json",
+          "sha256": "136e32ff7a57b647aaa99f5dc7d75276b3b17b512a55b9885fad7e5364ea74c1",
+          "size": 5845
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ru.json",
+          "sha256": "f965f24653f4b295dd4961d6d7377c02282bdefe5fdc6db0c80c25455a058f11",
+          "size": 7981
+        },
+        "translations/sv.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sv.json",
+          "sha256": "f3584c8d2add14596e2d216fa68e5de80030cd44c7c6dd0feb914368e476f98b",
+          "size": 5601
+        },
+        "translations/sw.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sw.json",
+          "sha256": "536363b1fb0f0e5e6c6fd3e9be84eed309d1b183f25f7613f4ab1fe239440003",
+          "size": 5591
+        },
+        "translations/th.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/th.json",
+          "sha256": "2615a0b48e9f2c3bced3be409c04b40b3507e92789d50b6a47945d2c16b1a0c0",
+          "size": 9423
+        },
+        "translations/tr.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/tr.json",
+          "sha256": "f61fd4c205b918959c13e8208a19a2889fa37628386a7495287a8fd71abcb822",
+          "size": 5640
+        },
+        "translations/uk.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/uk.json",
+          "sha256": "c2ffb058d494dd6681104470a03ffbf213e49e47403e8de2220e29ce29a4536d",
+          "size": 7789
+        },
+        "translations/zh.json": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/zh.json",
+          "sha256": "5c5e5c8cf1fcf48ab9acd3f9638f9381ad776a126733a6121b1e103cb02861e0",
+          "size": 5427
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/README.md",
+          "sha256": "d91e6df82ee47e29669b8c014c11106ead40c550843bf77bac18fb935c9884f1",
+          "size": 1195
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@multiplayer/2.0.0/CHANGELOG.md",
+          "sha256": "b05b98d30d1362f2bddc1fad7f9ae0f2026022ce5df64b8b02768c7bdb1ffe3b",
+          "size": 118
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@multiplayer/2.0.0/README.md",
+      "versions": [
+        "2.0.0"
+      ],
+      "releases": {
+        "2.0.0": {
+          "version": "2.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/CHANGELOG.md",
+              "sha256": "b05b98d30d1362f2bddc1fad7f9ae0f2026022ce5df64b8b02768c7bdb1ffe3b",
+              "size": 118
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/README.md",
+              "sha256": "d91e6df82ee47e29669b8c014c11106ead40c550843bf77bac18fb935c9884f1",
+              "size": 1195
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/bundle.mjs",
+              "sha256": "54f78f8da922c7adc52ca85ccb7c5ad5af075366243daccbbe72041009015fcf",
+              "size": 115302
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/manifest.json",
+              "sha256": "1bd5d9afb70c8c7d7776bb4d087bd8639cdc778a8c1bf50948530f77d32352a6",
+              "size": 643
+            },
+            "translations/ar.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ar.json",
+              "sha256": "7a23491cc6f8d5a7b3a9704762380177f85eef27e05371b23e9151dc5a372fca",
+              "size": 7162
+            },
+            "translations/be.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/be.json",
+              "sha256": "a0d3878090ae735f5b27839be9db6e9658bf39be308b9e08067aa7a4e1e45c51",
+              "size": 7756
+            },
+            "translations/bn.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/bn.json",
+              "sha256": "64646dd6ac4fa57167131fff807623d3483adf2cefe4534b621c087858a3feb8",
+              "size": 9313
+            },
+            "translations/cs.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/cs.json",
+              "sha256": "0e3747731d24f642ad89b1d8985818047baf71054e090f155724db081461d77b",
+              "size": 5505
+            },
+            "translations/da.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/da.json",
+              "sha256": "8ca757a887ae580bcd05e51cf635c50edd21d0d0de0cab6b641617e75c4f3515",
+              "size": 5742
+            },
+            "translations/de.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/de.json",
+              "sha256": "2b407ffa8cb4f91f34792b6c11c7f748a540263b2e4ee1bb16691e7394955a2b",
+              "size": 5827
+            },
+            "translations/el.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/el.json",
+              "sha256": "899ab75d8a2d5b181c8e7e06f802543e36bb14d124d508f946e4c0019a2d03ce",
+              "size": 8548
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/en.json",
+              "sha256": "abf52e2e98452c7d070f4b1b7d89e4733e5a911a524df1e0bed40059ba7b037d",
+              "size": 5273
+            },
+            "translations/es.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/es.json",
+              "sha256": "6fef0cfe7613b7a3575f4a77d64c20c16805d2dff8eefef64b66e5ccece0d11e",
+              "size": 5894
+            },
+            "translations/fa.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fa.json",
+              "sha256": "1d38cd8f31aff0cf798500fbbf7893ec1e2c0fcbd5e5968752ca8f40161fe21e",
+              "size": 7656
+            },
+            "translations/fi.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fi.json",
+              "sha256": "44a3c8d4cc9d56548498ff7715fd4f359ccccbdcfbd48d047d3fc7688903f28a",
+              "size": 5824
+            },
+            "translations/fr.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fr.json",
+              "sha256": "61754a61e37e2a4d170ac2f5a0ed86c3f7b2d343694710ce7a3250ac9e91c13f",
+              "size": 6039
+            },
+            "translations/he.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/he.json",
+              "sha256": "08e7d2c8c379bd4ef4538a9318a6a4bb42591c1e1c1a5ad7e95bfcce400cb4b9",
+              "size": 6984
+            },
+            "translations/hi.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/hi.json",
+              "sha256": "c14fedd9639438428402761a2058338ce38c67b01b106221887b906b8de95a23",
+              "size": 9409
+            },
+            "translations/id.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/id.json",
+              "sha256": "30773b7906d5402830098e94ed794e72ffa1a860cd4fd10f236b6ea9f28ec06d",
+              "size": 5633
+            },
+            "translations/it.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/it.json",
+              "sha256": "3961b5bb9026c2ec331197b78a78ec7c87c5b7242f2f7a292e563122591e22e0",
+              "size": 5869
+            },
+            "translations/ja.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ja.json",
+              "sha256": "f6216b53e50ba78975152e7c407bc70ad9fc43bc553a1349834f59223ccc954f",
+              "size": 6788
+            },
+            "translations/ko.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ko.json",
+              "sha256": "bd54e299c8a6c61287c81d622220a5c167e056287626624e60c8053724e6dcb3",
+              "size": 6253
+            },
+            "translations/nl.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/nl.json",
+              "sha256": "811804bfeef51816812764f2717cbe4bd084c38960b06f7048051aa8a67bca37",
+              "size": 5800
+            },
+            "translations/no.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/no.json",
+              "sha256": "146ad833e5b67032ba54e1514fa1d1882ac55d15e9c962564c959b372ecb9394",
+              "size": 5627
+            },
+            "translations/pl.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pl.json",
+              "sha256": "af3299b16101a91275798fdaeb5d57b25d1e43a10abb5e7f74ec05ad99cd0b33",
+              "size": 5541
+            },
+            "translations/pt.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pt.json",
+              "sha256": "faabcca08e169194039d1fc9c5d8fa13feb3106272ff3e90c9260e0190acc90a",
+              "size": 5703
+            },
+            "translations/ro.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ro.json",
+              "sha256": "136e32ff7a57b647aaa99f5dc7d75276b3b17b512a55b9885fad7e5364ea74c1",
+              "size": 5845
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ru.json",
+              "sha256": "f965f24653f4b295dd4961d6d7377c02282bdefe5fdc6db0c80c25455a058f11",
+              "size": 7981
+            },
+            "translations/sv.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sv.json",
+              "sha256": "f3584c8d2add14596e2d216fa68e5de80030cd44c7c6dd0feb914368e476f98b",
+              "size": 5601
+            },
+            "translations/sw.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sw.json",
+              "sha256": "536363b1fb0f0e5e6c6fd3e9be84eed309d1b183f25f7613f4ab1fe239440003",
+              "size": 5591
+            },
+            "translations/th.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/th.json",
+              "sha256": "2615a0b48e9f2c3bced3be409c04b40b3507e92789d50b6a47945d2c16b1a0c0",
+              "size": 9423
+            },
+            "translations/tr.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/tr.json",
+              "sha256": "f61fd4c205b918959c13e8208a19a2889fa37628386a7495287a8fd71abcb822",
+              "size": 5640
+            },
+            "translations/uk.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/uk.json",
+              "sha256": "c2ffb058d494dd6681104470a03ffbf213e49e47403e8de2220e29ce29a4536d",
+              "size": 7789
+            },
+            "translations/zh.json": {
+              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/zh.json",
+              "sha256": "5c5e5c8cf1fcf48ab9acd3f9638f9381ad776a126733a6121b1e103cb02861e0",
+              "size": 5427
+            }
+          }
+        }
+      },
+      "kind": "extension",
+      "strings": {
+        "ar": {
+          "name": "اللعبة",
+          "short": "يمكن لعب Fate حول طاولة واحدة بالهواتف، أو بشكل فردي. بلا خادم أو إنترنت أو حسابات.",
+          "full": "يمكن لعب Fate حول طاولة واحدة بالهواتف، أو بشكل فردي. بلا خادم أو إنترنت أو حسابات."
+        },
+        "be": {
+          "name": "Гульня",
+          "short": "Гуляйце ў Fate за адным сталом з тэлефонамі ці ў адзіночку. Без сервера, інтэрнэту і акаўнтаў.",
+          "full": "Гуляйце ў Fate за адным сталом з тэлефонамі ці ў адзіночку. Без сервера, інтэрнэту і акаўнтаў."
+        },
+        "bn": {
+          "name": "গেম",
+          "short": "ফোন নিয়ে একই টেবিলে বা একাই Fate খেলুন। সার্ভার, ইন্টারনেট বা অ্যাকাউন্ট লাগে না।",
+          "full": "ফোন নিয়ে একই টেবিলে বা একাই Fate খেলুন। সার্ভার, ইন্টারনেট বা অ্যাকাউন্ট লাগে না।"
+        },
+        "cs": {
+          "name": "Hra",
+          "short": "Hraj Fate u jednoho stolu s telefony, nebo sólo. Bez serveru, internetu a účtů.",
+          "full": "Hraj Fate u jednoho stolu s telefony, nebo sólo. Bez serveru, internetu a účtů."
+        },
+        "da": {
+          "name": "Spil",
+          "short": "Spil Fate med telefoner rundt om samme bord eller på egen hånd. Uden server, internet eller konti.",
+          "full": "Spil Fate med telefoner rundt om samme bord eller på egen hånd. Uden server, internet eller konti."
+        },
+        "de": {
+          "name": "Spiel",
+          "short": "Spiele Fate mit Handys gemeinsam an einem Tisch oder allein. Ohne Server, Internet oder Konten.",
+          "full": "Spiele Fate mit Handys gemeinsam an einem Tisch oder allein. Ohne Server, Internet oder Konten."
+        },
+        "el": {
+          "name": "Παιχνίδι",
+          "short": "Παίξε Fate με κινητά γύρω από το ίδιο τραπέζι ή σόλο. Χωρίς διακομιστή, ίντερνετ ή λογαριασμούς.",
+          "full": "Παίξε Fate με κινητά γύρω από το ίδιο τραπέζι ή σόλο. Χωρίς διακομιστή, ίντερνετ ή λογαριασμούς."
+        },
+        "en": {
+          "name": "Game",
+          "short": "Play Fate at one table with phones, or alone. No server, no internet, no accounts.",
+          "full": "Play Fate at one table with phones, or alone. No server, no internet, no accounts."
+        },
+        "es": {
+          "name": "Partida",
+          "short": "Juega a Fate con móviles alrededor de una mesa o por tu cuenta. Sin servidor, internet ni cuentas.",
+          "full": "Juega a Fate con móviles alrededor de una mesa o por tu cuenta. Sin servidor, internet ni cuentas."
+        },
+        "fa": {
+          "name": "بازی",
+          "short": "Fate را با گوشی‌ها دور یک میز یا به‌تنهایی بازی کنید. بدون سرور، اینترنت یا حساب کاربری.",
+          "full": "Fate را با گوشی‌ها دور یک میز یا به‌تنهایی بازی کنید. بدون سرور، اینترنت یا حساب کاربری."
+        },
+        "fi": {
+          "name": "Peli",
+          "short": "Pelaa Fate-peliä puhelimilla saman pöydän ääressä tai yksin. Ei palvelinta, nettiä eikä käyttäjätilejä.",
+          "full": "Pelaa Fate-peliä puhelimilla saman pöydän ääressä tai yksin. Ei palvelinta, nettiä eikä käyttäjätilejä."
+        },
+        "fr": {
+          "name": "Partie",
+          "short": "Jouez à Fate autour d’une table avec vos téléphones, ou en solo. Sans serveur, sans Internet, sans compte.",
+          "full": "Jouez à Fate autour d’une table avec vos téléphones, ou en solo. Sans serveur, sans Internet, sans compte."
+        },
+        "he": {
+          "name": "משחק",
+          "short": "לשחק ב־Fate סביב שולחן אחד עם טלפונים, או לבד. בלי שרת, בלי אינטרנט, בלי חשבונות.",
+          "full": "לשחק ב־Fate סביב שולחן אחד עם טלפונים, או לבד. בלי שרת, בלי אינטרנט, בלי חשבונות."
+        },
+        "hi": {
+          "name": "खेल",
+          "short": "फ़ोन से Fate खेलें—एक ही मेज़ पर साथ मिलकर या सोलो। सर्वर, इंटरनेट या खाते की ज़रूरत नहीं।",
+          "full": "फ़ोन से Fate खेलें—एक ही मेज़ पर साथ मिलकर या सोलो। सर्वर, इंटरनेट या खाते की ज़रूरत नहीं।"
+        },
+        "id": {
+          "name": "Permainan",
+          "short": "Main Fate bareng di satu meja pakai ponsel, atau sendirian. Tanpa server, internet, atau akun.",
+          "full": "Main Fate bareng di satu meja pakai ponsel, atau sendirian. Tanpa server, internet, atau akun."
+        },
+        "it": {
+          "name": "Partita",
+          "short": "Gioca a Fate allo stesso tavolo con i telefoni, o in solitaria. Senza server, internet o account.",
+          "full": "Gioca a Fate allo stesso tavolo con i telefoni, o in solitaria. Senza server, internet o account."
+        },
+        "ja": {
+          "name": "ゲーム",
+          "short": "スマホを持ち寄って同じ卓で、または一人でFateを遊ぼう。サーバーもネットもアカウントも不要。",
+          "full": "スマホを持ち寄って同じ卓で、または一人でFateを遊ぼう。サーバーもネットもアカウントも不要。"
+        },
+        "ko": {
+          "name": "게임",
+          "short": "휴대폰으로 한 테이블에 모여, 또는 혼자 Fate를 즐기세요. 서버도, 인터넷도, 계정도 필요 없어요.",
+          "full": "휴대폰으로 한 테이블에 모여, 또는 혼자 Fate를 즐기세요. 서버도, 인터넷도, 계정도 필요 없어요."
+        },
+        "nl": {
+          "name": "Spel",
+          "short": "Speel Fate samen aan tafel met je telefoon, of in je eentje. Geen server, internet of accounts nodig.",
+          "full": "Speel Fate samen aan tafel met je telefoon, of in je eentje. Geen server, internet of accounts nodig."
+        },
+        "no": {
+          "name": "Spill",
+          "short": "Spill Fate sammen rundt bordet med mobilen, eller alene. Uten server, internett eller kontoer.",
+          "full": "Spill Fate sammen rundt bordet med mobilen, eller alene. Uten server, internett eller kontoer."
+        },
+        "pl": {
+          "name": "Gra",
+          "short": "Graj w Fate na telefonie, razem przy stole albo solo. Bez serwera, internetu i kont.",
+          "full": "Graj w Fate na telefonie, razem przy stole albo solo. Bez serwera, internetu i kont."
+        },
+        "pt": {
+          "name": "Mesa",
+          "short": "Jogue Fate com celulares na mesma mesa ou a sós. Sem servidor, internet ou contas.",
+          "full": "Jogue Fate com celulares na mesma mesa ou a sós. Sem servidor, internet ou contas."
+        },
+        "ro": {
+          "name": "Joc",
+          "short": "Joacă Fate cu telefoanele la aceeași masă sau pe cont propriu. Fără server, internet sau conturi.",
+          "full": "Joacă Fate cu telefoanele la aceeași masă sau pe cont propriu. Fără server, internet sau conturi."
+        },
+        "ru": {
+          "name": "Игра",
+          "short": "Играйте в Fate на телефоне — за общим столом или в одиночку. Без сервера, интернета и аккаунтов.",
+          "full": "Играйте в Fate на телефоне — за общим столом или в одиночку. Без сервера, интернета и аккаунтов."
+        },
+        "sv": {
+          "name": "Spel",
+          "short": "Spela Fate med mobiler runt samma bord eller på egen hand. Ingen server, inget internet, inga konton.",
+          "full": "Spela Fate med mobiler runt samma bord eller på egen hand. Ingen server, inget internet, inga konton."
+        },
+        "sw": {
+          "name": "Mchezo",
+          "short": "Cheza Fate kwa simu mkiwa pamoja mezani, au peke yako. Bila seva, intaneti wala akaunti.",
+          "full": "Cheza Fate kwa simu mkiwa pamoja mezani, au peke yako. Bila seva, intaneti wala akaunti."
+        },
+        "th": {
+          "name": "เกม",
+          "short": "เล่น Fate รอบโต๊ะด้วยมือถือ หรือเล่นคนเดียวก็ได้ ไม่ต้องใช้เซิร์ฟเวอร์ อินเทอร์เน็ต หรือบัญชีผู้ใช้",
+          "full": "เล่น Fate รอบโต๊ะด้วยมือถือ หรือเล่นคนเดียวก็ได้ ไม่ต้องใช้เซิร์ฟเวอร์ อินเทอร์เน็ต หรือบัญชีผู้ใช้"
+        },
+        "tr": {
+          "name": "Oyun",
+          "short": "Aynı masada telefonlarla ya da tek başına Fate oyna. Sunucu, internet veya hesap gerekmez.",
+          "full": "Aynı masada telefonlarla ya da tek başına Fate oyna. Sunucu, internet veya hesap gerekmez."
+        },
+        "uk": {
+          "name": "Гра",
+          "short": "Грайте у Fate за одним столом із телефонами або наодинці. Без сервера, інтернету й облікових записів.",
+          "full": "Грайте у Fate за одним столом із телефонами або наодинці. Без сервера, інтернету й облікових записів."
+        },
+        "zh": {
+          "name": "游戏",
+          "short": "围坐一桌，用手机玩 Fate，也能单人游玩。无需服务器、互联网或账号。",
+          "full": "围坐一桌，用手机玩 Fate，也能单人游玩。无需服务器、互联网或账号。"
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "sheetComponents"
+      ],
+      "config": {
+        "groups": [],
+        "options": []
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@accelerated",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 1100,
+      "name": "t.name",
+      "sdk": "^3.0.0",
+      "tags": [
+        "rules",
+        "fate-accelerated"
+      ],
+      "version": "1.0.0",
+      "incompatibleWith": [
+        "rpgtmate@condensed"
+      ],
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:48.166Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@accelerated/1.0.0/bundle.mjs",
+          "sha256": "28ad3052afba46ad43228f80b2287fa77530544e1381bb471cf0c486baade492",
+          "size": 771
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@accelerated/1.0.0/manifest.json",
+          "sha256": "b34714a6f988ddb5fee31ca0a47d32c1bb8ea8791875e560d99dbdd8eb5cbf37",
+          "size": 538
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@accelerated/1.0.0/translations/en.json",
+          "sha256": "80fd803403cd16fb5f7835c20beba5a836a1339cefdeb2d3dba7e501b27621f7",
+          "size": 332
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@accelerated/1.0.0/translations/ru.json",
+          "sha256": "3ef231b1a44c43176c96e9f947aa429f96c8ed394343d4d9e3c47d541cada9b6",
+          "size": 577
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@accelerated/1.0.0/README.md",
+          "sha256": "7b3af728021adbecc4e5c837cbb7e5ad698e6808a2341e12bc5215fce8f6533c",
+          "size": 708
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@accelerated/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@accelerated/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.0.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@accelerated/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@accelerated/1.0.0/README.md",
+              "sha256": "7b3af728021adbecc4e5c837cbb7e5ad698e6808a2341e12bc5215fce8f6533c",
+              "size": 708
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@accelerated/1.0.0/bundle.mjs",
+              "sha256": "28ad3052afba46ad43228f80b2287fa77530544e1381bb471cf0c486baade492",
+              "size": 771
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@accelerated/1.0.0/manifest.json",
+              "sha256": "b34714a6f988ddb5fee31ca0a47d32c1bb8ea8791875e560d99dbdd8eb5cbf37",
+              "size": 538
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@accelerated/1.0.0/translations/en.json",
+              "sha256": "80fd803403cd16fb5f7835c20beba5a836a1339cefdeb2d3dba7e501b27621f7",
+              "size": 332
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@accelerated/1.0.0/translations/ru.json",
+              "sha256": "3ef231b1a44c43176c96e9f947aa429f96c8ed394343d4d9e3c47d541cada9b6",
+              "size": 577
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "Fate Accelerated",
+          "short": "One stress track with boxes 1, 2 and 3",
+          "full": "Sets the sheet up for Fate Accelerated: one stress track with three boxes worth 1, 2 and 3. Add the Approaches mod to use approaches in place of skills. When this mod is removed, the usual stress boxes come back."
+        },
+        "ru": {
+          "name": "Fate Accelerated",
+          "short": "Одна шкала стресса с ячейками на 1, 2 и 3 пункта",
+          "full": "Настраивает лист персонажа для Fate Accelerated: одна шкала стресса с тремя ячейками на 1, 2 и 3 пункта. Добавьте мод «Подходы», чтобы использовать подходы вместо навыков. После удаления этого мода обычные ячейки стресса восстановятся."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-aspects",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai",
+        "aspects"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:48.503Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-aspects/1.0.0/bundle.mjs",
+          "sha256": "1c224f242f5b2a36551124f64a8c6112351d5790ac0c86e74a2717cef3c6567d",
+          "size": 25307
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-aspects/1.0.0/manifest.json",
+          "sha256": "04e3a7dd7bf31f7136fd9cfd46ef8d3c3af5bc1d516ece05295a41a09332cd65",
+          "size": 468
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/en.json",
+          "sha256": "8bc18cfec31ab0cdb97b4cade6cdaf9a8ad58974f16852e2229c8d55a7780e0a",
+          "size": 631
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/ru.json",
+          "sha256": "c760c5dbaeeeb49ee74b6106bab41f2674c5b0edf5cb7dca88e315162e316a37",
+          "size": 1002
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-aspects/1.0.0/README.md",
+          "sha256": "35392cf5bd8ea2ec6156a080b612aae8348d65a3aefa41e905aca27bbbf99ab7",
+          "size": 618
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-aspects/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-aspects/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-aspects/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-aspects/1.0.0/README.md",
+              "sha256": "35392cf5bd8ea2ec6156a080b612aae8348d65a3aefa41e905aca27bbbf99ab7",
+              "size": 618
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-aspects/1.0.0/bundle.mjs",
+              "sha256": "1c224f242f5b2a36551124f64a8c6112351d5790ac0c86e74a2717cef3c6567d",
+              "size": 25307
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-aspects/1.0.0/manifest.json",
+              "sha256": "04e3a7dd7bf31f7136fd9cfd46ef8d3c3af5bc1d516ece05295a41a09332cd65",
+              "size": 468
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/en.json",
+              "sha256": "8bc18cfec31ab0cdb97b4cade6cdaf9a8ad58974f16852e2229c8d55a7780e0a",
+              "size": 631
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/ru.json",
+              "sha256": "c760c5dbaeeeb49ee74b6106bab41f2674c5b0edf5cb7dca88e315162e316a37",
+              "size": 1002
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI aspects",
+          "short": "Suggests a high concept, a trouble or other aspects",
+          "full": "Adds a button to the AI block of the character sheet: choose the kind of aspect, give an idea if you have one, and get five suggestions that fit the character. You can correct each one before you accept it. Needs the AI extension and one AI mod."
+        },
+        "ru": {
+          "name": "Аспекты с ИИ",
+          "short": "Предлагает концепцию, проблему или другие аспекты",
+          "full": "Добавляет кнопку в блок ИИ на листе персонажа: выберите тип аспекта, опишите свою идею, если она есть, и получите пять подходящих персонажу вариантов. Каждый можно исправить, прежде чем принять. Нужны дополнение «ИИ» и дополнение для выбранного ИИ."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0",
+        "rpgtmate@community-library": "^1.2.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-character",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai",
+        "aspects",
+        "stunts"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:48.846Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-character/1.0.0/bundle.mjs",
+          "sha256": "f480412af8094fe50c1259c4c1689c63d439baad47501aeead847cb252d6ca6a",
+          "size": 28234
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-character/1.0.0/manifest.json",
+          "sha256": "a77ffee1a479b4f2ec7f0a15854e7a4f5606f86ea6205b34862cd72ad3d27d1d",
+          "size": 524
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-character/1.0.0/translations/en.json",
+          "sha256": "b88f62f9252eb3f7ca15327f611434c4810a9e76d6d5cfb899409f8509e951aa",
+          "size": 1103
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-character/1.0.0/translations/ru.json",
+          "sha256": "ca33bc31cd9cf452eca46655f04c68f5b484a53b5922fb21e0a17599ae8fc5bf",
+          "size": 1757
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-character/1.0.0/README.md",
+          "sha256": "07f743eb8894e3ca92ca54e8dc3b98dbb8837a0f93728034548afffed8b7954a",
+          "size": 842
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-character/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-character/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-character/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-character/1.0.0/README.md",
+              "sha256": "07f743eb8894e3ca92ca54e8dc3b98dbb8837a0f93728034548afffed8b7954a",
+              "size": 842
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-character/1.0.0/bundle.mjs",
+              "sha256": "f480412af8094fe50c1259c4c1689c63d439baad47501aeead847cb252d6ca6a",
+              "size": 28234
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-character/1.0.0/manifest.json",
+              "sha256": "a77ffee1a479b4f2ec7f0a15854e7a4f5606f86ea6205b34862cd72ad3d27d1d",
+              "size": 524
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-character/1.0.0/translations/en.json",
+              "sha256": "b88f62f9252eb3f7ca15327f611434c4810a9e76d6d5cfb899409f8509e951aa",
+              "size": 1103
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-character/1.0.0/translations/ru.json",
+              "sha256": "ca33bc31cd9cf452eca46655f04c68f5b484a53b5922fb21e0a17599ae8fc5bf",
+              "size": 1757
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI character",
+          "short": "Puts a whole character together from the community library",
+          "full": "Adds a button to the AI block of the character sheet: describe who you want to play, and the AI picks aspects, stunts and the best skills or approaches. It only chooses from the ready texts of the community library, and the ranks are the ones from the rules. You accept each part on its own. Needs the AI extension, one AI mod and the community library."
+        },
+        "ru": {
+          "name": "Персонаж с ИИ",
+          "short": "Собирает персонажа целиком из материалов библиотеки сообщества",
+          "full": "Добавляет кнопку в блок ИИ на листе персонажа: опишите, кем хотите играть, и ИИ подберёт аспекты, трюки и наиболее подходящие навыки или подходы. Он выбирает только готовые тексты из библиотеки сообщества, а значения навыков и подходов берёт из правил. Вы принимаете каждую часть отдельно. Нужны дополнение «ИИ», дополнение для выбранного ИИ и библиотека сообщества."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-gemini",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 150,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:49.205Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-gemini/1.0.0/bundle.mjs",
+          "sha256": "c0d11bf9cca8d10994e2ed5286fa72178f715ef54aaf5a56a5729c517fe658c1",
+          "size": 9075
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-gemini/1.0.0/manifest.json",
+          "sha256": "576140ddc59faff2981e8d0cee890939123fa312c021c864256c82c4dd1ccceb",
+          "size": 454
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-gemini/1.0.0/translations/en.json",
+          "sha256": "d225444b836246aacdd3a1702e540106d318cef54e7cc64b2475bde741bd38a6",
+          "size": 735
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-gemini/1.0.0/translations/ru.json",
+          "sha256": "484f2fd44a40743b4ffe1b93b9b574641b06147b0c768043c1bed8408cb8acd0",
+          "size": 1271
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-gemini/1.0.0/README.md",
+          "sha256": "57df2818e1851a7fde1ab999090519e4b20aedce462e80f88bc87c8a247a466a",
+          "size": 793
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-gemini/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-gemini/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-gemini/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-gemini/1.0.0/README.md",
+              "sha256": "57df2818e1851a7fde1ab999090519e4b20aedce462e80f88bc87c8a247a466a",
+              "size": 793
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-gemini/1.0.0/bundle.mjs",
+              "sha256": "c0d11bf9cca8d10994e2ed5286fa72178f715ef54aaf5a56a5729c517fe658c1",
+              "size": 9075
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-gemini/1.0.0/manifest.json",
+              "sha256": "576140ddc59faff2981e8d0cee890939123fa312c021c864256c82c4dd1ccceb",
+              "size": 454
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-gemini/1.0.0/translations/en.json",
+              "sha256": "d225444b836246aacdd3a1702e540106d318cef54e7cc64b2475bde741bd38a6",
+              "size": 735
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-gemini/1.0.0/translations/ru.json",
+              "sha256": "484f2fd44a40743b4ffe1b93b9b574641b06147b0c768043c1bed8408cb8acd0",
+              "size": 1271
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI: Gemini",
+          "short": "Google Gemini for the AI mods, with your own key",
+          "full": "Lets the AI mods use Google Gemini over the internet. You need your own key from Google; there is a free tier. The key stays on this device. What an AI mod asks about, such as your character's aspects, is sent to Google."
+        },
+        "ru": {
+          "name": "ИИ: Gemini",
+          "short": "Google Gemini для дополнений с ИИ — с вашим ключом",
+          "full": "Позволяет дополнениям с ИИ работать через Google Gemini по интернету. Нужен ваш ключ Google; есть бесплатный тариф. Ключ хранится только на этом устройстве. Запросы дополнений и нужные для них данные, например аспекты персонажа, отправляются в Google."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0",
+        "rpgtmate@multiplayer": "^2.0.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-gm",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai",
+        "multiplayer"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:49.569Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-gm/1.0.0/bundle.mjs",
+          "sha256": "83b1f9c5360a1858a6f39602a016d6cf8148c9f8df9550b5f5d2202966c1e206",
+          "size": 29822
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-gm/1.0.0/manifest.json",
+          "sha256": "832abe6b5e30259b3d7d5add7aa7d9a63ba85d74608b8f18738ed62bd6e655dc",
+          "size": 503
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-gm/1.0.0/translations/en.json",
+          "sha256": "66dc7a9ac15bd348fb466d77e4055b5a73e5bec25913f3447768c8453b7033fd",
+          "size": 824
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-gm/1.0.0/translations/ru.json",
+          "sha256": "1b4e860d61967ded7eab692c2b2c95e8319b87871d2c69f23ce9f57c38be76ec",
+          "size": 1370
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-gm/1.0.0/README.md",
+          "sha256": "8e716c77678dfd65a769fa14ed7ab2e3f7a425e584b3446f5b910aa6a4942f48",
+          "size": 847
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-gm/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-gm/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-gm/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-gm/1.0.0/README.md",
+              "sha256": "8e716c77678dfd65a769fa14ed7ab2e3f7a425e584b3446f5b910aa6a4942f48",
+              "size": 847
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-gm/1.0.0/bundle.mjs",
+              "sha256": "83b1f9c5360a1858a6f39602a016d6cf8148c9f8df9550b5f5d2202966c1e206",
+              "size": 29822
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-gm/1.0.0/manifest.json",
+              "sha256": "832abe6b5e30259b3d7d5add7aa7d9a63ba85d74608b8f18738ed62bd6e655dc",
+              "size": 503
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-gm/1.0.0/translations/en.json",
+              "sha256": "66dc7a9ac15bd348fb466d77e4055b5a73e5bec25913f3447768c8453b7033fd",
+              "size": 824
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-gm/1.0.0/translations/ru.json",
+              "sha256": "1b4e860d61967ded7eab692c2b2c95e8319b87871d2c69f23ce9f57c38be76ec",
+              "size": 1370
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI for the GM",
+          "short": "A recap of the game and quick NPCs",
+          "full": "Adds two buttons for the game master to the multiplayer game: a recap made from the in-game chat, and non-player characters with a name, aspects and manners. Whispers and hidden rolls are never used. The strength of an NPC follows the rules, not the AI. Needs the AI extension, one AI mod and the multiplayer mod."
+        },
+        "ru": {
+          "name": "ИИ для ведущего",
+          "short": "Краткий пересказ игры и быстрое создание NPC",
+          "full": "Добавляет две кнопки для ведущего в совместной игре: пересказ событий по чату игры и создание персонажей ведущего с именем, аспектами и манерой поведения. Личные сообщения и скрытые броски никогда не используются. Сила NPC определяется правилами, а не ИИ. Нужны дополнение «ИИ», дополнение для выбранного ИИ и дополнение для совместной игры."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-names",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:49.911Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-names/1.0.0/bundle.mjs",
+          "sha256": "f9f65039389c46d8bd53363f24b89e93cfac64889e678a10b31cb51fe752c167",
+          "size": 24267
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-names/1.0.0/manifest.json",
+          "sha256": "494cf0735f5d2752edf67c15a88b5fa6882f4b825e8aaa85973a8e982f1d73f9",
+          "size": 453
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-names/1.0.0/translations/en.json",
+          "sha256": "366aa6b700a10295a50c0d4c1d8bb3b658e7d1279f541ee7078572dad59ed22c",
+          "size": 456
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-names/1.0.0/translations/ru.json",
+          "sha256": "94332b7066d3abdde41d7e5ea2ae60744ae7aa80ece531f904da4da6069d5fa1",
+          "size": 723
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-names/1.0.0/README.md",
+          "sha256": "60a90664051c0b82a68bca33524e3741a5369d3807206177210eb68485048bc2",
+          "size": 557
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-names/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-names/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-names/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-names/1.0.0/README.md",
+              "sha256": "60a90664051c0b82a68bca33524e3741a5369d3807206177210eb68485048bc2",
+              "size": 557
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-names/1.0.0/bundle.mjs",
+              "sha256": "f9f65039389c46d8bd53363f24b89e93cfac64889e678a10b31cb51fe752c167",
+              "size": 24267
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-names/1.0.0/manifest.json",
+              "sha256": "494cf0735f5d2752edf67c15a88b5fa6882f4b825e8aaa85973a8e982f1d73f9",
+              "size": 453
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-names/1.0.0/translations/en.json",
+              "sha256": "366aa6b700a10295a50c0d4c1d8bb3b658e7d1279f541ee7078572dad59ed22c",
+              "size": 456
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-names/1.0.0/translations/ru.json",
+              "sha256": "94332b7066d3abdde41d7e5ea2ae60744ae7aa80ece531f904da4da6069d5fa1",
+              "size": 723
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI names",
+          "short": "Suggests names for a character",
+          "full": "Adds a button to the AI block of the character sheet: describe the character in a few words and choose from eight names. Needs the AI extension and one AI mod (on this phone, Gemini or OpenRouter)."
+        },
+        "ru": {
+          "name": "Имена с ИИ",
+          "short": "Предлагает имена для персонажа",
+          "full": "Добавляет кнопку в блок ИИ на листе персонажа: кратко опишите персонажа и выберите имя из восьми вариантов. Нужны дополнение «ИИ» и дополнение для выбранного ИИ («ИИ на телефоне», Gemini или OpenRouter)."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-openrouter",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 150,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:50.332Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-openrouter/1.0.0/bundle.mjs",
+          "sha256": "ddffcbff9b434e3427dee577da23231478805f8e84c339bc0eda2c8e3bb643a2",
+          "size": 11858
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-openrouter/1.0.0/manifest.json",
+          "sha256": "a781a7fdce1b7fe870c4fec92fc07cbaa48056e8bf2746aa9cec106f0931adff",
+          "size": 458
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-openrouter/1.0.0/translations/en.json",
+          "sha256": "c7c7b2c13cbd145a8868dad379e370f84996a4892b4f460bfa0bcaf0a3254284",
+          "size": 1139
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-openrouter/1.0.0/translations/ru.json",
+          "sha256": "b10dd4c74ea5d147d186d291e9761df9913504f37dc9513e4aaa71121eb73e36",
+          "size": 2018
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-openrouter/1.0.0/README.md",
+          "sha256": "2b793e6e507db35633a3f3c7a19c38ac0829889542a58f7bdfb551112e578d10",
+          "size": 939
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-openrouter/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-openrouter/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-openrouter/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-openrouter/1.0.0/README.md",
+              "sha256": "2b793e6e507db35633a3f3c7a19c38ac0829889542a58f7bdfb551112e578d10",
+              "size": 939
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-openrouter/1.0.0/bundle.mjs",
+              "sha256": "ddffcbff9b434e3427dee577da23231478805f8e84c339bc0eda2c8e3bb643a2",
+              "size": 11858
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-openrouter/1.0.0/manifest.json",
+              "sha256": "a781a7fdce1b7fe870c4fec92fc07cbaa48056e8bf2746aa9cec106f0931adff",
+              "size": 458
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-openrouter/1.0.0/translations/en.json",
+              "sha256": "c7c7b2c13cbd145a8868dad379e370f84996a4892b4f460bfa0bcaf0a3254284",
+              "size": 1139
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-openrouter/1.0.0/translations/ru.json",
+              "sha256": "b10dd4c74ea5d147d186d291e9761df9913504f37dc9513e4aaa71121eb73e36",
+              "size": 2018
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI: OpenRouter",
+          "short": "Hundreds of online models for the AI mods, with your own key",
+          "full": "Lets the AI mods use OpenRouter, one service with hundreds of models from different companies. You need your own key; some models are free. The key stays on this device. What an AI mod asks about, such as your character's aspects, is sent to OpenRouter and to the company that runs the model."
+        },
+        "ru": {
+          "name": "ИИ: OpenRouter",
+          "short": "Сотни онлайн-моделей для дополнений с ИИ — с вашим ключом",
+          "full": "Позволяет дополнениям с ИИ работать через OpenRouter — сервис с сотнями моделей разных компаний. Нужен ваш ключ; некоторые модели бесплатны. Ключ хранится только на этом устройстве. Запросы дополнений и нужные для них данные, например аспекты персонажа, отправляются в OpenRouter и компании, на серверах которой работает модель."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-phone",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 150,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai"
+      ],
+      "version": "1.0.1",
+      "latestVersion": "1.0.1",
+      "publishedAt": "2026-12-28T19:35:50.748Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-phone/1.0.1/bundle.mjs",
+          "sha256": "9b2fcae00f6b046fd37a8aa6d5450837a3e48aab4418ff7558a4783666820aa2",
+          "size": 14578
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-phone/1.0.1/manifest.json",
+          "sha256": "38e4277b52b69b8afc68883e406e5738324ffc84d0b5e285a9516ae81ff72c9a",
+          "size": 453
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-phone/1.0.1/translations/en.json",
+          "sha256": "71d25bd61939d67f6cf2d8b89206d645d2e95273c1428835c13675c69c8993ff",
+          "size": 2141
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-phone/1.0.1/translations/ru.json",
+          "sha256": "66395472b04978048b42d7c63704ba21290221a9ab27b88d4ed4ddcc92e0f969",
+          "size": 3634
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-phone/1.0.1/README.md",
+          "sha256": "ff167073ce670ae0a6d8a81668e3ba863ca8a58301045cb4494a842949907945",
+          "size": 1011
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-phone/1.0.1/CHANGELOG.md",
+          "sha256": "56a45900a333f379ce8382ac51fdb057bf194991dd69b69dabbc3a5019b7a30f",
+          "size": 150
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-phone/1.0.1/README.md",
+      "versions": [
+        "1.0.1"
+      ],
+      "releases": {
+        "1.0.1": {
+          "version": "1.0.1",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-phone/1.0.1/CHANGELOG.md",
+              "sha256": "56a45900a333f379ce8382ac51fdb057bf194991dd69b69dabbc3a5019b7a30f",
+              "size": 150
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-phone/1.0.1/README.md",
+              "sha256": "ff167073ce670ae0a6d8a81668e3ba863ca8a58301045cb4494a842949907945",
+              "size": 1011
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-phone/1.0.1/bundle.mjs",
+              "sha256": "9b2fcae00f6b046fd37a8aa6d5450837a3e48aab4418ff7558a4783666820aa2",
+              "size": 14578
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-phone/1.0.1/manifest.json",
+              "sha256": "38e4277b52b69b8afc68883e406e5738324ffc84d0b5e285a9516ae81ff72c9a",
+              "size": 453
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-phone/1.0.1/translations/en.json",
+              "sha256": "71d25bd61939d67f6cf2d8b89206d645d2e95273c1428835c13675c69c8993ff",
+              "size": 2141
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-phone/1.0.1/translations/ru.json",
+              "sha256": "66395472b04978048b42d7c63704ba21290221a9ab27b88d4ed4ddcc92e0f969",
+              "size": 3634
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI on this phone",
+          "short": "A model on the phone itself for the AI mods: no internet, no account",
+          "full": "Lets the AI mods use a model that runs on the phone itself. It checks the memory and the free space, recommends one of three models and measures how fast it answers. After the download it works without internet, and nothing you write leaves the phone. It needs an Android build of the app that contains the part for models, and a phone with at least 4 GB of memory; 8 GB is better."
+        },
+        "ru": {
+          "name": "ИИ на телефоне",
+          "short": "Модель для дополнений с ИИ прямо на телефоне — без интернета и аккаунта",
+          "full": "Позволяет дополнениям с ИИ использовать модель прямо на телефоне. Проверяет объём оперативной памяти и свободное место, рекомендует одну из трёх моделей и измеряет скорость ответа. После скачивания работает без интернета, а ваши тексты остаются на телефоне. Нужны версия приложения для Android с поддержкой моделей и телефон как минимум с 4 ГБ оперативной памяти, лучше — с 8 ГБ."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "extension"
+      ],
+      "dependencies": {
+        "rpgtmate@ai": "^1.0.0",
+        "rpgtmate@community-library": "^1.2.0"
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@ai-stunts",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.1.0",
+      "tags": [
+        "ai",
+        "stunts"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:51.093Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@ai-stunts/1.0.0/bundle.mjs",
+          "sha256": "886a99051497c357f0b66a51e628e2059951eede9ef9367d12462a84aac4a3c2",
+          "size": 26176
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@ai-stunts/1.0.0/manifest.json",
+          "sha256": "a7e207c1c720027d997a993c442bcfbd8f2947017ac73cddb988427153dcfa29",
+          "size": 508
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@ai-stunts/1.0.0/translations/en.json",
+          "sha256": "233033bfabcd300b6e64ea5b44e5d6c3330bbc222f098328944d13c39e5d6cb8",
+          "size": 863
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@ai-stunts/1.0.0/translations/ru.json",
+          "sha256": "49347fe509e98c6b4cf580589121496dc739e5d28c90ec4779d51e2a2b262a5f",
+          "size": 1387
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@ai-stunts/1.0.0/README.md",
+          "sha256": "509e3d86e497723227d546fdce7e9d72838dfd2b96d694cdcc8f385652c3a23e",
+          "size": 768
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@ai-stunts/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@ai-stunts/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.1.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@ai-stunts/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@ai-stunts/1.0.0/README.md",
+              "sha256": "509e3d86e497723227d546fdce7e9d72838dfd2b96d694cdcc8f385652c3a23e",
+              "size": 768
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@ai-stunts/1.0.0/bundle.mjs",
+              "sha256": "886a99051497c357f0b66a51e628e2059951eede9ef9367d12462a84aac4a3c2",
+              "size": 26176
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@ai-stunts/1.0.0/manifest.json",
+              "sha256": "a7e207c1c720027d997a993c442bcfbd8f2947017ac73cddb988427153dcfa29",
+              "size": 508
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@ai-stunts/1.0.0/translations/en.json",
+              "sha256": "233033bfabcd300b6e64ea5b44e5d6c3330bbc222f098328944d13c39e5d6cb8",
+              "size": 863
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@ai-stunts/1.0.0/translations/ru.json",
+              "sha256": "49347fe509e98c6b4cf580589121496dc739e5d28c90ec4779d51e2a2b262a5f",
+              "size": 1387
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "AI stunts",
+          "short": "Suggests stunts for a skill or an approach",
+          "full": "Adds a button to the AI block of the character sheet: choose a skill or an approach and get three stunts for this character. The AI brings the idea; the bonus is always the one from the rules. Needs the AI extension, one AI mod and the community library."
+        },
+        "ru": {
+          "name": "Трюки с ИИ",
+          "short": "Предлагает трюки для навыка или подхода",
+          "full": "Добавляет кнопку в блок ИИ на листе персонажа: выберите навык или подход и получите три трюка для этого персонажа. ИИ предлагает идеи, а бонусы всегда берутся из правил. Нужны дополнение «ИИ», дополнение для выбранного ИИ и библиотека сообщества."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "sheetComponents"
+      ],
+      "config": {
+        "groups": [],
+        "options": [
+          {
+            "default": 8,
+            "id": "max-level",
+            "limits": {
+              "min": 3,
+              "max": 10,
+              "step": 1
+            },
+            "name": "t.config.max-level.name",
+            "tooltip": "t.config.max-level.tooltip",
+            "type": "number"
+          }
+        ]
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@approaches",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.0.0",
+      "tags": [
+        "character-sheet",
+        "fate-accelerated"
+      ],
+      "version": "1.0.0",
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:51.527Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@approaches/1.0.0/bundle.mjs",
+          "sha256": "1e06fa24c545ee27e5b7391989fcf3bdf74bafc48dbf01ee79a26da92746c3be",
+          "size": 35250
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@approaches/1.0.0/manifest.json",
+          "sha256": "fdd2fb74bcac2a102f0ad0266cbb639ed144c2d01910a99086a679f1943a5092",
+          "size": 724
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@approaches/1.0.0/translations/en.json",
+          "sha256": "6319d60d79297ff2f60a849d7586c2242732b93fab300b8f7e6d19142ededca8",
+          "size": 1699
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@approaches/1.0.0/translations/ru.json",
+          "sha256": "7f7bba9725c5e2f2854cdc2b9acdfc9f2ec6d8cc601ce5246df90e0c7304b558",
+          "size": 2692
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@approaches/1.0.0/README.md",
+          "sha256": "6bf80ebc8f242d98436349ab9b4ab5c51e31b1538b1987ae90d59f8fd0de450a",
+          "size": 1014
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@approaches/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@approaches/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.0.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@approaches/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@approaches/1.0.0/README.md",
+              "sha256": "6bf80ebc8f242d98436349ab9b4ab5c51e31b1538b1987ae90d59f8fd0de450a",
+              "size": 1014
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@approaches/1.0.0/bundle.mjs",
+              "sha256": "1e06fa24c545ee27e5b7391989fcf3bdf74bafc48dbf01ee79a26da92746c3be",
+              "size": 35250
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@approaches/1.0.0/manifest.json",
+              "sha256": "fdd2fb74bcac2a102f0ad0266cbb639ed144c2d01910a99086a679f1943a5092",
+              "size": 724
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@approaches/1.0.0/translations/en.json",
+              "sha256": "6319d60d79297ff2f60a849d7586c2242732b93fab300b8f7e6d19142ededca8",
+              "size": 1699
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@approaches/1.0.0/translations/ru.json",
+              "sha256": "7f7bba9725c5e2f2854cdc2b9acdfc9f2ec6d8cc601ce5246df90e0c7304b558",
+              "size": 2692
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "Approaches",
+          "short": "Six approaches in place of skills, for any Fate rules",
+          "full": "The six approaches with their bonuses: Careful, Clever, Flashy, Forceful, Quick and Sneaky. They come from Fate Accelerated, but also work with Fate Core and Fate Condensed. Turn off the built-in skills if the approaches replace them."
+        },
+        "ru": {
+          "name": "Подходы",
+          "short": "Шесть подходов вместо навыков для любых правил Fate",
+          "full": "Шесть подходов с бонусами: Аккуратный, Умный, Эффектный, Сильный, Проворный и Хитрый. Они взяты из Fate Accelerated, но их можно использовать и с Fate Core, и с Fate Condensed. Если подходы заменяют навыки, отключите встроенные навыки."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "sheetComponents"
+      ],
+      "config": {
+        "groups": [],
+        "options": [
+          {
+            "default": 3,
+            "id": "free-stunts",
+            "limits": {
+              "min": 0,
+              "max": 10,
+              "step": 1
+            },
+            "name": "t.config.free-stunts.name",
+            "tooltip": "t.config.free-stunts.tooltip",
+            "type": "number"
+          }
+        ]
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@community-library",
+      "image": "cover.png",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.0.0",
+      "tags": [
+        "character-sheet",
+        "aspects",
+        "stunts"
+      ],
+      "version": "1.2.1",
+      "latestVersion": "1.2.1",
+      "publishedAt": "2026-12-28T19:35:52.015Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@community-library/1.2.1/bundle.mjs",
+          "sha256": "5f22e54f7392782ed592db759e4b6c6f529d88f2d853ee1c95a1b895a8c17978",
+          "size": 212294
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@community-library/1.2.1/manifest.json",
+          "sha256": "7e0af34c74e15271d78bfe7f7839088246a5d2c7985e9af803a3a1dc58514288",
+          "size": 763
+        },
+        "cover.png": {
+          "url": "mods/rpgtmate@community-library/1.2.1/cover.png",
+          "sha256": "2cd06e905b5dc54d4eee2658ee2821c6484fdd9d5a04efa8009cae574b244db8",
+          "size": 73083
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@community-library/1.2.1/translations/en.json",
+          "sha256": "10638a5c58f8fb5179736f58c1d54ac2dc8bd00dc699ef865204bf060f803852",
+          "size": 2605
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@community-library/1.2.1/translations/ru.json",
+          "sha256": "42339f03182dab2d8a91f2cc1af51d6db18658350554748ea36f1d311d948d81",
+          "size": 3955
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@community-library/1.2.1/README.md",
+          "sha256": "efe5d6f953893f708e0f14ff94a365f4b27d89d431b3b711d6e55ef226f749e8",
+          "size": 1937
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@community-library/1.2.1/CHANGELOG.md",
+          "sha256": "97df5e73c1eab295e26756acc13649dc4804b6789d7c296e996158ec3f71bff5",
+          "size": 538
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@community-library/1.2.1/README.md",
+      "versions": [
+        "1.2.1"
+      ],
+      "releases": {
+        "1.2.1": {
+          "version": "1.2.1",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.0.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@community-library/1.2.1/CHANGELOG.md",
+              "sha256": "97df5e73c1eab295e26756acc13649dc4804b6789d7c296e996158ec3f71bff5",
+              "size": 538
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@community-library/1.2.1/README.md",
+              "sha256": "efe5d6f953893f708e0f14ff94a365f4b27d89d431b3b711d6e55ef226f749e8",
+              "size": 1937
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@community-library/1.2.1/bundle.mjs",
+              "sha256": "5f22e54f7392782ed592db759e4b6c6f529d88f2d853ee1c95a1b895a8c17978",
+              "size": 212294
+            },
+            "cover.png": {
+              "url": "mods/rpgtmate@community-library/1.2.1/cover.png",
+              "sha256": "2cd06e905b5dc54d4eee2658ee2821c6484fdd9d5a04efa8009cae574b244db8",
+              "size": 73083
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@community-library/1.2.1/manifest.json",
+              "sha256": "7e0af34c74e15271d78bfe7f7839088246a5d2c7985e9af803a3a1dc58514288",
+              "size": 763
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@community-library/1.2.1/translations/en.json",
+              "sha256": "10638a5c58f8fb5179736f58c1d54ac2dc8bd00dc699ef865204bf060f803852",
+              "size": 2605
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@community-library/1.2.1/translations/ru.json",
+              "sha256": "42339f03182dab2d8a91f2cc1af51d6db18658350554748ea36f1d311d948d81",
+              "size": 3955
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "Community library",
+          "short": "Ready aspects, traits and stunts to choose from",
+          "full": "Ready aspects, traits and stunts from the open Fate books and our own, for any Fate rules. Search, choose a setting or the rules, and tap an entry to add it. A character without the built-in stunts gets a stunt list of its own here."
+        },
+        "ru": {
+          "name": "Библиотека сообщества",
+          "short": "Готовые аспекты, черты и трюки на выбор",
+          "full": "Готовые аспекты, черты и трюки из общедоступных книг Fate, а также наши собственные варианты — для любых правил Fate. Используйте поиск, выбирайте сеттинг или правила и нажимайте на нужную запись, чтобы добавить её. У персонажа без встроенных трюков здесь будет свой список трюков."
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "github": "RPGtMate",
+        "name": "RPGtMate"
+      },
+      "capabilities": [
+        "sheetComponents"
+      ],
+      "config": {
+        "groups": [],
+        "options": []
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "entry": "bundle.mjs",
+      "id": "rpgtmate@condensed",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "loadPriority": 1100,
+      "name": "t.name",
+      "sdk": "^3.0.0",
+      "tags": [
+        "rules",
+        "fate-condensed"
+      ],
+      "version": "1.0.0",
+      "incompatibleWith": [
+        "rpgtmate@accelerated"
+      ],
+      "latestVersion": "1.0.0",
+      "publishedAt": "2026-12-28T19:35:52.312Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/rpgtmate@condensed/1.0.0/bundle.mjs",
+          "sha256": "d135a2ca6629f64914d08fe5562a4d0ed5442eea270e5b7747663fe5b29c1e4e",
+          "size": 1054
+        },
+        "manifest.json": {
+          "url": "mods/rpgtmate@condensed/1.0.0/manifest.json",
+          "sha256": "53a15b7bf929082267dc666231179effc06606d7f12f57d8dbdd2f5c55d3c2a7",
+          "size": 536
+        },
+        "translations/en.json": {
+          "url": "mods/rpgtmate@condensed/1.0.0/translations/en.json",
+          "sha256": "2d9b94d7a7e4d4d7143bd534fb6e8959958ff71d62ee6516e81c5d02cbf8c9c1",
+          "size": 405
+        },
+        "translations/ru.json": {
+          "url": "mods/rpgtmate@condensed/1.0.0/translations/ru.json",
+          "sha256": "72102fcd3040a8582858bf866e1bb5dc5bad66cc5a88288b58406ec080a5a4b2",
+          "size": 704
+        },
+        "README.md": {
+          "url": "mods/rpgtmate@condensed/1.0.0/README.md",
+          "sha256": "3d828db0d36027be0887c4ec4535badc6649038ed343113f20f6fccc1ba6e1b9",
+          "size": 716
+        },
+        "CHANGELOG.md": {
+          "url": "mods/rpgtmate@condensed/1.0.0/CHANGELOG.md",
+          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+          "size": 64
+        }
+      },
+      "readmeUrl": "mods/rpgtmate@condensed/1.0.0/README.md",
+      "versions": [
+        "1.0.0"
+      ],
+      "releases": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.0.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/rpgtmate@condensed/1.0.0/CHANGELOG.md",
+              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
+              "size": 64
+            },
+            "README.md": {
+              "url": "mods/rpgtmate@condensed/1.0.0/README.md",
+              "sha256": "3d828db0d36027be0887c4ec4535badc6649038ed343113f20f6fccc1ba6e1b9",
+              "size": 716
+            },
+            "bundle.mjs": {
+              "url": "mods/rpgtmate@condensed/1.0.0/bundle.mjs",
+              "sha256": "d135a2ca6629f64914d08fe5562a4d0ed5442eea270e5b7747663fe5b29c1e4e",
+              "size": 1054
+            },
+            "manifest.json": {
+              "url": "mods/rpgtmate@condensed/1.0.0/manifest.json",
+              "sha256": "53a15b7bf929082267dc666231179effc06606d7f12f57d8dbdd2f5c55d3c2a7",
+              "size": 536
+            },
+            "translations/en.json": {
+              "url": "mods/rpgtmate@condensed/1.0.0/translations/en.json",
+              "sha256": "2d9b94d7a7e4d4d7143bd534fb6e8959958ff71d62ee6516e81c5d02cbf8c9c1",
+              "size": 405
+            },
+            "translations/ru.json": {
+              "url": "mods/rpgtmate@condensed/1.0.0/translations/ru.json",
+              "sha256": "72102fcd3040a8582858bf866e1bb5dc5bad66cc5a88288b58406ec080a5a4b2",
+              "size": 704
+            }
+          }
+        }
+      },
+      "strings": {
+        "en": {
+          "name": "Fate Condensed",
+          "short": "One-point stress boxes and the Academics skill",
+          "full": "Sets the sheet up for Fate Condensed: every stress box is worth 1 point, three are open and three more can be unlocked, and the Academics skill is added. It also works with the Approaches mod. When this mod is removed, the usual stress boxes come back."
+        },
+        "ru": {
+          "name": "Fate Condensed",
+          "short": "Ячейки стресса по 1 пункту и навык «Образование»",
+          "full": "Настраивает лист персонажа для Fate Condensed: каждая ячейка стресса рассчитана на 1 пункт, три ячейки доступны сразу, ещё три можно открыть. Также добавляется навык «Образование». Мод совместим с модом «Подходы». После удаления этого мода обычные ячейки стресса восстановятся."
+        }
+      }
+    },
+    {
+      "id": "sonder@dice-d20",
+      "version": "1.2.0",
+      "name": "t.name",
+      "author": {
+        "name": "Stanislav Sonder",
+        "github": "Stanislavsonder"
+      },
+      "description": {
+        "short": "t.description.short",
+        "full": "t.description.full"
+      },
+      "image": "cover.jpg",
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "nl",
+        "sv",
+        "no",
+        "da",
+        "fi",
+        "ru",
+        "be",
+        "uk",
+        "pl",
+        "cs",
+        "ro",
+        "el",
+        "tr",
+        "he",
+        "ar",
+        "fa",
+        "sw",
+        "zh",
+        "hi",
+        "bn",
+        "ja",
+        "ko",
+        "id",
+        "th"
+      ],
+      "tags": [
+        "dice",
+        "d20"
+      ],
+      "loadPriority": 100,
+      "sdk": "^3.0.0",
+      "entry": "bundle.mjs",
+      "capabilities": [
+        "dice"
+      ],
+      "config": {
+        "groups": [],
+        "options": []
+      },
+      "latestVersion": "1.2.0",
+      "publishedAt": "2026-12-28T19:35:52.614Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/sonder@dice-d20/1.2.0/bundle.mjs",
+          "sha256": "b9ecb77ecdc7e4a5a08886923e0fca57e9a8c47b3fcbf37871c45363f2c3065f",
+          "size": 17854
+        },
+        "manifest.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/manifest.json",
+          "sha256": "d3fc23577ea5c70df46a26002c8259fa18c9c282832cd97dd2edf8175e333703",
+          "size": 693
+        },
+        "cover.jpg": {
+          "url": "mods/sonder@dice-d20/1.2.0/cover.jpg",
+          "sha256": "eb19cbb7762be2284c559de0153897ef2efb30e9750df4719dab47403921be4c",
+          "size": 33365
+        },
+        "translations/ar.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/ar.json",
+          "sha256": "ae5e77f1810fcf96dad25a1ba68384c8e07eef5d5430455c7475be67b16894dc",
+          "size": 403
+        },
+        "translations/be.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/be.json",
+          "sha256": "eb5e79deb1716a154bb8f75d8a3562421ecc1ec0d3737410bfb417b114f31eb5",
+          "size": 438
+        },
+        "translations/bn.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/bn.json",
+          "sha256": "c024b5efa63c8126dadbeb1ac19c95a597203256b90cdf61b263be06db73b7ff",
+          "size": 633
+        },
+        "translations/cs.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/cs.json",
+          "sha256": "b9251f4fafd2abaabe9247595f06d39ec19307716f81bc0ac70c19e679896003",
+          "size": 306
+        },
+        "translations/da.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/da.json",
+          "sha256": "525fbd7c50c059d3c4852864e0863aa9a389e717e55b8161af31388ffc767983",
+          "size": 279
+        },
+        "translations/de.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/de.json",
+          "sha256": "9667c44fee692202fa7281d4ab73ed34d77a810e6074e713a9f081752ef122f9",
+          "size": 336
+        },
+        "translations/el.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/el.json",
+          "sha256": "b8d7bf05f0158618280b11377aba1de86487ea6e6d4d8df5a8b49098099192dc",
+          "size": 462
+        },
+        "translations/en.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/en.json",
+          "sha256": "d6fa40092ac23a71c23157cf4538d06db21d434e4e2414942ae957433bbcbbb7",
+          "size": 273
+        },
+        "translations/es.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/es.json",
+          "sha256": "cca89986c01b6182c9e46ee77a71b6ca55d5b12d73f728fe3cf658b3e9245693",
+          "size": 301
+        },
+        "translations/fa.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/fa.json",
+          "sha256": "d37f21896ee34fe05be00b7d2b65aa980392a231780e6666d33f9a0074dcdabc",
+          "size": 441
+        },
+        "translations/fi.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/fi.json",
+          "sha256": "1240ac4fe6812789f7d7a5fb93782049fa942b2b0ac3616adc0b462d9a280238",
+          "size": 287
+        },
+        "translations/fr.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/fr.json",
+          "sha256": "1ba2ec55be215887b7bc490a178352ee0d5732749265bddbce79631776e64116",
+          "size": 342
+        },
+        "translations/he.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/he.json",
+          "sha256": "1247ca2a0729e35f891f9c17ca63189f5613c51f74cbd6bb778495173f6459b3",
+          "size": 433
+        },
+        "translations/hi.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/hi.json",
+          "sha256": "aae717b73d50fa99520c805b566d28e83d3612c9067c115716a9e5df340426b9",
+          "size": 577
+        },
+        "translations/id.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/id.json",
+          "sha256": "6b8abb2d2960f28bf83ff2815b93519bba2342d472798a23cab4ccfe470a0c8d",
+          "size": 272
+        },
+        "translations/it.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/it.json",
+          "sha256": "d3bd5022bf7722752778820980b13406f832203beaf1ae8cf0bb3a78d6a9d671",
+          "size": 294
+        },
+        "translations/ja.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/ja.json",
+          "sha256": "482341ab8aac2fcb852f2c89aa3e180db41be48a55f6ad28eb2993355cf40eb9",
+          "size": 361
+        },
+        "translations/ko.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/ko.json",
+          "sha256": "bc14d809c481a8f162b2972c4275d94336fa2fab4d53c13253a30250db8b5a46",
+          "size": 314
+        },
+        "translations/nl.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/nl.json",
+          "sha256": "03aa43b37f4d2484927f90fa977db4adfa8b8c6a0ad8e0300702e608c894e595",
+          "size": 331
+        },
+        "translations/no.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/no.json",
+          "sha256": "3580b0bec05435dd0b36a207a69f018cdbf385b1a1a1b692d3963359ae69e419",
+          "size": 278
+        },
+        "translations/pl.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/pl.json",
+          "sha256": "da1645c200a05f360ac7da8e399cba919fd885695a442b3d214591ec4e861b71",
+          "size": 283
+        },
+        "translations/pt.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/pt.json",
+          "sha256": "e692c874763efa919615f46dfb657d38caac8a9e07c39281542578c1c3e71b2b",
+          "size": 286
+        },
+        "translations/ro.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/ro.json",
+          "sha256": "ec3f33f2ee0965d65ea7d016c01cc09320a62f7e1fb25d91901f7ae07b0f703c",
+          "size": 319
+        },
+        "translations/ru.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/ru.json",
+          "sha256": "e571749df94005bde0060f32b21f822b55e2e2e043b3a7a615d3633ecd39d0dc",
+          "size": 478
+        },
+        "translations/sv.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/sv.json",
+          "sha256": "6ab22fcbd3afd8f08705683e2d830cf032e2b93a2ae46654058fcfc540edc4ab",
+          "size": 301
+        },
+        "translations/sw.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/sw.json",
+          "sha256": "0335c5ce1e6a05143e198e3005866dc2865be90c0f07fe1ec4881489ba7bbb9d",
+          "size": 296
+        },
+        "translations/th.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/th.json",
+          "sha256": "d8ac1317a5e7bc209127355c2b8932c6e07829201b61abb47d6d97e289701c48",
+          "size": 609
+        },
+        "translations/tr.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/tr.json",
+          "sha256": "d84a712ce5899a7c3b6093f1ae00f805c69d0fa7b65fb6a602bc41abdb8d6e4c",
+          "size": 282
+        },
+        "translations/uk.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/uk.json",
+          "sha256": "bf2ffb9e0ab1ee6f0357e0f877384766979d9a7e67ea59b1f3359338829feb6a",
+          "size": 470
+        },
+        "translations/zh.json": {
+          "url": "mods/sonder@dice-d20/1.2.0/translations/zh.json",
+          "sha256": "ee21eff38ca16f1ea5227c8d4008bf576f1d32c951d0e50d29c6bf9acf235083",
+          "size": 246
+        },
+        "README.md": {
+          "url": "mods/sonder@dice-d20/1.2.0/README.md",
+          "sha256": "fe29fbddc523eb7f3e76fc22db218e6d34c60c5ef382163567a76468faa6184a",
+          "size": 833
+        },
+        "CHANGELOG.md": {
+          "url": "mods/sonder@dice-d20/1.2.0/CHANGELOG.md",
+          "sha256": "5d3a3c2060e7479671d8bce5d3182290515dbe66059b14b0134f9d0fe0100963",
+          "size": 208
+        }
+      },
+      "readmeUrl": "mods/sonder@dice-d20/1.2.0/README.md",
+      "versions": [
+        "1.2.0"
+      ],
+      "releases": {
+        "1.2.0": {
+          "version": "1.2.0",
+          "sdk": "^3.0.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/sonder@dice-d20/1.2.0/CHANGELOG.md",
+              "sha256": "5d3a3c2060e7479671d8bce5d3182290515dbe66059b14b0134f9d0fe0100963",
+              "size": 208
+            },
+            "README.md": {
+              "url": "mods/sonder@dice-d20/1.2.0/README.md",
+              "sha256": "fe29fbddc523eb7f3e76fc22db218e6d34c60c5ef382163567a76468faa6184a",
+              "size": 833
+            },
+            "bundle.mjs": {
+              "url": "mods/sonder@dice-d20/1.2.0/bundle.mjs",
+              "sha256": "b9ecb77ecdc7e4a5a08886923e0fca57e9a8c47b3fcbf37871c45363f2c3065f",
+              "size": 17854
+            },
+            "cover.jpg": {
+              "url": "mods/sonder@dice-d20/1.2.0/cover.jpg",
+              "sha256": "eb19cbb7762be2284c559de0153897ef2efb30e9750df4719dab47403921be4c",
+              "size": 33365
+            },
+            "manifest.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/manifest.json",
+              "sha256": "d3fc23577ea5c70df46a26002c8259fa18c9c282832cd97dd2edf8175e333703",
+              "size": 693
+            },
+            "translations/ar.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/ar.json",
+              "sha256": "ae5e77f1810fcf96dad25a1ba68384c8e07eef5d5430455c7475be67b16894dc",
+              "size": 403
+            },
+            "translations/be.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/be.json",
+              "sha256": "eb5e79deb1716a154bb8f75d8a3562421ecc1ec0d3737410bfb417b114f31eb5",
+              "size": 438
+            },
+            "translations/bn.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/bn.json",
+              "sha256": "c024b5efa63c8126dadbeb1ac19c95a597203256b90cdf61b263be06db73b7ff",
+              "size": 633
+            },
+            "translations/cs.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/cs.json",
+              "sha256": "b9251f4fafd2abaabe9247595f06d39ec19307716f81bc0ac70c19e679896003",
+              "size": 306
+            },
+            "translations/da.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/da.json",
+              "sha256": "525fbd7c50c059d3c4852864e0863aa9a389e717e55b8161af31388ffc767983",
+              "size": 279
+            },
+            "translations/de.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/de.json",
+              "sha256": "9667c44fee692202fa7281d4ab73ed34d77a810e6074e713a9f081752ef122f9",
+              "size": 336
+            },
+            "translations/el.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/el.json",
+              "sha256": "b8d7bf05f0158618280b11377aba1de86487ea6e6d4d8df5a8b49098099192dc",
+              "size": 462
+            },
+            "translations/en.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/en.json",
+              "sha256": "d6fa40092ac23a71c23157cf4538d06db21d434e4e2414942ae957433bbcbbb7",
+              "size": 273
+            },
+            "translations/es.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/es.json",
+              "sha256": "cca89986c01b6182c9e46ee77a71b6ca55d5b12d73f728fe3cf658b3e9245693",
+              "size": 301
+            },
+            "translations/fa.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/fa.json",
+              "sha256": "d37f21896ee34fe05be00b7d2b65aa980392a231780e6666d33f9a0074dcdabc",
+              "size": 441
+            },
+            "translations/fi.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/fi.json",
+              "sha256": "1240ac4fe6812789f7d7a5fb93782049fa942b2b0ac3616adc0b462d9a280238",
+              "size": 287
+            },
+            "translations/fr.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/fr.json",
+              "sha256": "1ba2ec55be215887b7bc490a178352ee0d5732749265bddbce79631776e64116",
+              "size": 342
+            },
+            "translations/he.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/he.json",
+              "sha256": "1247ca2a0729e35f891f9c17ca63189f5613c51f74cbd6bb778495173f6459b3",
+              "size": 433
+            },
+            "translations/hi.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/hi.json",
+              "sha256": "aae717b73d50fa99520c805b566d28e83d3612c9067c115716a9e5df340426b9",
+              "size": 577
+            },
+            "translations/id.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/id.json",
+              "sha256": "6b8abb2d2960f28bf83ff2815b93519bba2342d472798a23cab4ccfe470a0c8d",
+              "size": 272
+            },
+            "translations/it.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/it.json",
+              "sha256": "d3bd5022bf7722752778820980b13406f832203beaf1ae8cf0bb3a78d6a9d671",
+              "size": 294
+            },
+            "translations/ja.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/ja.json",
+              "sha256": "482341ab8aac2fcb852f2c89aa3e180db41be48a55f6ad28eb2993355cf40eb9",
+              "size": 361
+            },
+            "translations/ko.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/ko.json",
+              "sha256": "bc14d809c481a8f162b2972c4275d94336fa2fab4d53c13253a30250db8b5a46",
+              "size": 314
+            },
+            "translations/nl.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/nl.json",
+              "sha256": "03aa43b37f4d2484927f90fa977db4adfa8b8c6a0ad8e0300702e608c894e595",
+              "size": 331
+            },
+            "translations/no.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/no.json",
+              "sha256": "3580b0bec05435dd0b36a207a69f018cdbf385b1a1a1b692d3963359ae69e419",
+              "size": 278
+            },
+            "translations/pl.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/pl.json",
+              "sha256": "da1645c200a05f360ac7da8e399cba919fd885695a442b3d214591ec4e861b71",
+              "size": 283
+            },
+            "translations/pt.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/pt.json",
+              "sha256": "e692c874763efa919615f46dfb657d38caac8a9e07c39281542578c1c3e71b2b",
+              "size": 286
+            },
+            "translations/ro.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/ro.json",
+              "sha256": "ec3f33f2ee0965d65ea7d016c01cc09320a62f7e1fb25d91901f7ae07b0f703c",
+              "size": 319
+            },
+            "translations/ru.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/ru.json",
+              "sha256": "e571749df94005bde0060f32b21f822b55e2e2e043b3a7a615d3633ecd39d0dc",
+              "size": 478
+            },
+            "translations/sv.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/sv.json",
+              "sha256": "6ab22fcbd3afd8f08705683e2d830cf032e2b93a2ae46654058fcfc540edc4ab",
+              "size": 301
+            },
+            "translations/sw.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/sw.json",
+              "sha256": "0335c5ce1e6a05143e198e3005866dc2865be90c0f07fe1ec4881489ba7bbb9d",
+              "size": 296
+            },
+            "translations/th.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/th.json",
+              "sha256": "d8ac1317a5e7bc209127355c2b8932c6e07829201b61abb47d6d97e289701c48",
+              "size": 609
+            },
+            "translations/tr.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/tr.json",
+              "sha256": "d84a712ce5899a7c3b6093f1ae00f805c69d0fa7b65fb6a602bc41abdb8d6e4c",
+              "size": 282
+            },
+            "translations/uk.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/uk.json",
+              "sha256": "bf2ffb9e0ab1ee6f0357e0f877384766979d9a7e67ea59b1f3359338829feb6a",
+              "size": 470
+            },
+            "translations/zh.json": {
+              "url": "mods/sonder@dice-d20/1.2.0/translations/zh.json",
+              "sha256": "ee21eff38ca16f1ea5227c8d4008bf576f1d32c951d0e50d29c6bf9acf235083",
+              "size": 246
+            }
+          }
+        }
+      },
+      "strings": {
+        "ar": {
+          "name": "حجر D20",
+          "short": "حجر عشري الأوجه قياسي لرامي الأحجار ثلاثي الأبعاد.",
+          "full": "يضيف حجرًا عشري الأوجه قياسيًا إلى رامي الأحجار ثلاثي الأبعاد. تُجمع النتائج عبر عدة أحجار، مع إبراز العشرينات والآحاد الطبيعية."
+        },
+        "be": {
+          "name": "Кубік D20",
+          "short": "Стандартны дваццацігранны кубік для 3D-кісткакідаўкі.",
+          "full": "Дадае стандартны дваццацігранны кубік у 3D-кісткакідаўку. Вынікі сумуюцца па некалькіх кубіках, з вылучэннем натуральных дваццатак і адзінак."
+        },
+        "bn": {
+          "name": "D20 ডাইস",
+          "short": "৩ডি ডাইস রোলারের জন্য একটি স্ট্যান্ডার্ড বিশ-পার্শ্বীয় ডাইস।",
+          "full": "৩ডি ডাইস রোলারে একটি স্ট্যান্ডার্ড বিশ-পার্শ্বীয় ডাইস যোগ করে। একাধিক ডাইসের ফলাফল যোগ করা হয়, প্রাকৃতিক বিশ এবং প্রাকৃতিক এক হাইলাইট করা হয়।"
+        },
+        "cs": {
+          "name": "D20 kostka",
+          "short": "Standardní dvacetistěnná kostka pro 3D házeč kostek.",
+          "full": "Přidává standardní dvacetistěnnou kostku do 3D házeče kostek. Výsledky se sčítají při více kostkách, s zvýrazněnými přirozenými dvacítkami a jedničkami."
+        },
+        "da": {
+          "name": "D20-terning",
+          "short": "En standard tyvekantet terning til 3D-terningkasteren.",
+          "full": "Tilføjer en standard tyvekantet terning til 3D-terningkasteren. Resultater summeres over flere terninger, med naturlige tyvere og enere fremhævet."
+        },
+        "de": {
+          "name": "W20-Würfel",
+          "short": "Ein standardmäßiger zwanzigseitiger Würfel für den 3D-Würfelroller.",
+          "full": "Fügt einen standardmäßigen zwanzigseitigen Würfel zum 3D-Würfelroller hinzu. Ergebnisse werden über mehrere Würfel summiert, mit hervorgehobenen natürlichen Zwanzigern und Einsen."
+        },
+        "el": {
+          "name": "Ζάρι D20",
+          "short": "Ένα τυπικό εικοσάπλευρο ζάρι για τον 3D ρίχτη ζαριών.",
+          "full": "Προσθέτει ένα τυπικό εικοσάπλευρο ζάρι στον 3D ρίχτη ζαριών. Τα αποτελέσματα αθροίζονται σε πολλαπλά ζάρια, με φυσικά είκοσα και φυσικά ένα να επισημαίνονται."
+        },
+        "en": {
+          "name": "D20 Dice",
+          "short": "A standard twenty-sided die for the 3D dice roller.",
+          "full": "Adds a standard twenty-sided die to the 3D dice roller. Results are summed across multiple dice, with natural twenties and natural ones highlighted."
+        },
+        "es": {
+          "name": "Dado D20",
+          "short": "Un dado de veinte caras estándar para el tirador de dados 3D.",
+          "full": "Añade un dado de veinte caras estándar al tirador de dados 3D. Los resultados se suman entre varios dados, con los veinte naturales y los uno naturales resaltados."
+        },
+        "fa": {
+          "name": "تاس D20",
+          "short": "یک تاس استاندارد بیست‌وجهی برای پرتاب‌کننده سه‌بعدی تاس.",
+          "full": "یک تاس استاندارد بیست‌وجهی به پرتاب‌کننده سه‌بعدی تاس اضافه می‌کند. نتایج در چند تاس جمع می‌شوند و بیست‌ها و یک‌های طبیعی برجسته می‌شوند."
+        },
+        "fi": {
+          "name": "D20-noppa",
+          "short": "Tavallinen kaksikymmentisivuinen noppa 3D-noppaheitin.",
+          "full": "Lisää tavallisen kaksikymmentisivuisen nopan 3D-noppaheittimeen. Tulokset summataan useista noppista, ja luonnolliset kaksikymmenet ja ykköset korostetaan."
+        },
+        "fr": {
+          "name": "Dé D20",
+          "short": "Un dé à vingt faces standard pour le lanceur de dés 3D.",
+          "full": "Ajoute un dé à vingt faces standard au lanceur de dés 3D. Les résultats sont additionnés sur plusieurs dés, avec les réussites critiques (20 naturel) et les échecs critiques (1 naturel) mis en évidence."
+        },
+        "he": {
+          "name": "קוביית D20",
+          "short": "קוביית עשרים צלעות סטנדרטית לגלגלת הקוביות התלת-מימדית.",
+          "full": "מוסיף קוביית עשרים צלעות סטנדרטית לגלגלת הקוביות התלת-מימדית. התוצאות מסוכמות על פני מספר קוביות, עם עשרים טבעיים ואחדים טבעיים מודגשים."
+        },
+        "hi": {
+          "name": "D20 पासा",
+          "short": "3D पासा रोलर के लिए एक मानक बीस-पक्षीय पासा।",
+          "full": "3D पासा रोलर में एक मानक बीस-पक्षीय पासा जोड़ता है। परिणाम कई पासों में जोड़े जाते हैं, जिसमें प्राकृतिक बीस और प्राकृतिक एक को हाइलाइट किया जाता है।"
+        },
+        "id": {
+          "name": "Dadu D20",
+          "short": "Dadu dua puluh sisi standar untuk penggulir dadu 3D.",
+          "full": "Menambahkan dadu dua puluh sisi standar ke penggulir dadu 3D. Hasil dijumlahkan dari beberapa dadu, dengan dua puluh alami dan satu alami disorot."
+        },
+        "it": {
+          "name": "Dado D20",
+          "short": "Un dado a venti facce standard per il lanciatore di dadi 3D.",
+          "full": "Aggiunge un dado a venti facce standard al lanciatore di dadi 3D. I risultati vengono sommati su più dadi, con i venti naturali e gli uno naturali evidenziati."
+        },
+        "ja": {
+          "name": "D20ダイス",
+          "short": "3Dダイスローラー用の標準的な二十面体ダイス。",
+          "full": "3Dダイスローラーに標準的な二十面体ダイスを追加します。複数のダイスの結果は合算され、クリティカル（自然20）とファンブル（自然1）が強調表示されます。"
+        },
+        "ko": {
+          "name": "D20 주사위",
+          "short": "3D 주사위 굴리기용 표준 이십면체 주사위.",
+          "full": "3D 주사위 굴리기에 표준 이십면체 주사위를 추가합니다. 여러 주사위의 결과가 합산되며, 자연스러운 20과 자연스러운 1이 강조됩니다."
+        },
+        "nl": {
+          "name": "D20-dobbelsteen",
+          "short": "Een standaard twintigzijdige dobbelsteen voor de 3D-dobbelsteenroller.",
+          "full": "Voegt een standaard twintigzijdige dobbelsteen toe aan de 3D-dobbelsteenroller. Resultaten worden opgeteld over meerdere dobbelstenen, met natuurlijke twintigen en enen gemarkeerd."
+        },
+        "no": {
+          "name": "D20-terning",
+          "short": "En standard tjuekantet terning for 3D-terningkasteren.",
+          "full": "Legger til en standard tjuekantet terning til 3D-terningkasteren. Resultater summeres over flere terninger, med naturlige tjuere og ener fremhevet."
+        },
+        "pl": {
+          "name": "Kość D20",
+          "short": "Standardowa dwudziestościenna kość do 3D-rzutnika.",
+          "full": "Dodaje standardową dwudziestościenną kość do 3D-rzutnika. Wyniki są sumowane z wielu kości, z wyróżnionymi naturalnymi dwudziestkami i jedynkami."
+        },
+        "pt": {
+          "name": "Dado D20",
+          "short": "Um dado de vinte faces padrão para o rolador de dados 3D.",
+          "full": "Adiciona um dado de vinte faces padrão ao rolador de dados 3D. Os resultados são somados entre vários dados, com vinte natural e um natural destacados."
+        },
+        "ro": {
+          "name": "Zar D20",
+          "short": "Un zar standard cu douăzeci de fețe pentru aruncătorul de zaruri 3D.",
+          "full": "Adaugă un zar standard cu douăzeci de fețe la aruncătorul de zaruri 3D. Rezultatele se însumează pe mai multe zaruri, cu douăzeci naturale și unu natural evidențiate."
+        },
+        "ru": {
+          "name": "Кубик D20",
+          "short": "Стандартный двадцатигранный кубик для 3D-бросателя костей.",
+          "full": "Добавляет стандартный двадцатигранный кубик в 3D-бросатель костей. Результаты суммируются по нескольким кубикам, с выделением натуральных двадцаток и единиц."
+        },
+        "sv": {
+          "name": "D20-tärning",
+          "short": "En standardsidig tjugosidig tärning för 3D-tärningskastaren.",
+          "full": "Lägger till en standardsidig tjugosidig tärning till 3D-tärningskastaren. Resultat summeras över flera tärningar, med naturliga tjugor och ettor markerade."
+        },
+        "sw": {
+          "name": "D20 Dice",
+          "short": "Kete ya pande ishirini ya kawaida kwa kikokotoo cha kete cha 3D.",
+          "full": "Inaongeza kete ya pande ishirini ya kawaida kwenye kikokotoo cha kete cha 3D. Matokeo huongezwa katika kete nyingi, na ishirini na moja za asili zinaangaziwa."
+        },
+        "th": {
+          "name": "ลูกเต๋า D20",
+          "short": "ลูกเต๋าสิบเหลี่ยมมาตรฐานสำหรับเครื่องทอยลูกเต๋า 3D",
+          "full": "เพิ่มลูกเต๋าสิบเหลี่ยมมาตรฐานไปยังเครื่องทอยลูกเต๋า 3D ผลลัพธ์จะถูกรวมจากหลายลูกเต๋า โดยเน้นเลขยี่สิบธรรมชาติและเลขหนึ่งธรรมชาติ"
+        },
+        "tr": {
+          "name": "D20 zarı",
+          "short": "3D zar atıcısı için standart yirmi yüzlü bir zar.",
+          "full": "3D zar atıcısına standart yirmi yüzlü bir zar ekler. Sonuçlar birden fazla zar üzerinden toplanır; doğal yirmiler ve doğal birler vurgulanır."
+        },
+        "uk": {
+          "name": "Кубик D20",
+          "short": "Стандартний двадцятигранний кубик для 3D-кидалки кісток.",
+          "full": "Додає стандартний двадцятигранний кубик до 3D-кидалки кісток. Результати підсумовуються за кількома кубиками, з виділенням натуральних двадцяток і одиниць."
+        },
+        "zh": {
+          "name": "D20 骰子",
+          "short": "用于 3D 骰子投掷器的标准二十面骰。",
+          "full": "为 3D 骰子投掷器添加标准二十面骰。多个骰子的结果会相加，并突出显示自然 20 和自然 1。"
+        }
+      }
+    },
+    {
+      "id": "sonder@dice-d6",
+      "version": "1.4.0",
+      "name": "t.name",
+      "author": {
+        "name": "Stanislav Sonder",
+        "github": "Stanislavsonder"
+      },
+      "description": {
+        "short": "t.description.short",
+        "full": "t.description.full"
+      },
+      "image": "cover.jpg",
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "nl",
+        "sv",
+        "no",
+        "da",
+        "fi",
+        "ru",
+        "be",
+        "uk",
+        "pl",
+        "cs",
+        "ro",
+        "el",
+        "tr",
+        "he",
+        "ar",
+        "fa",
+        "sw",
+        "zh",
+        "hi",
+        "bn",
+        "ja",
+        "ko",
+        "id",
+        "th"
+      ],
+      "tags": [
+        "dice",
+        "d6"
+      ],
+      "loadPriority": 100,
+      "sdk": "^3.0.0",
+      "entry": "bundle.mjs",
+      "capabilities": [
+        "dice"
+      ],
+      "config": {
+        "groups": [],
+        "options": []
+      },
+      "latestVersion": "1.4.0",
+      "publishedAt": "2026-12-28T19:35:52.944Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/sonder@dice-d6/1.4.0/bundle.mjs",
+          "sha256": "ff3a898de62e1d25f06ab66375d3f687513e4fd5fc6026c150d1c9bfc175f418",
+          "size": 16609
+        },
+        "manifest.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/manifest.json",
+          "sha256": "fe867cccff1a0b8ae364b15bf57bb20c95ca38160992d2c15440f42696e0a498",
+          "size": 684
+        },
+        "cover.jpg": {
+          "url": "mods/sonder@dice-d6/1.4.0/cover.jpg",
+          "sha256": "b592dcac75a2bd1a0de47737f22f208154af5b63e6120a1ac2c1191ecd0d6bdb",
+          "size": 32231
+        },
+        "translations/ar.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/ar.json",
+          "sha256": "41ac31ccfee93a9840029b7981d47605f3e5ee8c280318bf80b5d68ecca31ebc",
+          "size": 621
+        },
+        "translations/be.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/be.json",
+          "sha256": "0f7af94fe60b8536bd97f54eb8aeb112256d2372d1397b27b75bc48499e964b4",
+          "size": 659
+        },
+        "translations/bn.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/bn.json",
+          "sha256": "9c12142373dd6c66c2795b1216281ec66e80001b2cf72605ba2e43ea6e0d7822",
+          "size": 890
+        },
+        "translations/cs.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/cs.json",
+          "sha256": "37d73b1fa6aaa728bd320503e66a65864b286a77baf4fcaf780d4837f07cb570",
+          "size": 430
+        },
+        "translations/da.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/da.json",
+          "sha256": "44ec42aadfb47ce7d8f98f094adeb8995d97959acddf1f5ca7dff387d391e6d1",
+          "size": 409
+        },
+        "translations/de.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/de.json",
+          "sha256": "cf2cad88899ff0671812ea23a3db8aef2b75b706942562586b0aeffc90b7bf0c",
+          "size": 465
+        },
+        "translations/el.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/el.json",
+          "sha256": "5753b57f74154f92bdcbdaa42fe5b1d15245c99bf0998486eaf0772a4f50e662",
+          "size": 737
+        },
+        "translations/en.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/en.json",
+          "sha256": "ca86d488ad9a8f4b6a29ea71f4ded46f80ffe7f1311b75adaeb6189695df183f",
+          "size": 382
+        },
+        "translations/es.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/es.json",
+          "sha256": "58cb738ca39db66f75dfe54bc3ca81353b5fc942eeafc6aff8e868aea4d636b3",
+          "size": 418
+        },
+        "translations/fa.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/fa.json",
+          "sha256": "8aefd7eaaebdbc94b1a8db5e0e2bb1a7c2a02a6bc81ef849b4d8586725cd84ba",
+          "size": 672
+        },
+        "translations/fi.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/fi.json",
+          "sha256": "81edc11ad18a26e94afa23abf39e716b49f1a161d6ae018ee0876eea573e4d52",
+          "size": 407
+        },
+        "translations/fr.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/fr.json",
+          "sha256": "1d47cf576265c9b9440db96c26eb89ae674450762b52f646564948a1a9dd60d2",
+          "size": 428
+        },
+        "translations/he.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/he.json",
+          "sha256": "46a6c6bdb4bc0038a1b11fae46399b2bd8c553fa19cd316231eefc13d999e818",
+          "size": 607
+        },
+        "translations/hi.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/hi.json",
+          "sha256": "65e3d7ddc46fb0ff0874fb3825943377bdf4ae82747557f4e562c2c588924a4b",
+          "size": 839
+        },
+        "translations/id.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/id.json",
+          "sha256": "531251379ed0cbe6be6a96bf72f57afcc40b01c3fac8bcb475d62a4a46f47d8a",
+          "size": 387
+        },
+        "translations/it.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/it.json",
+          "sha256": "09f93da9a1adfe3e618a931b9fff16024dabde984ad2c5436b61675218dd6d16",
+          "size": 409
+        },
+        "translations/ja.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/ja.json",
+          "sha256": "e3c55ff9e25cc0afa49aa1ef37fc9ddc590c23bea3fb6f945544322a3b4fadc1",
+          "size": 465
+        },
+        "translations/ko.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/ko.json",
+          "sha256": "edee4b7a9004ba45a3dba641ef032d8c0b30d52de06c5b75309be0339ea7a2e7",
+          "size": 430
+        },
+        "translations/nl.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/nl.json",
+          "sha256": "020b4908ef10de6788e2f0ced65213cea9c1ccd04f280d30be945150d9589bb9",
+          "size": 477
+        },
+        "translations/no.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/no.json",
+          "sha256": "cea7d7bdd65b7d66dbad7106f9c41c6b1eb3840cd216c3a68da9aa226f000b97",
+          "size": 408
+        },
+        "translations/pl.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/pl.json",
+          "sha256": "d9b8a0377bbdc41e0b0fd4982911e82ff44f82a036f0b3b92805b26b6618a285",
+          "size": 401
+        },
+        "translations/pt.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/pt.json",
+          "sha256": "3d3dcdfa578001b746c9169f2937e2871f599d99d6c664fe7dae3e8d01c77820",
+          "size": 418
+        },
+        "translations/ro.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/ro.json",
+          "sha256": "6ae4bbb3131477bf2d0dacaf371e05fa2029bc05dd36ba1526b05227bb3c668a",
+          "size": 429
+        },
+        "translations/ru.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/ru.json",
+          "sha256": "dfb9610a48dfb379f4f83c641ca9667d7bf6c6a58045f4a7ea4e334bc5a3d95a",
+          "size": 700
+        },
+        "translations/sv.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/sv.json",
+          "sha256": "e932e038400b74bd4a74bb92f997d59f42c8c911cc5aed0db39aca015cee9c6b",
+          "size": 421
+        },
+        "translations/sw.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/sw.json",
+          "sha256": "471453a81a0b25c0167431808dcfe9f7c0dae508d0b1088da43d6590c0c12aac",
+          "size": 415
+        },
+        "translations/th.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/th.json",
+          "sha256": "584c9e8a56b1654bd49a7e43eb088b4341776521d4300b470c15d8c6f16f5a22",
+          "size": 889
+        },
+        "translations/tr.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/tr.json",
+          "sha256": "cc1d886f9d5306321c3710c91acccb3fe8372942956c312663fe940db7e91ed5",
+          "size": 431
+        },
+        "translations/uk.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/uk.json",
+          "sha256": "6a7a7fe00bf6dd27d124c75282f0600a159c3230a7811b6a69c36babc32a9574",
+          "size": 677
+        },
+        "translations/zh.json": {
+          "url": "mods/sonder@dice-d6/1.4.0/translations/zh.json",
+          "sha256": "8ed64a5f4cab1c7490eff85772a04caed11d0a7d4d18755e6c2715d2f1acb822",
+          "size": 335
+        },
+        "README.md": {
+          "url": "mods/sonder@dice-d6/1.4.0/README.md",
+          "sha256": "d72ac59f0d3840e758a4ba3ca6aa4731cc733531dee1c2f61cbf0016e34577cd",
+          "size": 812
+        },
+        "CHANGELOG.md": {
+          "url": "mods/sonder@dice-d6/1.4.0/CHANGELOG.md",
+          "sha256": "63be385a043b30090026013ea035ac7406dd59e7f437ee6d9a341616b968d87c",
+          "size": 338
+        }
+      },
+      "readmeUrl": "mods/sonder@dice-d6/1.4.0/README.md",
+      "versions": [
+        "1.4.0"
+      ],
+      "releases": {
+        "1.4.0": {
+          "version": "1.4.0",
+          "sdk": "^3.0.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/sonder@dice-d6/1.4.0/CHANGELOG.md",
+              "sha256": "63be385a043b30090026013ea035ac7406dd59e7f437ee6d9a341616b968d87c",
+              "size": 338
+            },
+            "README.md": {
+              "url": "mods/sonder@dice-d6/1.4.0/README.md",
+              "sha256": "d72ac59f0d3840e758a4ba3ca6aa4731cc733531dee1c2f61cbf0016e34577cd",
+              "size": 812
+            },
+            "bundle.mjs": {
+              "url": "mods/sonder@dice-d6/1.4.0/bundle.mjs",
+              "sha256": "ff3a898de62e1d25f06ab66375d3f687513e4fd5fc6026c150d1c9bfc175f418",
+              "size": 16609
+            },
+            "cover.jpg": {
+              "url": "mods/sonder@dice-d6/1.4.0/cover.jpg",
+              "sha256": "b592dcac75a2bd1a0de47737f22f208154af5b63e6120a1ac2c1191ecd0d6bdb",
+              "size": 32231
+            },
+            "manifest.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/manifest.json",
+              "sha256": "fe867cccff1a0b8ae364b15bf57bb20c95ca38160992d2c15440f42696e0a498",
+              "size": 684
+            },
+            "translations/ar.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/ar.json",
+              "sha256": "41ac31ccfee93a9840029b7981d47605f3e5ee8c280318bf80b5d68ecca31ebc",
+              "size": 621
+            },
+            "translations/be.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/be.json",
+              "sha256": "0f7af94fe60b8536bd97f54eb8aeb112256d2372d1397b27b75bc48499e964b4",
+              "size": 659
+            },
+            "translations/bn.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/bn.json",
+              "sha256": "9c12142373dd6c66c2795b1216281ec66e80001b2cf72605ba2e43ea6e0d7822",
+              "size": 890
+            },
+            "translations/cs.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/cs.json",
+              "sha256": "37d73b1fa6aaa728bd320503e66a65864b286a77baf4fcaf780d4837f07cb570",
+              "size": 430
+            },
+            "translations/da.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/da.json",
+              "sha256": "44ec42aadfb47ce7d8f98f094adeb8995d97959acddf1f5ca7dff387d391e6d1",
+              "size": 409
+            },
+            "translations/de.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/de.json",
+              "sha256": "cf2cad88899ff0671812ea23a3db8aef2b75b706942562586b0aeffc90b7bf0c",
+              "size": 465
+            },
+            "translations/el.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/el.json",
+              "sha256": "5753b57f74154f92bdcbdaa42fe5b1d15245c99bf0998486eaf0772a4f50e662",
+              "size": 737
+            },
+            "translations/en.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/en.json",
+              "sha256": "ca86d488ad9a8f4b6a29ea71f4ded46f80ffe7f1311b75adaeb6189695df183f",
+              "size": 382
+            },
+            "translations/es.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/es.json",
+              "sha256": "58cb738ca39db66f75dfe54bc3ca81353b5fc942eeafc6aff8e868aea4d636b3",
+              "size": 418
+            },
+            "translations/fa.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/fa.json",
+              "sha256": "8aefd7eaaebdbc94b1a8db5e0e2bb1a7c2a02a6bc81ef849b4d8586725cd84ba",
+              "size": 672
+            },
+            "translations/fi.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/fi.json",
+              "sha256": "81edc11ad18a26e94afa23abf39e716b49f1a161d6ae018ee0876eea573e4d52",
+              "size": 407
+            },
+            "translations/fr.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/fr.json",
+              "sha256": "1d47cf576265c9b9440db96c26eb89ae674450762b52f646564948a1a9dd60d2",
+              "size": 428
+            },
+            "translations/he.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/he.json",
+              "sha256": "46a6c6bdb4bc0038a1b11fae46399b2bd8c553fa19cd316231eefc13d999e818",
+              "size": 607
+            },
+            "translations/hi.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/hi.json",
+              "sha256": "65e3d7ddc46fb0ff0874fb3825943377bdf4ae82747557f4e562c2c588924a4b",
+              "size": 839
+            },
+            "translations/id.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/id.json",
+              "sha256": "531251379ed0cbe6be6a96bf72f57afcc40b01c3fac8bcb475d62a4a46f47d8a",
+              "size": 387
+            },
+            "translations/it.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/it.json",
+              "sha256": "09f93da9a1adfe3e618a931b9fff16024dabde984ad2c5436b61675218dd6d16",
+              "size": 409
+            },
+            "translations/ja.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/ja.json",
+              "sha256": "e3c55ff9e25cc0afa49aa1ef37fc9ddc590c23bea3fb6f945544322a3b4fadc1",
+              "size": 465
+            },
+            "translations/ko.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/ko.json",
+              "sha256": "edee4b7a9004ba45a3dba641ef032d8c0b30d52de06c5b75309be0339ea7a2e7",
+              "size": 430
+            },
+            "translations/nl.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/nl.json",
+              "sha256": "020b4908ef10de6788e2f0ced65213cea9c1ccd04f280d30be945150d9589bb9",
+              "size": 477
+            },
+            "translations/no.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/no.json",
+              "sha256": "cea7d7bdd65b7d66dbad7106f9c41c6b1eb3840cd216c3a68da9aa226f000b97",
+              "size": 408
+            },
+            "translations/pl.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/pl.json",
+              "sha256": "d9b8a0377bbdc41e0b0fd4982911e82ff44f82a036f0b3b92805b26b6618a285",
+              "size": 401
+            },
+            "translations/pt.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/pt.json",
+              "sha256": "3d3dcdfa578001b746c9169f2937e2871f599d99d6c664fe7dae3e8d01c77820",
+              "size": 418
+            },
+            "translations/ro.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/ro.json",
+              "sha256": "6ae4bbb3131477bf2d0dacaf371e05fa2029bc05dd36ba1526b05227bb3c668a",
+              "size": 429
+            },
+            "translations/ru.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/ru.json",
+              "sha256": "dfb9610a48dfb379f4f83c641ca9667d7bf6c6a58045f4a7ea4e334bc5a3d95a",
+              "size": 700
+            },
+            "translations/sv.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/sv.json",
+              "sha256": "e932e038400b74bd4a74bb92f997d59f42c8c911cc5aed0db39aca015cee9c6b",
+              "size": 421
+            },
+            "translations/sw.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/sw.json",
+              "sha256": "471453a81a0b25c0167431808dcfe9f7c0dae508d0b1088da43d6590c0c12aac",
+              "size": 415
+            },
+            "translations/th.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/th.json",
+              "sha256": "584c9e8a56b1654bd49a7e43eb088b4341776521d4300b470c15d8c6f16f5a22",
+              "size": 889
+            },
+            "translations/tr.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/tr.json",
+              "sha256": "cc1d886f9d5306321c3710c91acccb3fe8372942956c312663fe940db7e91ed5",
+              "size": 431
+            },
+            "translations/uk.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/uk.json",
+              "sha256": "6a7a7fe00bf6dd27d124c75282f0600a159c3230a7811b6a69c36babc32a9574",
+              "size": 677
+            },
+            "translations/zh.json": {
+              "url": "mods/sonder@dice-d6/1.4.0/translations/zh.json",
+              "sha256": "8ed64a5f4cab1c7490eff85772a04caed11d0a7d4d18755e6c2715d2f1acb822",
+              "size": 335
+            }
+          }
+        }
+      },
+      "strings": {
+        "ar": {
+          "name": "حجر D6",
+          "short": "حجر سداسي الأوجه قياسي ومادة ذهبية لرامي الأحجار ثلاثي الأبعاد.",
+          "full": "يضيف حجرًا سداسي الأوجه قياسيًا إلى رامي الأحجار ثلاثي الأبعاد، بالإضافة إلى مادة ذهبية للأحجار يمكن استخدامها مع أي شكل حجر. الأوجه المتقابلة مجموعها سبعة، وتُجمع النتائج عبر عدة أحجار، وتُبرز الرميات التي تكون كلها ستات أو كلها آحاد."
+        },
+        "be": {
+          "name": "Кубік D6",
+          "short": "Стандартны шасцігранны кубік і залаты матэрыял для 3D-кісткакідаўкі.",
+          "full": "Дадае стандартны шасцігранны кубік у 3D-кісткакідаўку, а таксама залаты матэрыял, які падыходіць для любой формы кубіка. Супрацьлеглыя грані ў суме даюць сем, вынікі сумуюцца па некалькіх кубіках, а кіды толькі шасёрак або толькі адзінак вылучаюцца."
+        },
+        "bn": {
+          "name": "D6 ডাইস",
+          "short": "৩ডি ডাইস রোলারের জন্য একটি স্ট্যান্ডার্ড ছয়-পার্শ্বীয় ডাইস এবং সোনালি উপাদান।",
+          "full": "৩ডি ডাইস রোলারে একটি স্ট্যান্ডার্ড ছয়-পার্শ্বীয় ডাইস যোগ করে, সঙ্গে যেকোনো ডাইস আকারে ব্যবহারযোগ্য সোনালি উপাদান। বিপরীত পৃষ্ঠগুলোর যোগফল সাত, একাধিক ডাইসের ফলাফল যোগ করা হয়, এবং শুধু ছয় বা শুধু একের রোল হাইলাইট করা হয়।"
+        },
+        "cs": {
+          "name": "D6 kostka",
+          "short": "Standardní šestistěnná kostka a zlatý materiál pro 3D házeč kostek.",
+          "full": "Přidává standardní šestistěnnou kostku do 3D házeče kostek a zlatý materiál použitelný s jakýmkoli tvarem kostky. Protilehlé strany dávají dohromady sedm, výsledky se sčítají při více kostkách a hody samých šestek nebo samých jedniček jsou zvýrazněny."
+        },
+        "da": {
+          "name": "D6-terning",
+          "short": "En standard sekshjørnet terning og et guldmateriale til 3D-terningkasteren.",
+          "full": "Tilføjer en standard sekshjørnet terning til 3D-terningkasteren, plus et guldmateriale der kan bruges med alle terningformer. Modstående sider summerer til syv, resultater summeres over flere terninger, og kast med kun seksere eller kun enere fremhæves."
+        },
+        "de": {
+          "name": "W6-Würfel",
+          "short": "Ein standardmäßiger sechsseitiger Würfel und ein goldenes Material für den 3D-Würfelroller.",
+          "full": "Fügt einen standardmäßigen sechsseitigen Würfel zum 3D-Würfelroller hinzu, plus ein goldenes Würfelmaterial für jede Würfelform. Gegenüberliegende Seiten ergeben sieben, Ergebnisse werden über mehrere Würfel summiert, und Würfe mit nur Sechsen oder nur Einsen werden hervorgehoben."
+        },
+        "el": {
+          "name": "Ζάρι D6",
+          "short": "Ένα τυπικό εξάπλευρο ζάρι και ένα χρυσό υλικό για τον 3D ρίχτη ζαριών.",
+          "full": "Προσθέτει ένα τυπικό εξάπλευρο ζάρι στον 3D ρίχτη ζαριών, καθώς και ένα χρυσό υλικό ζαριών που μπορεί να χρησιμοποιηθεί με οποιοδήποτε σχήμα ζαριού. Οι αντίθετες πλευρές αθροίζονται σε επτά, τα αποτελέσματα αθροίζονται σε πολλαπλά ζάρια, και ρίψεις μόνο με εξάρια ή μόνο με ένα επισημαίνονται."
+        },
+        "en": {
+          "name": "D6 Dice",
+          "short": "A classic pip D6 and a gold material for the 3D dice roller.",
+          "full": "Adds a standard six-sided die with classic pip faces to the 3D dice roller, plus a gold dice material usable with any die shape. Opposite faces sum to seven, results are summed across multiple dice, and rolls of all sixes or all ones are highlighted."
+        },
+        "es": {
+          "name": "Dado D6",
+          "short": "Un dado de seis caras estándar y un material dorado para el tirador de dados 3D.",
+          "full": "Añade un dado de seis caras estándar al tirador de dados 3D, además de un material dorado utilizable con cualquier forma de dado. Las caras opuestas suman siete, los resultados se suman entre varios dados, y las tiradas de todos seises o todos unos se resaltan."
+        },
+        "fa": {
+          "name": "تاس D6",
+          "short": "یک تاس استاندارد شش‌وجهی و یک متریال طلایی برای پرتاب‌کننده سه‌بعدی تاس.",
+          "full": "یک تاس استاندارد شش‌وجهی به پرتاب‌کننده سه‌بعدی تاس اضافه می‌کند، به‌همراه یک متریال طلایی تاس که با هر شکل تاسی قابل استفاده است. وجه‌های مقابل مجموعاً هفت می‌شوند، نتایج در چند تاس جمع می‌شوند و پرتاب‌های تمام شش‌ها یا تمام یک‌ها برجسته می‌شوند."
+        },
+        "fi": {
+          "name": "D6-noppa",
+          "short": "Tavallinen kuusisivuinen noppa ja kultainen materiaali 3D-noppaheitin.",
+          "full": "Lisää tavallisen kuusisivuisen nopan 3D-noppaheittimeen sekä kultaisen noppamateriaalin, joka toimii kaikilla noppamuodoilla. Vastakkaiset puolet summautuvat seitsemään, tulokset summataan useista noppista, ja kaikki kuutoset tai kaikki ykköset korostetaan."
+        },
+        "fr": {
+          "name": "Dé D6",
+          "short": "Un dé à six faces standard et un matériau doré pour le lanceur de dés 3D.",
+          "full": "Ajoute un dé à six faces standard au lanceur de dés 3D, ainsi qu'un matériau doré utilisable avec toute forme de dé. Les faces opposées totalisent sept, les résultats sont additionnés sur plusieurs dés, et les jets de tous les six ou tous les un sont mis en évidence."
+        },
+        "he": {
+          "name": "קוביית D6",
+          "short": "קוביית שישה צלעות סטנדרטית וחומר זהב לגלגלת הקוביות התלת-מימדית.",
+          "full": "מוסיף קוביית שישה צלעות סטנדרטית לגלגלת הקוביות התלת-מימדית, וכן חומר זהב לקוביות שניתן להשתמש בו עם כל צורת קובייה. צלעות מנוגדות מסתכמות לשבע, התוצאות מסוכמות על פני מספר קוביות, וגלגולים של כל השישיות או כל האחדים מודגשים."
+        },
+        "hi": {
+          "name": "D6 पासा",
+          "short": "3D पासा रोलर के लिए एक मानक छह-पक्षीय पासा और सुनहरी सामग्री।",
+          "full": "3D पासा रोलर में एक मानक छह-पक्षीय पासा जोड़ता है, साथ ही किसी भी पासा आकार के साथ उपयोग होने वाली सुनहरी सामग्री। विपरीत सतहों का योग सात होता है, परिणाम कई पासों में जोड़े जाते हैं, और केवल छक्के या केवल एक के रोल हाइलाइट किए जाते हैं।"
+        },
+        "id": {
+          "name": "Dadu D6",
+          "short": "Dadu enam sisi standar dan material emas untuk penggulir dadu 3D.",
+          "full": "Menambahkan dadu enam sisi standar ke penggulir dadu 3D, plus material emas yang dapat digunakan dengan bentuk dadu apa pun. Sisi yang berlawanan berjumlah tujuh, hasil dijumlahkan dari beberapa dadu, dan lemparan semua enam atau semua satu disorot."
+        },
+        "it": {
+          "name": "Dado D6",
+          "short": "Un dado a sei facce standard e un materiale dorato per il lanciatore di dadi 3D.",
+          "full": "Aggiunge un dado a sei facce standard al lanciatore di dadi 3D, più un materiale dorato utilizzabile con qualsiasi forma di dado. Le facce opposte sommano sette, i risultati vengono sommati su più dadi, e i tiri di tutti sei o tutti uno sono evidenziati."
+        },
+        "ja": {
+          "name": "D6ダイス",
+          "short": "3Dダイスローラー用の標準的な六面体ダイスと金色のマテリアル。",
+          "full": "3Dダイスローラーに標準的な六面体ダイスを追加し、あらゆるダイス形状で使える金色のマテリアルも提供します。向かい合う面の合計は7、複数ダイスの結果は合算され、すべて6またはすべて1の出目は強調表示されます。"
+        },
+        "ko": {
+          "name": "D6 주사위",
+          "short": "3D 주사위 굴리기용 표준 육면체 주사위와 금색 재질.",
+          "full": "3D 주사위 굴리기에 표준 육면체 주사위를 추가하고, 모든 주사위 형태에 사용할 수 있는 금색 재질도 제공합니다. 맞은편 면의 합은 7이며, 여러 주사위의 결과가 합산되고 모두 6 또는 모두 1인 결과가 강조됩니다."
+        },
+        "nl": {
+          "name": "D6-dobbelsteen",
+          "short": "Een standaard zeszijdige dobbelsteen en een gouden materiaal voor de 3D-dobbelsteenroller.",
+          "full": "Voegt een standaard zeszijdige dobbelsteen toe aan de 3D-dobbelsteenroller, plus een gouden dobbelsteenmateriaal dat met elke dobbelsteenvorm werkt. Tegenoverliggende zijden tellen op tot zeven, resultaten worden opgeteld over meerdere dobbelstenen, en worpen met alle zessen of alle enen worden gemarkeerd."
+        },
+        "no": {
+          "name": "D6-terning",
+          "short": "En standard sekskantet terning og et gullmateriale for 3D-terningkasteren.",
+          "full": "Legger til en standard sekskantet terning til 3D-terningkasteren, pluss et gullmateriale som kan brukes med alle terningformer. Motstående sider summerer til syv, resultater summeres over flere terninger, og kast med bare seksere eller bare enere fremheves."
+        },
+        "pl": {
+          "name": "Kość D6",
+          "short": "Standardowa sześcienna kość i złoty materiał do 3D-rzutnika.",
+          "full": "Dodaje standardową sześcienną kość do 3D-rzutnika, a także złoty materiał działający z dowolną formą kości. Przeciwległe ściany dają w sumie siedem, wyniki są sumowane z wielu kości, a rzuty samych szóstek lub samych jedynek są wyróżniane."
+        },
+        "pt": {
+          "name": "Dado D6",
+          "short": "Um dado de seis faces padrão e um material dourado para o rolador de dados 3D.",
+          "full": "Adiciona um dado de seis faces padrão ao rolador de dados 3D, além de um material dourado utilizável com qualquer forma de dado. Faces opostas somam sete, os resultados são somados entre vários dados, e rolagens de todos os seis ou todos os uns são destacadas."
+        },
+        "ro": {
+          "name": "Zar D6",
+          "short": "Un zar standard cu șase fețe și un material auriu pentru aruncătorul de zaruri 3D.",
+          "full": "Adaugă un zar standard cu șase fețe la aruncătorul de zaruri 3D, plus un material auriu utilizabil cu orice formă de zar. Fețele opuse însumează șapte, rezultatele se adună pe mai multe zaruri, iar aruncările cu toate șasele sau toate unele sunt evidențiate."
+        },
+        "ru": {
+          "name": "Кубик D6",
+          "short": "Стандартный шестигранный кубик и золотой материал для 3D-бросателя костей.",
+          "full": "Добавляет стандартный шестигранный кубик в 3D-бросатель костей, а также золотой материал, применимый к любой форме кубика. Противоположные грани в сумме дают семь, результаты суммируются по нескольким кубикам, а броски только шестёрок или только единиц выделяются."
+        },
+        "sv": {
+          "name": "D6-tärning",
+          "short": "En standardsidig sexsidig tärning och ett guldmaterial för 3D-tärningskastaren.",
+          "full": "Lägger till en standardsidig sexsidig tärning till 3D-tärningskastaren, plus ett guldmaterial som fungerar med alla tärningsformer. Motsatta sidor summerar till sju, resultat summeras över flera tärningar, och kast med bara sexor eller bara ettor markeras."
+        },
+        "sw": {
+          "name": "D6 Dice",
+          "short": "Kete ya pande sita ya kawaida na nyenzo ya dhahabu kwa kikokotoo cha kete cha 3D.",
+          "full": "Inaongeza kete ya pande sita ya kawaida kwenye kikokotoo cha kete cha 3D, pamoja na nyenzo ya dhahabu inayotumika na umbo lolote la kete. Pande zinazokabiliana huongeza saba, matokeo huongezwa katika kete nyingi, na kupiga kwa sita zote au moja zote huangaziwa."
+        },
+        "th": {
+          "name": "ลูกเต๋า D6",
+          "short": "ลูกเต๋าหกเหลี่ยมมาตรฐานและวัสดุสีทองสำหรับเครื่องทอยลูกเต๋า 3D",
+          "full": "เพิ่มลูกเต๋าหกเหลี่ยมมาตรฐานไปยังเครื่องทอยลูกเต๋า 3D พร้อมวัสดุสีทองที่ใช้ได้กับรูปลูกเต๋าทุกแบบ หน้าที่ตรงข้ามรวมกันได้เจ็ด ผลลัพธ์จะถูกรวมจากหลายลูกเต๋า และการทอยที่ได้เลขหกทั้งหมดหรือเลขหนึ่งทั้งหมดจะถูกเน้น"
+        },
+        "tr": {
+          "name": "D6 zarı",
+          "short": "3D zar atıcısı için standart altı yüzlü bir zar ve altın bir malzeme.",
+          "full": "3D zar atıcısına standart altı yüzlü bir zar ekler; ayrıca herhangi bir zar şekliyle kullanılabilen altın bir zar malzemesi sunar. Karşılıklı yüzler yedi verir, sonuçlar birden fazla zar üzerinden toplanır ve yalnızca altılar veya yalnızca birler vurgulanır."
+        },
+        "uk": {
+          "name": "Кубик D6",
+          "short": "Стандартний шестигранний кубик і золотий матеріал для 3D-кидалки кісток.",
+          "full": "Додає стандартний шестигранний кубик до 3D-кидалки кісток, а також золотий матеріал, придатний для будь-якої форми кубика. Протилежні грані в сумі дають сім, результати підсумовуються за кількома кубиками, а кидки лише шісток або лише одиниць виділяються."
+        },
+        "zh": {
+          "name": "D6 骰子",
+          "short": "用于 3D 骰子投掷器的标准六面骰和金色材质。",
+          "full": "为 3D 骰子投掷器添加标准六面骰，并提供可用于任意骰子形状的金色材质。相对面之和为七，多个骰子的结果会相加，并突出显示全 6 或全 1 的投掷。"
+        }
+      }
+    },
+    {
+      "appVersion": ">=2.0.0",
+      "author": {
+        "email": "stanislavsonder@gmail.com",
+        "github": "Stanislavsonder",
+        "name": "Stanislav Sonder"
+      },
+      "capabilities": [
+        "sheetComponents"
+      ],
+      "config": {
+        "groups": [],
+        "options": []
+      },
+      "description": {
+        "full": "t.description.full",
+        "short": "t.description.short"
+      },
+      "image": "cover.jpg",
+      "entry": "bundle.mjs",
+      "id": "sonder@relationships",
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "nl",
+        "sv",
+        "no",
+        "da",
+        "fi",
+        "ru",
+        "be",
+        "uk",
+        "pl",
+        "cs",
+        "ro",
+        "el",
+        "tr",
+        "he",
+        "ar",
+        "fa",
+        "sw",
+        "zh",
+        "hi",
+        "bn",
+        "ja",
+        "ko",
+        "id",
+        "th"
+      ],
+      "loadPriority": 100,
+      "name": "t.name",
+      "sdk": "^3.0.0",
+      "tags": [
+        "character-sheet"
+      ],
+      "version": "1.1.0",
+      "latestVersion": "1.1.0",
+      "publishedAt": "2026-12-28T19:35:53.791Z",
+      "files": {
+        "bundle.mjs": {
+          "url": "mods/sonder@relationships/1.1.0/bundle.mjs",
+          "sha256": "87035c77c516120437f94452138628cdc34123d59468e659d7cb6e863dd7b704",
+          "size": 38742
+        },
+        "manifest.json": {
+          "url": "mods/sonder@relationships/1.1.0/manifest.json",
+          "sha256": "6bfeb9ed53570c24022cb77ded4e398efc335047232bdd848d64bdcf91aa1ce8",
+          "size": 767
+        },
+        "cover.jpg": {
+          "url": "mods/sonder@relationships/1.1.0/cover.jpg",
+          "sha256": "6ab1940941646d69e714cf756494f9e4564dcb463b3ffdbb706b96eb5556c5ad",
+          "size": 225505
+        },
+        "translations/ar.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/ar.json",
+          "sha256": "a9c1189376d58dd1ec20413b7c0fcd4fad423db7026f1ee619c20aaf12a6ad06",
+          "size": 888
+        },
+        "translations/be.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/be.json",
+          "sha256": "fc4265207fb88f748724e8a8cf95004f120595a55f64f6d04b3f817cf95c906f",
+          "size": 1058
+        },
+        "translations/bn.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/bn.json",
+          "sha256": "60ee60095c881ffb10d016fab68c4bb453e6762ce68bf02e6c3b9841b57f0235",
+          "size": 1413
+        },
+        "translations/cs.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/cs.json",
+          "sha256": "b71696cb38a0174de73d58f136068794206e1a2c32c02503c077cb9a1554be15",
+          "size": 748
+        },
+        "translations/da.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/da.json",
+          "sha256": "360b480c38893d29e3c97b33943a1f000393dfce011209cbbf5202b50b3c6970",
+          "size": 813
+        },
+        "translations/de.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/de.json",
+          "sha256": "3cd621fc434baa5b4d9c1e192d73acf7d1d181b20e772a6c14b300abfd76e8e1",
+          "size": 851
+        },
+        "translations/el.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/el.json",
+          "sha256": "2854f5177c1fb31ec9942690d4b8131c094e95f4456062a461d3a42b54795012",
+          "size": 1113
+        },
+        "translations/en.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/en.json",
+          "sha256": "47b91ba56c9983a48852c86f93bfdba881f501284e20dc5da180e7a0f758b586",
+          "size": 765
+        },
+        "translations/es.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/es.json",
+          "sha256": "f50a2247870beec021c67fc965c3c1dddab6ac407fe997a01c3067c260321aa3",
+          "size": 820
+        },
+        "translations/fa.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/fa.json",
+          "sha256": "42ea7cb9ac46b8066db083224092ef9db7ed2e81d54814386930fff904f5ca63",
+          "size": 1025
+        },
+        "translations/fi.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/fi.json",
+          "sha256": "44ec11f4d0f050c2b30d9b7e6db0cee7e2ec2914416b30fd199107f54f030933",
+          "size": 748
+        },
+        "translations/fr.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/fr.json",
+          "sha256": "a41cb3a4fbb4d73a4e9ea487a36def99f383aea2743cc6b11358bc12574673b4",
+          "size": 837
+        },
+        "translations/he.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/he.json",
+          "sha256": "3f5f95afd6f8b59d6714605144090a2e517ae834e9bc9bd8d4fba56921fe5fb8",
+          "size": 864
+        },
+        "translations/hi.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/hi.json",
+          "sha256": "91ebbe4964c9f108e6dbf3af2b8234b4488bc9af3091f39329044e768203e6f9",
+          "size": 1291
+        },
+        "translations/id.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/id.json",
+          "sha256": "55e1ecef6f98b91de7bfa3a2ace6ec4e2e5ca457660a348105204de01f4c7bda",
+          "size": 776
+        },
+        "translations/it.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/it.json",
+          "sha256": "f980e01678dc60eb074eaaeaa60ff6e99b3be822f1e6c94170826e4e82ca7a26",
+          "size": 814
+        },
+        "translations/ja.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/ja.json",
+          "sha256": "c39da676a41862010b8371987b60d796a76a4732484c00ba8df077f36a358e55",
+          "size": 935
+        },
+        "translations/ko.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/ko.json",
+          "sha256": "db4990877902cd50abf0f743a377095c7d3a4c8acd93effeecf85175eb40bc90",
+          "size": 879
+        },
+        "translations/nl.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/nl.json",
+          "sha256": "359db5c547e6cff0dc6cddbc8ed6efce89e97a9857f2f8967b884da342bdea7b",
+          "size": 801
+        },
+        "translations/no.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/no.json",
+          "sha256": "da46fcf6a3b6528cc447495ae8c5a935138d1f5b65addbae813809c6fcddf6e7",
+          "size": 822
+        },
+        "translations/pl.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/pl.json",
+          "sha256": "7025730cfa045ebc0d2610c698d8c48a54ae1ee94249a4758976e77fd47e392f",
+          "size": 782
+        },
+        "translations/pt.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/pt.json",
+          "sha256": "40c857616c1f399ee429cfd091c896c4d800df7dffa05d3a9eb579368cda89e5",
+          "size": 820
+        },
+        "translations/ro.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/ro.json",
+          "sha256": "37a695f732e3f65280de43191701e6b112aa63846629058535b8ce6596708013",
+          "size": 833
+        },
+        "translations/ru.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/ru.json",
+          "sha256": "92dc7db5c0e7441392d0065ba9fbec246bffb94d710e72c29720ad770810eb11",
+          "size": 1088
+        },
+        "translations/sv.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/sv.json",
+          "sha256": "7c0ac55aba8fac2128f5e03ddf91ebd2c322de32b2b76cec7ff37d029fe34f6b",
+          "size": 802
+        },
+        "translations/sw.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/sw.json",
+          "sha256": "f981e6d67b149111ab05e5c31a3db9288ded1f8514361708e44da639e4d28ab3",
+          "size": 761
+        },
+        "translations/th.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/th.json",
+          "sha256": "ebf66b19289c38ce2c8a7b8b0a842c876951c20967ce0d2009a1fe7cfe506548",
+          "size": 1464
+        },
+        "translations/tr.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/tr.json",
+          "sha256": "861546dc23d43b80b806fd2dc7ce032485392ff628dc36ce654e5b97d0c9ecdb",
+          "size": 814
+        },
+        "translations/uk.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/uk.json",
+          "sha256": "488b5203b39277c6cadc2920b2bfe8abfa8ea41e2e355602671e3c98fa5b0f86",
+          "size": 1069
+        },
+        "translations/zh.json": {
+          "url": "mods/sonder@relationships/1.1.0/translations/zh.json",
+          "sha256": "80e9a7c0fba84c3a2b4e52e485f3c3befc07742f7875445b64c8565d371121a3",
+          "size": 759
+        },
+        "README.md": {
+          "url": "mods/sonder@relationships/1.1.0/README.md",
+          "sha256": "3eefd033ec4212cfaf5afdec7377a5099e05faabc8e84a8ff683ee216cb973ac",
+          "size": 1071
+        },
+        "CHANGELOG.md": {
+          "url": "mods/sonder@relationships/1.1.0/CHANGELOG.md",
+          "sha256": "013b32775d544ab1ccb2ce35b55f64ec38ebf142bdc6d8634ea9144ba7ad3122",
+          "size": 290
+        }
+      },
+      "readmeUrl": "mods/sonder@relationships/1.1.0/README.md",
+      "versions": [
+        "1.1.0"
+      ],
+      "releases": {
+        "1.1.0": {
+          "version": "1.1.0",
+          "appVersion": ">=2.0.0",
+          "sdk": "^3.0.0",
+          "files": {
+            "CHANGELOG.md": {
+              "url": "mods/sonder@relationships/1.1.0/CHANGELOG.md",
+              "sha256": "013b32775d544ab1ccb2ce35b55f64ec38ebf142bdc6d8634ea9144ba7ad3122",
+              "size": 290
+            },
+            "README.md": {
+              "url": "mods/sonder@relationships/1.1.0/README.md",
+              "sha256": "3eefd033ec4212cfaf5afdec7377a5099e05faabc8e84a8ff683ee216cb973ac",
+              "size": 1071
+            },
+            "bundle.mjs": {
+              "url": "mods/sonder@relationships/1.1.0/bundle.mjs",
+              "sha256": "87035c77c516120437f94452138628cdc34123d59468e659d7cb6e863dd7b704",
+              "size": 38742
+            },
+            "cover.jpg": {
+              "url": "mods/sonder@relationships/1.1.0/cover.jpg",
+              "sha256": "6ab1940941646d69e714cf756494f9e4564dcb463b3ffdbb706b96eb5556c5ad",
+              "size": 225505
+            },
+            "manifest.json": {
+              "url": "mods/sonder@relationships/1.1.0/manifest.json",
+              "sha256": "6bfeb9ed53570c24022cb77ded4e398efc335047232bdd848d64bdcf91aa1ce8",
+              "size": 767
+            },
+            "translations/ar.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/ar.json",
+              "sha256": "a9c1189376d58dd1ec20413b7c0fcd4fad423db7026f1ee619c20aaf12a6ad06",
+              "size": 888
+            },
+            "translations/be.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/be.json",
+              "sha256": "fc4265207fb88f748724e8a8cf95004f120595a55f64f6d04b3f817cf95c906f",
+              "size": 1058
+            },
+            "translations/bn.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/bn.json",
+              "sha256": "60ee60095c881ffb10d016fab68c4bb453e6762ce68bf02e6c3b9841b57f0235",
+              "size": 1413
+            },
+            "translations/cs.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/cs.json",
+              "sha256": "b71696cb38a0174de73d58f136068794206e1a2c32c02503c077cb9a1554be15",
+              "size": 748
+            },
+            "translations/da.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/da.json",
+              "sha256": "360b480c38893d29e3c97b33943a1f000393dfce011209cbbf5202b50b3c6970",
+              "size": 813
+            },
+            "translations/de.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/de.json",
+              "sha256": "3cd621fc434baa5b4d9c1e192d73acf7d1d181b20e772a6c14b300abfd76e8e1",
+              "size": 851
+            },
+            "translations/el.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/el.json",
+              "sha256": "2854f5177c1fb31ec9942690d4b8131c094e95f4456062a461d3a42b54795012",
+              "size": 1113
+            },
+            "translations/en.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/en.json",
+              "sha256": "47b91ba56c9983a48852c86f93bfdba881f501284e20dc5da180e7a0f758b586",
+              "size": 765
+            },
+            "translations/es.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/es.json",
+              "sha256": "f50a2247870beec021c67fc965c3c1dddab6ac407fe997a01c3067c260321aa3",
+              "size": 820
+            },
+            "translations/fa.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/fa.json",
+              "sha256": "42ea7cb9ac46b8066db083224092ef9db7ed2e81d54814386930fff904f5ca63",
+              "size": 1025
+            },
+            "translations/fi.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/fi.json",
+              "sha256": "44ec11f4d0f050c2b30d9b7e6db0cee7e2ec2914416b30fd199107f54f030933",
+              "size": 748
+            },
+            "translations/fr.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/fr.json",
+              "sha256": "a41cb3a4fbb4d73a4e9ea487a36def99f383aea2743cc6b11358bc12574673b4",
+              "size": 837
+            },
+            "translations/he.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/he.json",
+              "sha256": "3f5f95afd6f8b59d6714605144090a2e517ae834e9bc9bd8d4fba56921fe5fb8",
+              "size": 864
+            },
+            "translations/hi.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/hi.json",
+              "sha256": "91ebbe4964c9f108e6dbf3af2b8234b4488bc9af3091f39329044e768203e6f9",
+              "size": 1291
+            },
+            "translations/id.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/id.json",
+              "sha256": "55e1ecef6f98b91de7bfa3a2ace6ec4e2e5ca457660a348105204de01f4c7bda",
+              "size": 776
+            },
+            "translations/it.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/it.json",
+              "sha256": "f980e01678dc60eb074eaaeaa60ff6e99b3be822f1e6c94170826e4e82ca7a26",
+              "size": 814
+            },
+            "translations/ja.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/ja.json",
+              "sha256": "c39da676a41862010b8371987b60d796a76a4732484c00ba8df077f36a358e55",
+              "size": 935
+            },
+            "translations/ko.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/ko.json",
+              "sha256": "db4990877902cd50abf0f743a377095c7d3a4c8acd93effeecf85175eb40bc90",
+              "size": 879
+            },
+            "translations/nl.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/nl.json",
+              "sha256": "359db5c547e6cff0dc6cddbc8ed6efce89e97a9857f2f8967b884da342bdea7b",
+              "size": 801
+            },
+            "translations/no.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/no.json",
+              "sha256": "da46fcf6a3b6528cc447495ae8c5a935138d1f5b65addbae813809c6fcddf6e7",
+              "size": 822
+            },
+            "translations/pl.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/pl.json",
+              "sha256": "7025730cfa045ebc0d2610c698d8c48a54ae1ee94249a4758976e77fd47e392f",
+              "size": 782
+            },
+            "translations/pt.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/pt.json",
+              "sha256": "40c857616c1f399ee429cfd091c896c4d800df7dffa05d3a9eb579368cda89e5",
+              "size": 820
+            },
+            "translations/ro.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/ro.json",
+              "sha256": "37a695f732e3f65280de43191701e6b112aa63846629058535b8ce6596708013",
+              "size": 833
+            },
+            "translations/ru.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/ru.json",
+              "sha256": "92dc7db5c0e7441392d0065ba9fbec246bffb94d710e72c29720ad770810eb11",
+              "size": 1088
+            },
+            "translations/sv.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/sv.json",
+              "sha256": "7c0ac55aba8fac2128f5e03ddf91ebd2c322de32b2b76cec7ff37d029fe34f6b",
+              "size": 802
+            },
+            "translations/sw.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/sw.json",
+              "sha256": "f981e6d67b149111ab05e5c31a3db9288ded1f8514361708e44da639e4d28ab3",
+              "size": 761
+            },
+            "translations/th.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/th.json",
+              "sha256": "ebf66b19289c38ce2c8a7b8b0a842c876951c20967ce0d2009a1fe7cfe506548",
+              "size": 1464
+            },
+            "translations/tr.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/tr.json",
+              "sha256": "861546dc23d43b80b806fd2dc7ce032485392ff628dc36ce654e5b97d0c9ecdb",
+              "size": 814
+            },
+            "translations/uk.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/uk.json",
+              "sha256": "488b5203b39277c6cadc2920b2bfe8abfa8ea41e2e355602671e3c98fa5b0f86",
+              "size": 1069
+            },
+            "translations/zh.json": {
+              "url": "mods/sonder@relationships/1.1.0/translations/zh.json",
+              "sha256": "80e9a7c0fba84c3a2b4e52e485f3c3befc07742f7875445b64c8565d371121a3",
+              "size": 759
+            }
+          }
+        }
+      },
+      "strings": {
+        "ar": {
+          "name": "العلاقات",
+          "short": "تتبّع علاقات شخصيتك",
+          "full": "تتبّع علاقات شخصيتك: من هم وما الذي يربطهم بها."
+        },
+        "be": {
+          "name": "Адносіны",
+          "short": "Адсочвайце адносіны вашага персанажа",
+          "full": "Адсочвайце адносіны вашага персанажа: хто гэтыя людзі і што іх звязвае."
+        },
+        "bn": {
+          "name": "সম্পর্কসমূহ",
+          "short": "আপনার চরিত্রের সম্পর্কগুলি ট্র্যাক করুন",
+          "full": "আপনার চরিত্রের সম্পর্কগুলি ট্র্যাক করুন: তারা কে এবং তাদের সংযুক্ত করে কী।"
+        },
+        "cs": {
+          "name": "Vztahy",
+          "short": "Sledujte vztahy své postavy",
+          "full": "Sledujte vztahy své postavy: kdo tito lidé jsou a co je spojuje."
+        },
+        "da": {
+          "name": "Relationer",
+          "short": "Hold styr på din karakters relationer",
+          "full": "Hold styr på din karakters relationer: hvem de er, og hvad der forbinder dem."
+        },
+        "de": {
+          "name": "Beziehungen",
+          "short": "Verfolge die Beziehungen deines Charakters",
+          "full": "Verfolge die Beziehungen deines Charakters: wer sie sind und was sie verbindet."
+        },
+        "el": {
+          "name": "Σχέσεις",
+          "short": "Παρακολουθήστε τις σχέσεις του χαρακτήρα σας",
+          "full": "Παρακολουθήστε τις σχέσεις του χαρακτήρα σας: ποιοι είναι και τι τους συνδέει."
+        },
+        "en": {
+          "name": "Relationships",
+          "short": "Track your character's relationships",
+          "full": "Track your character's relationships: who they are, and what connects them."
+        },
+        "es": {
+          "name": "Relaciones",
+          "short": "Registra las relaciones de tu personaje",
+          "full": "Registra las relaciones de tu personaje: quiénes son y qué los conecta."
+        },
+        "fa": {
+          "name": "روابط",
+          "short": "روابط شخصیت خود را دنبال کنید",
+          "full": "روابط شخصیت خود را دنبال کنید: چه کسانی هستند و چه چیزی آن‌ها را به هم پیوند می‌دهد."
+        },
+        "fi": {
+          "name": "Suhteet",
+          "short": "Seuraa hahmosi suhteita",
+          "full": "Seuraa hahmosi suhteita: keitä he ovat ja mikä yhdistää heidät."
+        },
+        "fr": {
+          "name": "Relations",
+          "short": "Suivez les relations de votre personnage",
+          "full": "Suivez les relations de votre personnage : qui elles sont et ce qui les relie."
+        },
+        "he": {
+          "name": "קשרים",
+          "short": "עקוב אחר הקשרים של הדמות שלך",
+          "full": "עקוב אחר הקשרים של הדמות שלך: מי הם ומה מחבר ביניהם."
+        },
+        "hi": {
+          "name": "संबंध",
+          "short": "अपने पात्र के संबंधों को ट्रैक करें",
+          "full": "अपने पात्र के संबंधों को ट्रैक करें: वे कौन हैं और उन्हें क्या जोड़ता है।"
+        },
+        "id": {
+          "name": "Hubungan",
+          "short": "Lacak hubungan karakter Anda",
+          "full": "Lacak hubungan karakter Anda: siapa mereka dan apa yang menghubungkan mereka."
+        },
+        "it": {
+          "name": "Relazioni",
+          "short": "Tieni traccia delle relazioni del tuo personaggio",
+          "full": "Tieni traccia delle relazioni del tuo personaggio: chi sono e cosa li collega."
+        },
+        "ja": {
+          "name": "人間関係",
+          "short": "キャラクターの人間関係を記録します",
+          "full": "キャラクターの人間関係を記録しましょう。相手が誰で、どうつながっているかを管理できます。"
+        },
+        "ko": {
+          "name": "인간관계",
+          "short": "캐릭터의 인간관계를 기록하세요",
+          "full": "캐릭터의 인간관계를 기록하세요: 그들이 누구인지, 그리고 무엇이 그들을 연결하는지."
+        },
+        "nl": {
+          "name": "Relaties",
+          "short": "Houd de relaties van je personage bij",
+          "full": "Houd de relaties van je personage bij: wie ze zijn en wat hen verbindt."
+        },
+        "no": {
+          "name": "Relasjoner",
+          "short": "Hold oversikt over karakterens relasjoner",
+          "full": "Hold oversikt over karakterens relasjoner: hvem de er og hva som knytter dem sammen."
+        },
+        "pl": {
+          "name": "Relacje",
+          "short": "Śledź relacje swojej postaci",
+          "full": "Śledź relacje swojej postaci: kim są te osoby i co je łączy."
+        },
+        "pt": {
+          "name": "Relações",
+          "short": "Acompanhe as relações da sua personagem",
+          "full": "Acompanhe as relações da sua personagem: quem são e o que as liga."
+        },
+        "ro": {
+          "name": "Relații",
+          "short": "Urmărește relațiile personajului tău",
+          "full": "Urmărește relațiile personajului tău: cine sunt acestea și ce le leagă."
+        },
+        "ru": {
+          "name": "Отношения",
+          "short": "Отслеживайте отношения вашего персонажа",
+          "full": "Отслеживайте отношения вашего персонажа: кто эти люди и что их связывает."
+        },
+        "sv": {
+          "name": "Relationer",
+          "short": "Håll koll på din karaktärs relationer",
+          "full": "Håll koll på din karaktärs relationer: vilka de är och vad som förenar dem."
+        },
+        "sw": {
+          "name": "Uhusiano",
+          "short": "Fuatilia uhusiano wa mhusika wako",
+          "full": "Fuatilia uhusiano wa mhusika wako: walio nao na kinachowaunganisha."
+        },
+        "th": {
+          "name": "ความสัมพันธ์",
+          "short": "บันทึกความสัมพันธ์ของตัวละครของคุณ",
+          "full": "บันทึกความสัมพันธ์ของตัวละครของคุณ: พวกเขาคือใครและอะไรที่เชื่อมโยงพวกเขา"
+        },
+        "tr": {
+          "name": "İlişkiler",
+          "short": "Karakterinizin ilişkilerini takip edin",
+          "full": "Karakterinizin ilişkilerini takip edin: kim oldukları ve onları neyin bağladığı."
+        },
+        "uk": {
+          "name": "Стосунки",
+          "short": "Відстежуйте стосунки вашого персонажа",
+          "full": "Відстежуйте стосунки вашого персонажа: хто ці люди і що їх пов'язує."
+        },
+        "zh": {
+          "name": "人际关系",
+          "short": "记录你角色的人际关系",
+          "full": "记录你角色的人际关系：他们是谁，以及是什么将他们联系在一起。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+	"appVersion": ">=2.0.0",
+	"author": {
+		"github": "RPGtMate",
+		"name": "RPGtMate"
+	},
+	"capabilities": [
+		"sheetComponents"
+	],
+	"config": {
+		"groups": [],
+		"options": [
+			{
+				"default": 3,
+				"id": "free-stunts",
+				"limits": {
+					"min": 0,
+					"max": 10,
+					"step": 1
+				},
+				"name": "t.config.free-stunts.name",
+				"tooltip": "t.config.free-stunts.tooltip",
+				"type": "number"
+			}
+		]
+	},
+	"description": {
+		"full": "t.description.full",
+		"short": "t.description.short"
+	},
+	"entry": "bundle.mjs",
+	"id": "rpgtmate@community-library",
+	"image": "cover.png",
+	"languages": [
+		"en",
+		"ru"
+	],
+	"loadPriority": 100,
+	"name": "t.name",
+	"sdk": "^3.0.0",
+	"tags": [
+		"character-sheet",
+		"aspects",
+		"stunts"
+	],
+	"version": "1.2.1"
+}

@@ -1,0 +1,37 @@
+{
+	"name": "AI on this phone",
+	"description": {
+		"short": "A model on the phone itself for the AI mods: no internet, no account",
+		"full": "Lets the AI mods use a model that runs on the phone itself. It checks the memory and the free space, recommends one of three models and measures how fast it answers. After the download it works without internet, and nothing you write leaves the phone. It needs an Android build of the app that contains the part for models, and a phone with at least 4 GB of memory; 8 GB is better."
+	},
+	"about": "Works without internet after one download. Nothing leaves the phone.",
+	"privacy": "The model runs on this phone. After the download it needs no internet, and nothing you write leaves the phone.",
+	"unsupported": "This version of the app or this device cannot run a model. Use Gemini or OpenRouter instead.",
+	"device": "This phone: {memory} GB of memory, {space} GB free space.",
+	"recommended": "Best choice: {name}.",
+	"tooSmall": "There is not enough memory for any of the models. Use Gemini or OpenRouter instead.",
+	"metered": "Download over mobile data too",
+	"models": {
+		"gemma": "The best answers, also in other languages than English.",
+		"qwen": "Good in English, makes mistakes in other languages.",
+		"qwen-small": "For phones with little memory. Simple ideas in English only; for other languages take Gemini or OpenRouter."
+	},
+	"size": "Download: {size} GB.",
+	"noMemory": "Needs a phone with more memory.",
+	"noSpace": "There is not enough free space.",
+	"speed": "Six names took {seconds} s ({on}).",
+	"loading": "{done} of {size} GB. You can leave the app: the download goes on.",
+	"wait": {
+		"wifi": "Waiting for Wi-Fi. To go on over mobile data, turn on the switch above.",
+		"network": "No internet connection. The download goes on by itself when it is back.",
+		"retry": "The connection broke. Trying again from the same place…"
+	},
+	"checking": "Checking the file…",
+	"failed": "The download did not work. Try again.",
+	"download": "Download",
+	"use": "Use this one",
+	"test": "Test the speed",
+	"delete": "Delete",
+	"cancel": "Cancel",
+	"problem": "It did not work:"
+}

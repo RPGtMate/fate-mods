@@ -1,0 +1,57 @@
+{
+	"name": "Approaches",
+	"description": {
+		"short": "Six approaches in place of skills, for any Fate rules",
+		"full": "The six approaches with their bonuses: Careful, Clever, Flashy, Forceful, Quick and Sneaky. They come from Fate Accelerated, but also work with Fate Core and Fate Condensed. Turn off the built-in skills if the approaches replace them."
+	},
+	"config": {
+		"max-level": {
+			"name": "Highest approach bonus",
+			"tooltip": "An approach cannot be raised above this number."
+		}
+	},
+	"label": "Approaches",
+	"close": "Close",
+	"up": "Raise",
+	"down": "Lower",
+	"start": "At the start: one +3, two +2, two +1, one 0.",
+	"approach": {
+		"careful": {
+			"name": "Careful",
+			"text": "Attention to detail, precision, patience. Aim a long shot, stand watch, disarm an alarm."
+		},
+		"clever": {
+			"name": "Clever",
+			"text": "Think fast, solve problems, account for complex things. Find a weak spot, fix a machine, break a cipher."
+		},
+		"flashy": {
+			"name": "Flashy",
+			"text": "Draw attention, act with style. Inspire a crowd, provoke someone, put on a show."
+		},
+		"forceful": {
+			"name": "Forceful",
+			"text": "Brute strength and pressure. Break a door, lift a rock, wrestle a bear."
+		},
+		"quick": {
+			"name": "Quick",
+			"text": "Speed and dexterity. Dodge an arrow, strike first, make it before the blast."
+		},
+		"sneaky": {
+			"name": "Sneaky",
+			"text": "Misdirection, stealth, tricks. Lie to a guard, pick a pocket, feint in a fight."
+		}
+	},
+	"ladder": {
+		"0": "Mediocre",
+		"1": "Average",
+		"2": "Fair",
+		"3": "Good",
+		"4": "Great",
+		"5": "Superb",
+		"6": "Fantastic",
+		"7": "Epic",
+		"8": "Legendary",
+		"9": "Legendary +1",
+		"10": "Legendary +2"
+	}
+}

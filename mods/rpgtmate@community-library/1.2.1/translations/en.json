@@ -1,0 +1,93 @@
+{
+	"name": "Community library",
+	"description": {
+		"short": "Ready aspects, traits and stunts to choose from",
+		"full": "Ready aspects, traits and stunts from the open Fate books and our own, for any Fate rules. Search, choose a setting or the rules, and tap an entry to add it. A character without the built-in stunts gets a stunt list of its own here."
+	},
+	"own": "Our own",
+	"theme": {
+		"any": "Any setting",
+		"fantasy": "Fantasy",
+		"space": "Space",
+		"modern": "Modern",
+		"horror": "Horror",
+		"pirates": "Swashbuckling",
+		"war": "Command and war",
+		"body": "Disability and devices"
+	},
+	"changes": "The texts are taken from these books. Some are shortened or grouped differently; translations are ours. Evil Hat Productions does not endorse this mod.",
+	"aspect": "Ready aspects",
+	"stunt": "Ready stunts",
+	"search": "Search",
+	"all": "All",
+	"setting": "Setting",
+	"close": "Close",
+	"nothing": "Nothing found",
+	"authors": "Sources and licence",
+	"type": {
+		"high-concept": "High concept",
+		"trouble": "Trouble",
+		"other": "Other"
+	},
+	"config": {
+		"free-stunts": {
+			"name": "Free stunts",
+			"tooltip": "Each stunt above this number lowers refresh by 1."
+		}
+	},
+	"rules": "Rules",
+	"allRules": "Any rules",
+	"academics": "Academics",
+	"ownStunts": {
+		"empty": "No stunts yet",
+		"addStunt": "Add a stunt",
+		"editStunt": "Edit stunt",
+		"own": "Your own stunt",
+		"count": "Stunts: {count}, free: {free}",
+		"refresh": "Refresh is lower by {value}",
+		"newSession": "New session",
+		"ready": "Ready to use",
+		"used": "Already used",
+		"confirmRemove": "Remove the stunt “{value}”?",
+		"form": {
+			"name": "Name",
+			"approach": "Approach",
+			"anyApproach": "Any",
+			"kind": "Kind",
+			"text": "How it works",
+			"fill": "Insert template",
+			"save": "Save",
+			"add": "Add",
+			"remove": "Remove",
+			"nameRequired": "Write a name."
+		},
+		"kind": {
+			"bonus": "+2 bonus",
+			"session": "Once per session",
+			"other": "Other"
+		},
+		"template": {
+			"bonus": "Because I [special trait], I get +2 when I {approach} [attack / defend / overcome / create an advantage] when [circumstance].",
+			"session": "Because I [special trait], once per game session I can [something cool].",
+			"other": ""
+		},
+		"adverb": {
+			"careful": "carefully",
+			"clever": "cleverly",
+			"flashy": "flashily",
+			"forceful": "forcefully",
+			"quick": "quickly",
+			"sneaky": "sneakily",
+			"any": "[how]"
+		},
+		"label": "Stunts"
+	},
+	"approach": {
+		"careful": "Careful",
+		"clever": "Clever",
+		"flashy": "Flashy",
+		"forceful": "Forceful",
+		"quick": "Quick",
+		"sneaky": "Sneaky"
+	}
+}

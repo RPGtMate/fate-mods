@@ -1,0 +1,7 @@
+{
+	"name": "Fate Accelerated",
+	"description": {
+		"short": "One stress track with boxes 1, 2 and 3",
+		"full": "Sets the sheet up for Fate Accelerated: one stress track with three boxes worth 1, 2 and 3. Add the Approaches mod to use approaches in place of skills. When this mod is removed, the usual stress boxes come back."
+	}
+}

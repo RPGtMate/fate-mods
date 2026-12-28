@@ -1,0 +1,22 @@
+{
+	"name": "AI: OpenRouter",
+	"description": {
+		"short": "Hundreds of online models for the AI mods, with your own key",
+		"full": "Lets the AI mods use OpenRouter, one service with hundreds of models from different companies. You need your own key; some models are free. The key stays on this device. What an AI mod asks about, such as your character's aspects, is sent to OpenRouter and to the company that runs the model."
+	},
+	"about": "Online, with your own key. Many models, some of them free.",
+	"privacy": "Your requests go to OpenRouter and to the company that runs the model, together with what they need from the character.",
+	"howTo": "Get a key here:",
+	"key": "Key",
+	"save": "Save the key",
+	"hasKey": "The key is saved on this device only.",
+	"forget": "Delete the key",
+	"model": "Model",
+	"anyFree": "any free model",
+	"free": "free",
+	"choose": "Choose a model",
+	"search": "Search",
+	"noList": "The list of models could not be loaded.",
+	"keep": "Also allow services that may keep my texts or train on them",
+	"keepHint": "Free models usually need this. If no model is available, turn it on or choose a paid model."
+}

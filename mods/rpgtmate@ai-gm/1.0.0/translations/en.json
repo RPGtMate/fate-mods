@@ -1,0 +1,13 @@
+{
+	"name": "AI for the GM",
+	"description": { "short": "A recap of the game and quick NPCs", "full": "Adds two buttons for the game master to the multiplayer game: a recap made from the in-game chat, and non-player characters with a name, aspects and manners. Whispers and hidden rolls are never used. The strength of an NPC follows the rules, not the AI. Needs the AI extension, one AI mod and the multiplayer mod." },
+	"recap": "Recap",
+	"recapTitle": "What happened",
+	"recapNote": "Goes to the in-game chat when you accept it",
+	"nothing": "There is nothing in the in-game chat yet.",
+	"npc": "NPC ideas",
+	"npcWho": "Who do you need?",
+	"npcHint": "an innkeeper who knows too much",
+	"strength": "Strength",
+	"strengths": { "average": "Average (+1)", "fair": "Fair (+2)", "good": "Good (+3)", "great": "Great (+4)" }
+}
