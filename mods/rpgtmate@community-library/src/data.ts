@@ -20,6 +20,28 @@ export function freeStunts(character: Character): number {
 	return Number.isFinite(value) ? value : 3
 }
 
+/** An entry of the character that came from this idea, in whichever language it was taken. */
+const isFrom = (idea: Idea) => (one: { name: string }) => one.name === idea.name || one.name === idea.original
+
+/** Whether the player has rewritten the text since: then it is asked before it is removed. */
+export function isChanged(character: Character, kind: Kind, idea: Idea): boolean {
+	const listed = kind === 'aspect' ? (character.aspects ?? []) : (character.stunts ?? [])
+	const texts = [...listed.filter(isFrom(idea)).map(one => one.description), ...(kind === 'stunt' ? readStunts(character).filter(isFrom(idea)).map(one => one.text) : [])]
+	return texts.some(text => text !== idea.description)
+}
+
+/** The opposite of `take`. */
+export function drop(character: Character, kind: Kind, idea: Idea): void {
+	const others = (one: { name: string }) => !isFrom(idea)(one)
+	if (kind === 'aspect') {
+		if (character.aspects) character.aspects = character.aspects.filter(others)
+		return
+	}
+	if (character.stunts) character.stunts = character.stunts.filter(others)
+	const own = readStunts(character)
+	if (own.some(isFrom(idea))) writeStunts(character, own.filter(others))
+}
+
 export const takenNames = (character: Character, kind: Kind) =>
 	new Set((kind === 'aspect' ? (character.aspects ?? []) : [...(character.stunts ?? []), ...readStunts(character)]).map(one => one.name))
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1
+
+- A second tap on a ready aspect or stunt takes it off again. If you have rewritten it, you are asked first.
+- The button that saves your own stunt has its name back.
+
 ## 1.2.0
 
 - Other mods can use the ideas: `context.shared['rpgtmate@community-library']`.

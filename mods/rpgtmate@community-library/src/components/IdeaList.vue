@@ -3,13 +3,13 @@ import { computed, inject, ref, type Ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Character, FateContext } from '@fate-app/mod-types'
 import { IonSearchbar, IonSelect, IonSelectOption } from '@ionic/vue'
-import { k, take, takenNames } from '../data'
+import { drop, isChanged, k, take, takenNames } from '../data'
 import { getIdeas, NOTICES, RULES, type Idea, type Kind, type Rules } from '../library'
 
 const { kind } = defineProps<{ kind: Kind }>()
 const character = defineModel<Character>({ required: true })
 
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 const context = inject<Ref<FateContext>>('context')!
 const text = ref('')
 const theme = ref('')
@@ -28,6 +28,13 @@ const rules = ref<Rules | ''>(kind === 'stunt' ? rulesNow() : '')
 const rank = (idea: Idea) => (idea.skillId && character.value.skills?.[idea.skillId]) || 0
 const taken = computed(() => takenNames(character.value, kind))
 const isTaken = (idea: Idea) => taken.value.has(idea.name) || taken.value.has(idea.original)
+
+/** A tap adds the idea, a second tap takes it off again. */
+function toggle(idea: Idea) {
+	if (!isTaken(idea)) return take(character.value, kind, idea, hasSkill)
+	if (isChanged(character.value, kind, idea) && !window.confirm(`${t(k('ownStunts.form.remove'))}: ${idea.name}?`)) return
+	drop(character.value, kind, idea)
+}
 
 /** The best skills of the character first. */
 const usable = computed(() =>
@@ -93,8 +100,9 @@ const shown = computed(() => {
 				class="idea"
 				dir="auto"
 				data-testid="library-idea"
-				:disabled="isTaken(one)"
-				@click="take(character, kind, one, hasSkill)"
+				:class="{ taken: isTaken(one) }"
+				:aria-pressed="isTaken(one)"
+				@click="toggle(one)"
 			>
 				<strong class="name">{{ isTaken(one) ? '✓' : '+' }} {{ one.name }}</strong>
 				<em v-if="one.skillName">{{ $t(one.skillName) }}{{ hasSkill(one.skillId!) ? ` ${rank(one) > 0 ? '+' : ''}${rank(one)}` : '' }}</em>
@@ -153,9 +161,9 @@ const shown = computed(() => {
 	border-radius: 4px;
 	cursor: pointer;
 }
-.idea:disabled {
-	opacity: 0.5;
-	cursor: default;
+.idea.taken {
+	border-color: var(--ion-color-primary);
+	background: color-mix(in srgb, var(--ion-color-primary) 15%, transparent);
 }
 .name {
 	font-size: 1.125rem;
