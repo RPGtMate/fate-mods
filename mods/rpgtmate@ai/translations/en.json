@@ -1,0 +1,34 @@
+{
+	"name": "AI",
+	"description": {
+		"short": "Lets other mods use an AI: on this phone or online",
+		"full": "Adds AI support to the app: one place to choose which AI answers, and a small block on the character sheet with everything that AI mods can do. On its own it does nothing. Install one mod for the AI itself (on this phone, Gemini or OpenRouter) and the mods for what it should help with. Everything it writes is a suggestion that you accept, correct or ignore."
+	},
+	"intro": "AI mods suggest names, aspects, stunts and more. Nothing changes on a character until you accept it.",
+	"noProvider": "No AI is installed yet. Install one of these mods: AI on this phone, Gemini or OpenRouter.",
+	"noTools": "No mods that use the AI are installed yet, such as AI names or AI aspects.",
+	"notReady": "The AI is not set up yet.",
+	"toSettings": "Set up the AI",
+	"toMods": "Open mods",
+	"suggest": "Suggest",
+	"again": "Suggest others",
+	"stop": "Stop",
+	"take": "Accept",
+	"taken": "Added",
+	"draft": "Suggestion",
+	"close": "Close",
+	"from": "Answered by: {name}",
+	"check": "Written by an AI. Read it before you accept it: you can correct the text.",
+	"problem": {
+		"setup": "The AI is not set up yet.",
+		"offline": "No connection to the AI service. Check the internet connection.",
+		"key": "The service did not accept the key. Check it in Settings → AI.",
+		"limit": "The limit of the service has been reached. Try again later.",
+		"credit": "The account at the service has no credit left.",
+		"busy": "The service is busy. Try again in a minute.",
+		"answer": "The AI gave no usable answer. Try again or describe it differently.",
+		"memory": "The phone does not have enough free memory. Close other apps or choose a smaller model.",
+		"model": "This model is not available. Choose another one in Settings → AI.",
+		"other": "It did not work: {text}"
+	}
+}
