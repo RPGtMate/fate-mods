@@ -41,7 +41,7 @@ export default tsEslint.config(
 		}
 	},
 	{
-		files: ['mods/*/src/**/*.{js,ts,vue}', 'mods/*/bundle.ts'],
+		files: ['{mods,extensions}/*/src/**/*.{js,ts,vue}', '{mods,extensions}/*/bundle.ts'],
 		plugins: { security },
 		rules: {
 			'no-eval': 'error',
@@ -66,7 +66,7 @@ export default tsEslint.config(
 		}
 	},
 	{
-		files: ['mods/*/src/**/*.{js,ts,vue}', 'mods/*/bundle.ts'],
+		files: ['{mods,extensions}/*/src/**/*.{js,ts,vue}', '{mods,extensions}/*/bundle.ts'],
 		rules: {
 			'no-restricted-globals': [
 				'warn',

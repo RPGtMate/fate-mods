@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'mods/**'
+      - 'extensions/**'
       - 'owners.json'
       - 'blocklist.json'
       - 'registry.schema.json'
