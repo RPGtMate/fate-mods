@@ -8,8 +8,8 @@ import { setup } from './src/state'
 export default defineFateMod({
 	extension: {
 		pages: [
-			{ id: 'ai', place: 'settings', title: 't.name', icon: sparklesOutline, component: Settings },
-			{ id: 'tools', place: 'sheet', title: 't.name', icon: sparklesOutline, component: Section }
+			{ id: 'ai', place: 'settings', title: 't.title', icon: sparklesOutline, component: Settings },
+			{ id: 'tools', place: 'sheet', title: 't.title', icon: sparklesOutline, component: Section }
 		],
 		setup: host => setup(host, Tools)
 	}

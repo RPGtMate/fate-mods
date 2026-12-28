@@ -1,5 +1,6 @@
 {
 	"name": "AI",
+	"title": "AI assistant",
 	"description": {
 		"short": "Lets other mods use an AI: on this phone or online",
 		"full": "Adds AI support to the app: one place to choose which AI answers, and a small block on the character sheet with everything that AI mods can do. On its own it does nothing. Install one mod for the AI itself (on this phone, Gemini or OpenRouter) and the mods for what it should help with. Everything it writes is a suggestion that you accept, correct or ignore."
@@ -22,13 +23,13 @@
 	"problem": {
 		"setup": "The AI is not set up yet.",
 		"offline": "No connection to the AI service. Check the internet connection.",
-		"key": "The service did not accept the key. Check it in Settings → AI.",
+		"key": "The service did not accept the key. Check it in Settings → AI assistant.",
 		"limit": "The limit of the service has been reached. Try again later.",
 		"credit": "The account at the service has no credit left.",
 		"busy": "The service is busy. Try again in a minute.",
 		"answer": "The AI gave no usable answer. Try again or describe it differently.",
 		"memory": "The phone does not have enough free memory. Close other apps or choose a smaller model.",
-		"model": "This model is not available. Choose another one in Settings → AI.",
+		"model": "This model is not available. Choose another one in Settings → AI assistant.",
 		"other": "It did not work: {text}"
 	}
 }
