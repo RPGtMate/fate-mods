@@ -1,0 +1,18 @@
+{
+	"name": "AI stunts",
+	"description": { "short": "Suggests stunts for a skill or an approach", "full": "Adds a button to the AI block of the character sheet: choose a skill or an approach and get three stunts for this character. The AI brings the idea; the bonus is always the one from the rules. Needs the AI extension, one AI mod and the community library." },
+	"title": "Stunts",
+	"for": "For",
+	"idea": "Your idea",
+	"ideaHint": "a trick with a rope",
+	"approaches": { "careful": "Careful", "clever": "Clever", "flashy": "Flashy", "forceful": "Forceful", "quick": "Quick", "sneaky": "Sneaky" },
+	"rule": {
+		"sample": "You get +2 when …",
+		"bonus": "+2 to {action} with {name} when {when}.",
+		"once": "Once per session: {what}",
+		"overcome": "overcome an obstacle",
+		"advantage": "create an advantage",
+		"attack": "attack",
+		"defend": "defend"
+	}
+}
