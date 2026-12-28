@@ -1,0 +1,840 @@
+[
+	{
+		"name": "Sucker for a Pretty Face",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Never Leave a Man Behind",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Dressed to the Nines",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Sharp Eyed Veteran",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "A Price on My Head",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Fear of Heights",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Silver-Tongued Scoundrel",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Honour-Bound to Avenge My Brother",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Too Old For This",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Just Can’t Help Myself",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Haughty Demeanor",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Educated at the Academy of Blades",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "My Father’s Bloodstained Sword",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "The King’s Favor",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "Proud Member of the Company of Lords",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "The King Must Die",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "Devoted to the Arcane Arts",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "Self-Important Merchant Guildmaster",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "Cutpurse and Scoundrel",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "core"
+	},
+	{
+		"name": "Retired Militia Captain",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Cybernetic Street Thief",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "core"
+	},
+	{
+		"name": "Born a Spacer",
+		"type": "other",
+		"theme": "space",
+		"source": "core"
+	},
+	{
+		"name": "Chief Field Agent of a Secret Agency",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Cast Now, Ask Questions Later",
+		"type": "trouble",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "My Kung Fu Is the Strongest",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "My Inventions Almost Always Work. Almost.",
+		"type": "other",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Blind Mystery-Solving Literature Professor",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "accessibility"
+	},
+	{
+		"name": "I Can Do It!",
+		"type": "trouble",
+		"theme": "any",
+		"source": "accessibility"
+	},
+	{
+		"name": "The Dean Has It In For Me",
+		"type": "trouble",
+		"theme": "modern",
+		"source": "accessibility"
+	},
+	{
+		"name": "Pockets Full of Gadgets",
+		"type": "other",
+		"theme": "any",
+		"source": "accessibility"
+	},
+	{
+		"name": "Hears in Patterns",
+		"type": "other",
+		"theme": "any",
+		"source": "accessibility"
+	},
+	{
+		"name": "Friends in Geeky Circles",
+		"type": "other",
+		"theme": "any",
+		"source": "accessibility"
+	},
+	{
+		"name": "Glasses Like Soda Bottles",
+		"type": "other",
+		"theme": "any",
+		"source": "accessibility"
+	},
+	{
+		"name": "Medium Hawking His Talents",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Widow Seeking Answers",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Headmistress of the Order",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Power Hungry Sleuth",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Head Medical Officer",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Naive Engineer",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Crushing Debt",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Denying the Truth",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Fell for the Wrong Girl",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Bit off More than She Can Chew",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "The Bottle Rules Me",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Far Too Trusting",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "horror"
+	},
+	{
+		"name": "Last Knight of a Fallen House",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Hedge Witch with City Manners",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Royal Courier Who Reads the Letters",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Exiled Heir of the River Clans",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Temple Guard Who Lost the Faith",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Dragon Scholar Afraid of Fire",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Honest Thief of the Lower Town",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Troll-Blooded Bridge Keeper",
+		"type": "high-concept",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "Smuggler with a Diplomatic Passport",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Ship’s Doctor on the Run",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Android Learning to Lie",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Veteran Pilot of a Lost War",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Asteroid Miner Turned Detective",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "First Contact Specialist",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Station Mechanic Who Knows Every Duct",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Colony Sheriff Without a Colony",
+		"type": "high-concept",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Burned-Out Homicide Detective",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Night-Shift Paramedic",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Investigative Reporter with No Editor",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Ex-Spy Running a Bakery",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Street Racer with a Law Degree",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Hacker Who Hates Computers",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Museum Curator of Stolen Things",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Small-Town Lawyer in a Big Case",
+		"type": "high-concept",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Sceptical Ghost Hunter",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "Keeper of the Drowned Lighthouse",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "Priest Who Heard an Answer",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "Sole Survivor of the Expedition",
+		"type": "high-concept",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "Captain Without a Ship",
+		"type": "high-concept",
+		"theme": "pirates",
+		"source": "own"
+	},
+	{
+		"name": "Navigator of Forbidden Waters",
+		"type": "high-concept",
+		"theme": "pirates",
+		"source": "own"
+	},
+	{
+		"name": "Duellist in the Queen’s Pay",
+		"type": "high-concept",
+		"theme": "pirates",
+		"source": "own"
+	},
+	{
+		"name": "Treasure Hunter with Half a Map",
+		"type": "high-concept",
+		"theme": "pirates",
+		"source": "own"
+	},
+	{
+		"name": "I Never Back Down from a Bet",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Everyone Knows My Face",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "My Sister Is on the Other Side",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Promised I Would Never Kill Again",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Debts Always Find Me",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Curiosity Before Caution",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Cannot Say No to Family",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "My Past Has a Long Memory",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Trust Is Expensive",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Wanted for Something I Did",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Pride Goes First",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "The Truth Slips Out",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Somebody Has to Fix This, So It Is Always Me",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Owe My Life to the Wrong Person",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Always One Step from the Bottle",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Orders Are Orders",
+		"type": "trouble",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "The Curse Wakes at Full Moon",
+		"type": "trouble",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "My Magic Has a Price",
+		"type": "trouble",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "The Old Gods Want Me Back",
+		"type": "trouble",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "The Company Owns My Ship",
+		"type": "trouble",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Outdated Firmware in My Head",
+		"type": "trouble",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Wanted in Three Systems",
+		"type": "trouble",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "It Knows My Name",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "I Still Hear Them at Night",
+		"type": "trouble",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "The Admiral Wants My Head",
+		"type": "trouble",
+		"theme": "pirates",
+		"source": "own"
+	},
+	{
+		"name": "Gold Burns a Hole in My Pocket",
+		"type": "trouble",
+		"theme": "pirates",
+		"source": "own"
+	},
+	{
+		"name": "Calm in the Middle of a Storm",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Read People like Books",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Slow to Trust, Slower to Leave",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "A Joke for Every Funeral",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Always Have a Plan B",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Too Polite to Be Harmless",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Hands That Remember Every Tool",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Never Forgets a Debt",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Laughs at the Wrong Moment",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Stubborn as Old Iron",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "First In, Last Out",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Quiet People Hear More",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Kind to Animals, Hard on Fools",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Everything Has a Pattern",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Rules Are for Those Who Get Caught",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Keep My Word",
+		"type": "other",
+		"trait": true,
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Know a Guy in Every Town",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "My Mentor’s Unfinished Work",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "A Letter I Have Never Opened",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "The Scar with a Story",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Old Rival, New Friend",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Grandmother’s Lucky Coin",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "The Crew Is My Family",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Know the Back Door",
+		"type": "other",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "The Forest Remembers Me",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "A Blade That Hums near Lies",
+		"type": "other",
+		"theme": "fantasy",
+		"source": "own"
+	},
+	{
+		"name": "She May Be Old, but She Flies",
+		"type": "other",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Zero Gravity Is Home",
+		"type": "other",
+		"theme": "space",
+		"source": "own"
+	},
+	{
+		"name": "Coffee, Contacts and a Fake Badge",
+		"type": "other",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "The Precinct Still Owes Me",
+		"type": "other",
+		"theme": "modern",
+		"source": "own"
+	},
+	{
+		"name": "Salt in Every Pocket",
+		"type": "other",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "I Read the Book to the End",
+		"type": "other",
+		"theme": "horror",
+		"source": "own"
+	},
+	{
+		"name": "The Sea Gives Me One More Chance",
+		"type": "other",
+		"theme": "pirates",
+		"source": "own"
+	},
+	{
+		"name": "Every Harbour Has My Song",
+		"type": "other",
+		"theme": "pirates",
+		"source": "own"
+	}
+]

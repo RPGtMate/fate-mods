@@ -1,0 +1,1113 @@
+[
+	{
+		"name": "Sprinter",
+		"text": "You move two zones for free in a conflict without rolling, instead of one, provided there are no situation aspects restricting movement.",
+		"skill": "athletics",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Hardcore Parkour",
+		"text": "+2 to overcome actions with Athletics if you are in a chase across rooftops or a similarly precarious environment.",
+		"skill": "athletics",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Dazing Counter",
+		"text": "When you succeed with style on a defend action against an opponent’s Fight roll, you automatically counter with some sort of nerve punch or stunning blow. You get to attach the Dazed situation aspect to your opponent with a free invoke, instead of just a boost.",
+		"skill": "athletics",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Always a Way Out",
+		"text": "+2 on Burglary rolls made to create an advantage whenever you’re trying to escape from a location.",
+		"skill": "burglary",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Talk the Talk",
+		"text": "You can use Burglary in place of Contacts whenever you’re dealing specifically with other thieves and burglars.",
+		"skill": "burglary",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Ear to the Ground",
+		"text": "Whenever someone initiates a conflict against you in an area where you’ve built a network of contacts, you use Contacts instead of Notice to determine turn order, because you got tipped off in time.",
+		"skill": "contacts",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Rumormonger",
+		"text": "+2 to create an advantage when you plant vicious rumors about someone else.",
+		"skill": "contacts",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Always Making Useful Things",
+		"text": "You don’t ever have to spend a fate point to declare that you have the proper tools for a particular job using Crafts, even in extreme situations (like being imprisoned and separated from all your stuff). This source of opposition is just off the table.",
+		"skill": "craft",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Better than New!",
+		"text": "Whenever you succeed with style on an overcome action to repair a piece of machinery, you can immediately give it a new situation aspect (with a free invoke) reflecting the improvements you’ve made, instead of just a boost.",
+		"skill": "craft",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Surgical Strikes",
+		"text": "When using Crafts in a conflict involving machinery, you can filter out unwanted targets from whole-zone attacks without having to divide up your shifts (normally, you’d need to divide your roll between your targets).",
+		"skill": "craft",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Lies upon Lies",
+		"text": "+2 to create a Deceive advantage against someone who has believed one of your lies already during this session.",
+		"skill": "deceive",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Mind Games",
+		"text": "You can use Deceive in place of Provoke to make mental attacks, as long as you can make up a clever lie as part of the attack.",
+		"skill": "deceive",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "One Person, Many Faces",
+		"text": "Whenever you meet someone new, you can spend a fate point to declare that you’ve met that person before, but under a different name and identity. Create a situation aspect to represent your cover story, and you can use Deceive in place of Rapport whenever interacting with that person.",
+		"skill": "deceive",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Hard to Shake",
+		"text": "+2 to Drive whenever you’re pursuing another vehicle in a chase scene.",
+		"skill": "drive",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Pedal to the Metal",
+		"text": "You can coax more speed out of your vehicle than seems possible. Whenever you’re engaged in any contest where speed is the primary factor (such as a chase or race of some kind) and you tie with your Drive roll, it’s considered a success.",
+		"skill": "drive",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Lie Whisperer",
+		"text": "+2 to all Empathy rolls made to discern or discover lies, whether they’re directed at you or someone else.",
+		"skill": "empathy",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Nose for Trouble",
+		"text": "You can use Empathy instead of Notice to determine your turn order in a conflict, provided you’ve gotten a chance to observe or speak to those involved for at least a few minutes beforehand during this scene.",
+		"skill": "empathy",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Psychologist",
+		"text": "Once per session you can reduce someone else’s consequence by one level of severity (severe to moderate, moderate to mild, mild to nothing at all) by succeeding on an Empathy roll with a difficulty of Fair (+2) for a mild consequence, Good (+3) for moderate, or Great (+4) for severe. You need to talk with the person you’re treating for at least half an hour in order for them to receive the benefits of this stunt, and you can’t use it on yourself. (Normally, this roll would only start the recovery process, instead of changing the consequence level.)",
+		"skill": "empathy",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Backup Weapon",
+		"text": "Whenever someone’s about to hit you with a Disarmed situation aspect or something similar, spend a fate point to declare you have a backup weapon. Instead of a situation aspect, your opponent gets a boost, representing the momentary distraction you suffer having to switch.",
+		"skill": "fight",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Killing Stroke",
+		"text": "Once per scene, when you force an opponent to take a consequence, you can spend a fate point to increase the consequence’s severity (so mild becomes moderate, moderate becomes severe). If your opponent was already going to take a severe consequence, he must either take a severe consequence and a second consequence or be taken out.",
+		"skill": "fight",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Attention to Detail",
+		"text": "You can use Investigate instead of Empathy to defend against Deceive attempts. What others discover through gut reactions and intuition, you learn through careful observation of microexpressions.",
+		"skill": "investigate",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Eavesdropper",
+		"text": "On a successful Investigate roll to create an advantage by eavesdropping on a conversation, you can discover or create one additional aspect (though this doesn’t give you an extra free invocation).",
+		"skill": "investigate",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "The Power of Deduction",
+		"text": "Once per scene you can spend a fate point (and a few minutes of observation) to make a special Investigate roll representing your potent deductive faculties. For each shift you make on this roll you discover or create an aspect, on either the scene or the target of your observations, though you may only invoke one of them for free.",
+		"skill": "investigate",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "I’ve Read about That!",
+		"text": "You’ve read hundreds—if not thousands—of books on a wide variety of topics. You can spend a fate point to use Lore in place of any other skill for one roll or exchange, provided you can justify having read about the action you’re attempting.",
+		"skill": "lore",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Shield of Reason",
+		"text": "You can use Lore as a defense against Provoke attempts, provided you can justify your ability to overcome your fear through rational thought and reason.",
+		"skill": "lore",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Specialist",
+		"text": "Choose a field of specialization, such as herbology, criminology, or zoology. You get a +2 to all Lore rolls relating to that field of specialization.",
+		"skill": "lore",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Defend",
+		"text": "You can use Notice to defend against any uses of Stealth to get the drop on you or ambush you, or to discover that you’re being observed.",
+		"skill": "notice",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Body Language Reader",
+		"text": "You can use Notice in place of Empathy to learn the aspects of a target through observation.",
+		"skill": "notice",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Reactive Shot",
+		"text": "You can use Notice instead of Shoot to make quick, reactive shots that don’t involve a lot of aiming. However, because you’re having a knee-jerk reaction, you’re not allowed to concretely identify your target before using this stunt. So, for example, you might be able to shoot at someone you see moving in the bushes with this stunt, but you won’t be able to tell if it’s friend or foe before you pull the trigger. Choose carefully!",
+		"skill": "notice",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Grappler",
+		"text": "+2 to Physique rolls made to create advantages on an enemy by wrestling or grappling with them.",
+		"skill": "physique",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Take the Blow",
+		"text": "You can use Physique to defend against Fight attacks made with fists or blunt instruments, though you always take 1 shift of stress on a tie.",
+		"skill": "physique",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Tough as Nails",
+		"text": "Once per session, at the cost of a fate point, you can reduce the severity of a moderate consequence that’s physical in nature to a mild consequence (if your mild consequence slot is free), or erase a mild consequence altogether.",
+		"skill": "physique",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Armor of Fear",
+		"text": "You can use Provoke to defend against Fight attacks, but only until the first time you’re dealt stress in a conflict. You can make your opponents hesitate to attack, but when someone shows them that you’re only human your advantage disappears.",
+		"skill": "provoke",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Provoke Violence",
+		"text": "When you create an advantage on an opponent using Provoke, you can use your free invocation to become the target of that character’s next relevant action, drawing their attention away from another target.",
+		"skill": "provoke",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Okay, Fine!",
+		"text": "You can use Provoke in place of Empathy to learn a target’s aspects, by bullying them until they reveal one to you. The target defends against this with Will. (If the GM thinks the aspect is particularly vulnerable to your hostile approach, you get a +2 bonus.)",
+		"skill": "provoke",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Best Foot Forward",
+		"text": "Twice per session, you may upgrade a boost you receive with Rapport into a full situation aspect with a free invocation.",
+		"skill": "rapport",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Demagogue",
+		"text": "+2 to Rapport when you’re delivering an inspiring speech in front of a crowd. (If there are named NPCs or PCs in the scene, you may target them all simultaneously with one roll rather than dividing up your shifts.)",
+		"skill": "rapport",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Popular",
+		"text": "If you’re in an area where you’re popular and well-liked, you can use Rapport in place of Contacts. You may be able to establish your popularity by spending a fate point to declare a story detail, or because of prior justification.",
+		"skill": "rapport",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Money Talks",
+		"text": "You can use Resources instead of Rapport in any situation where ostentatious displays of material wealth might aid your cause.",
+		"skill": "resources",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Savvy Investor",
+		"text": "You get an additional free invoke when you create advantages with Resources, provided that they describe a monetary return on an investment you made in a previous session. (In other words, you can’t retroactively declare that you did it, but if it happened in the course of play, you get higher returns.)",
+		"skill": "resources",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Trust Fund Baby",
+		"text": "Twice per session, you may take a boost representing a windfall or influx of cash.",
+		"skill": "resources",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Called Shot",
+		"text": "During a Shoot attack, spend a fate point and declare a specific condition you want to inflict on a target, like Shot in the Hand. If you succeed, you place that as a situation aspect on them in addition to hitting them for stress.",
+		"skill": "shoot",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Quick on the Draw",
+		"text": "You can use Shoot instead of Notice to determine turn order in any physical conflict where shooting quickly would be useful.",
+		"skill": "shoot",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Uncanny Accuracy",
+		"text": "Once per conflict, stack an additional free invoke on an advantage you’ve created to represent the time you take to aim or line up a shot (like In My Sights).",
+		"skill": "shoot",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Face in the Crowd",
+		"text": "+2 to any Stealth roll to blend into a crowd. What a “crowd” means will depend on the environment—a subway station requires more people to be crowded than a small bar.",
+		"skill": "stealth",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Ninja Vanish",
+		"text": "Once per scene, you can vanish while in plain sight by spending a fate point, using a smoke pellet or other mysterious technique. This places the Vanished boost on you. While you’re vanished, no one can attack or create an advantage on you until after they’ve succeeded at an overcome roll with Notice to suss out where you went (basically meaning they have to give up an exchange to try). This aspect goes away as soon as you invoke it, or someone makes that overcome roll.",
+		"skill": "stealth",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Slippery Target",
+		"text": "Provided you’re in darkness or shadow, you can use Stealth to defend against Shoot attacks from enemies that are at least one zone away.",
+		"skill": "stealth",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Strength From Determination",
+		"text": "Use Will instead of Physique on any overcome rolls representing feats of strength.",
+		"skill": "will",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Hard Boiled",
+		"text": "You can choose to ignore a mild or moderate consequence for the duration of the scene. It can’t be compelled against you or invoked by your enemies. At the end of the scene it comes back worse, though; if it was a mild consequence it becomes a moderate consequence, and if it was already moderate, it becomes severe.",
+		"skill": "will",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Indomitable",
+		"text": "+2 to defend against Provoke attacks specifically related to intimidation and fear.",
+		"skill": "will",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Friends in High Places",
+		"text": "+2 to overcome with Rapport when socializing at a fancy gathering, such as a ritzy corporate or government function.",
+		"skill": "rapport",
+		"theme": "any",
+		"source": "robo"
+	},
+	{
+		"name": "Pain Tolerance",
+		"text": "Your many years of dealing with chronic pain have made you resilient to physical punishment. Once per session, at the cost of a fate point, you can reduce the severity of a moderate consequence that’s physical in nature to a mild consequence (if your mild consequence slot is free), or erase a mild consequence altogether.",
+		"skill": "physique",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Lip Reader",
+		"text": "You are highly adept at reading lips. You gain +2 to overcome actions made with Notice to “eavesdrop” on someone from a distance, provided you can see their mouth.",
+		"skill": "notice",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Stun Stick",
+		"text": "The handle of your cane conceals a powerful electrical stunning device, which delivers a viciously painful shock through the cane’s tip. Once per scene, you can apply Shocked and Stunned to the target of your successful Fight attack made with the cane.",
+		"skill": "fight",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Trapfinder",
+		"text": "You have optimized your cane for locating traps, snares, false floors, and other pitfalls you might encounter while exploring ancient temples and ruins. Gain +2 to overcome actions with Notice to find traps.",
+		"skill": "notice",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Pillar of the Deaf Community",
+		"text": "Because of my many friends and contacts in the Deaf community, once per game session I can find a helpful NPC who provides me a bit of useful information, lends me some gear, or lets me lay low in their apartment for a few hours. Work with the GM to decide on an appropriate person.",
+		"skill": "rapport",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Blade Runner",
+		"text": "Because I have blade-style prostheses, I can run like the wind and jump like a hare; I get +2 to overcome actions made with Athletics when running speed or jumping height or distance are important.",
+		"skill": "athletics",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Powered Wheelchair",
+		"text": "Because I use a powered wheelchair, I get +2 to overcome or create advantage actions made with Drive against opponents on foot in appropriate terrain.",
+		"skill": "drive",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Hard to Spot",
+		"text": "Because I am a Small Person, I get +2 to Stealth when hiding in restricted spaces.",
+		"skill": "stealth",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Fly on the Wall",
+		"text": "Because I am often socially overlooked, I get +2 to overcome or create advantages with Empathy when observing people in a group as long as I do nothing to attract attention to myself.",
+		"skill": "empathy",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Lay Medic",
+		"text": "I’ve spent so much time in hospitals that I have more medical information that a lot of medical residents. I gain +2 to overcome and create advantage actions using Lore when it comes to hospital procedure, medical knowledge, and health insurance bureaucracy.",
+		"skill": "lore",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Ask Me About Folktales!",
+		"text": "Gain +2 to overcome and create advantage actions made with Lore regarding folktales, folklore, fairy tales, and related subjects.",
+		"skill": "lore",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Self-Deprecating Joker",
+		"text": "Maybe it’s a shield—you make the joke before they do—but you’ve become skilled at the delicate art of the self-deprecating joke. Gain +2 to create advantage and overcome actions using Rapport when you crack wise at your own expense.",
+		"skill": "rapport",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "I’ve Heard It Before",
+		"text": "There’s nothing anyone else can say about you that your own internal monologue hasn’t said to you a thousand times already. Gain +2 to Empathy defense actions against mental attack or create advantage actions made to belittle, insult, or anger you.",
+		"skill": "empathy",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Overstocked Emergency Kit",
+		"text": "Sometimes your planning for the worst case scenario pays off. You gain +2 to overcome actions made with Lore or Crafts when your emergency kit comes in handy—first aid supplies, signaling devices, battery chargers, protein bars, tools, etc.",
+		"skill": "lore",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "I Run Therefore I Am",
+		"text": "You’re an avid runner, and lean on the endurance and strength that builds to bolster your sometimes shaky mental resilience. Use your Athletics skill rather than Will to size your mental stress track.",
+		"skill": "athletics",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Crutch Shield",
+		"text": "My crutch has a built-in steel shield made from the cuirass of a vanquished foe, granting +2 to defend actions made with Fight vs. attacks from other hand weapons.",
+		"skill": "fight",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Hearing Aid Eavesdroppers",
+		"text": "My hearing aids are tuned to shift human speech into a frequency range my ears are most sensitive to. Gain +2 to Deceive overcome actions to eavesdrop on people who don’t think I’m paying attention to them or believe I can’t hear them.",
+		"skill": "deceive",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Weighted Blanket",
+		"text": "My weighted blanket is a great comfort to me. Gain +2 to Will overcome actions to recover from the Exhausted condition, and +2 to Physique create advantage actions to create aspects representing a good night’s rest.",
+		"skill": "will",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Tremor Sense",
+		"text": "I have a magically enhanced sense of touch and vibration concentrated in my feet. When barefoot, I can easily sense floorplans and notice solid obstacles by tapping the ground. Additionally, I gain +2 to overcome actions made with Notice to detect ambushes and sense people trying to hide, regardless of lighting—provided the ground is solid. Sand, thick carpet, and footwear more substantial than thin socks interfere with this effect. (Yes, this is a magical adaptive device. Sometimes, though, fantasy tropes can be used to tell stories that aren’t based in the real world and that opens up possibilities.)",
+		"skill": "notice",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Fidget Box",
+		"text": "A fidget box is a small plastic cube festooned with buttons and spinners and switches. When I can fiddle with it (in a jacket pocket, for instance) the Meltdown condition can’t affect me until the top two boxes of my Mental stress track are filled, rather than the top one.",
+		"skill": "will",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Arm Like a Prybar",
+		"text": "My rigid prosthetic forearm is extremely tough, and gives me +2 to all overcome actions made with Physique to move heavy objects.",
+		"skill": "physique",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "The Need For Speed",
+		"text": "You’re the fastest around when it comes to human-powered travel. When you’re in your chair, you gain +2 to all overcome actions made with Athletics in chases or races when your opposition is on foot.",
+		"skill": "athletics",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Crowd Control",
+		"text": "You know how to avoid traffic, pedestrians, and cyclists. When you’re trying to move fast in your chair, aspects reflecting physical obstacles (crowds, pallets of cargo, spilled garbage cans, etc.) can’t be invoked against you—unless they outright prevent movement (locked doors, walls, steep stairs, closed gates).",
+		"skill": "athletics",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Offroad Chair",
+		"text": "Your chair is equipped with large wheels intended for offroad travel. You gain +2 to all overcome and create advantage Athletics actions related to movement and positioning when on grass, gravel, sand, snow, etc.",
+		"skill": "athletics",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Bottomless Saddlebags",
+		"text": "That bag slung across the back of your chair always seems to have the perfect thing for any occasion. Gain +2 to create advantage actions with the Resources skill to create situation aspects for having exactly the right tool, gizmo, item, or supplies.",
+		"skill": "resources",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Solar Charger",
+		"text": "You have a highly efficient solar charging station for your chair. If you spend a scene outdoors in bright sunlight, the track of the condition Low On Charge clears. You can also use the charging station to charge other devices.",
+		"skill": "drive",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "My Trusted Cane",
+		"text": "Because I always have my heavy walking cane with me, I get +2 to defend actions with Fight made against melee attacks.",
+		"skill": "fight",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "“Upgraded” White Cane",
+		"text": "Because I “upgraded” my telescoping white cane with a sharp point, I get +2 to attack actions made with the Fight skill, when my opponent doesn’t expect my attack.",
+		"skill": "fight",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Effortless Parry",
+		"text": "You know exactly how to put an attacker off balance with a simple flick of your cane. You gain +2 to defend actions with the Fight skill when an opponent attacks you with a knife, sword, club, fist, or the like.",
+		"skill": "fight",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Step Lightly",
+		"text": "Your touch with the cane is delicate enough to give you a sense of where to step to be as quiet as possible. Gain +2 to overcome actions with Stealth when opposed by an opponent’s Notice.",
+		"skill": "stealth",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Smuggler’s Compartment",
+		"text": "Your prosthesis has a concealed compartment large enough to contain a tool, small weapon, or some other contraband where it is invisible to scanning. Spend a fate point to have a device where you shouldn’t have it.",
+		"skill": "deceive",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Autoinjector",
+		"text": "Your prosthesis contains a system that automatically dispenses a bioengineered steroid that kickstarts your physical healing. Once per session, at the cost of a fate point, you can reduce the severity of a moderate consequence that’s physical in nature to a mild consequence (if your mild consequence slot is free), or erase a mild consequence altogether.",
+		"skill": "physique",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "A Single Bound",
+		"text": "Your leg is enormously strong and allows you to make superhuman leaps. Gain +2 to overcome actions made with Athletics related to climbing and leaping.",
+		"skill": "athletics",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Audio Out",
+		"text": "Your speech system can output any sort of sound you wish, and loudly. Gain +2 to create advantage actions when making sounds is helpful: a piercing siren, a disconcerting subaural rumble, etc.",
+		"skill": "lore",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Mimic",
+		"text": "The speech synthesizer can mimic the voice and inflection of anyone it hears for at least a minute. Gain +2 to Deceive overcome or create advantage actions when you’re trying to impersonate the voice of someone the system has heard.",
+		"skill": "deceive",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "Etiquette & Protocol",
+		"text": "The system that translates your inputs into text is sophisticated enough to make wording suggestions and provide simple cultural context. Gain +2 to overcome and create advantage actions with Rapport when you’re persuading strangers to do you a favor or regard you as a friend.",
+		"skill": "rapport",
+		"theme": "body",
+		"source": "accessibility"
+	},
+	{
+		"name": "All For One",
+		"text": "Because I take the openings my friends give me, once per conflict I get +2 to my next attack after an ally takes out an enemy.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Former Gendarme",
+		"text": "Because I was once a gendarme, I get +1 to create an advantage or overcome when I get help from my former colleagues.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Genius",
+		"text": "Because I am the smartest person in the room, I get +2 to overcome puzzles and traps.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Giant",
+		"text": "Because I am a giant of a person, I get +2 to overcome actions when I break things.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Idealistic",
+		"text": "Because I am idealistic, I gain +2 to defend against intimidation and threats.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Master of Disguise",
+		"text": "Because I am a master of disguise with a knack for being in the right place at the right time, once per session I can join a scene already in progress, having posed as a minor character.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "One For All!",
+		"text": "Because I fight for my friends, when I create an advantage by giving a rallying cry and succeed with style my fellow heroes gain +3 when they invoke the resulting aspect.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Pub Legend",
+		"text": "Because I am a legend in bars across the world, I get +2 to create an advantage by gathering information in the pub.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Racing Sloop",
+		"text": "Because I have a fast, sleek, racing ship, I gain +2 to overcome actions when I put the pedal to the metal in racing contests.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Rocket Racer",
+		"text": "Because I am a master pilot I get +2 to overcome in chases when I fly through narrow or twisting spaces.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Up, Up, and Away",
+		"text": "Because I am a high-flying daredevil I get +2 to overcome actions when I perform a swashbuckling maneuver that includes swinging, climbing, or flying.",
+		"theme": "pirates",
+		"source": "rocketeers"
+	},
+	{
+		"name": "Glandular Implant",
+		"text": "Because you have been implanted with an artificial adrenaline gland, once per session when you are using Athletics to overcome or defend, you may spend a fate point to treat your dice roll as ++++ before or after rolling them.",
+		"skill": "athletics",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Tentacles",
+		"text": "Because you have powerful manipulator tentacles, you gain +2 to Athletics when creating advantages related to grabbing, grasping, or holding on to something.",
+		"skill": "athletics",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Mask-Like Countenance",
+		"text": "Because your facial expressions are particularly neutral or otherwise hard to read, you gain +2 to defend with Deceive versus efforts to discern your true motivations, intentions, or nature using Empathy or Investigate.",
+		"skill": "deceive",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Personality Graft",
+		"text": "Because you can imprint personality patterns upon your brain, you may spend a fate point to imprint the patterns of an individual that you’ve observed, gaining +2 to create advantages and overcome obstacles with Deceive when you are imitating or impersonating that individual.",
+		"skill": "deceive",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Projective Telempath",
+		"text": "Because you have psionic powers, you may attack with Empathy versus Will, sending out waves of emotion after emotion that produce mind-shattering catharsis in the target.",
+		"skill": "empathy",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Telempathic Healing",
+		"text": "Because you have psionic powers, once per session you may reduce the severity of someone’s else’s consequence by one step by succeeding with Empathy against Mediocre (+0) difficulty for a mild consequence, Fair (+2) for moderate, and Great (+4) for severe. If you succeed, you then take a mild consequence. If you fail, you may succeed at a cost by taking a consequence of the severity you healed.",
+		"skill": "empathy",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Energy-Staff Feint",
+		"text": "Because of your peregrinato-warrior training, you gain +2 to create advantages with Fight when using your energy staff to blind, disorient, or otherwise discomfit your opponent.",
+		"skill": "fight",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Zero-Gee Brawling",
+		"text": "Because you have trained as a space marine, you gain +2 to attack with Fight when you are in hand-to-hand combat in microgravity conditions.",
+		"skill": "fight",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Encyclopedia Pangalactica",
+		"text": "Because you have access to the Encyclopedia Pangalactica, you gain +2 to creating advantages with Investigate if the object of your investigation is important enough to have an encyclopedia entry.",
+		"skill": "investigate",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Full-Spectrum Signal Analyzer",
+		"text": "Because you have access to special equipment, you gain +2 to Investigate when overcoming difficulties associated with deciphering or interpreting possible communication signals.",
+		"skill": "investigate",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Handheld Scanner",
+		"text": "Because you have access to special equipment, you gain +2 when creating advantages with Notice during an initial inspection of some area or scene.",
+		"skill": "notice",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Radio Sense",
+		"text": "Because of a mutation that allows you to sense radio waves, you gain +2 to create advantages with Notice related to the electromagnetic radiation being given off by a point source.",
+		"skill": "notice",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Heavyworlder",
+		"text": "Because you are native to a high-gee planet, you gain +2 to Physique to overcome or defend against the effects of high gravity, acceleration, and other g-forces that you may experience.",
+		"skill": "physique",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Rapid Regeneration",
+		"text": "Because of your unique physiology, once per scene you may spend a fate point to immediately clear a mild consequence or reduce the severity of a moderate or severe consequence by one step. You may rename the consequence if appropriate.",
+		"skill": "physique",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Bug-Eyed Monster",
+		"text": "Because you are a freakish alien, you gain +2 to Provoke when creating advantages related to frightening or repulsing normal human beings and others with similar sensibilities.",
+		"skill": "provoke",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Psychic Blast",
+		"text": "Because of your psychic powers, you may use Provoke to attack any intelligent target, even if you are unable to communicate or otherwise interact with them. The target defends with Will.",
+		"skill": "provoke",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "The Death Sentence in Twelve Systems",
+		"text": "Because of your notoriety in the demimonde, you gain +2 to Provoke when creating advantages among criminals, outlaws, and other denizens of the underworld.",
+		"skill": "provoke",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Imperial Facilitator",
+		"text": "Because of the special trust the Imperator of the Galaxy has for you, you gain +2 to Rapport when overcoming an Imperial citizen’s reluctance to assist you in your duties.",
+		"skill": "rapport",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Pheromonal Mimic",
+		"text": "Because you can produce tailored pheromonal mixes, you may spend a fate point to gain +2 to Rapport against one target who shares your life-support environment. This bonus lasts until the end of the session. You may spend another fate point to change your target, but changing your target ends the bonus for your previous target.",
+		"skill": "rapport",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Galactic Line of Credit",
+		"text": "Whenever you are compelled because of your financial needs or economic circumstances, you gain an extra fate point.",
+		"skill": "resources",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Cash Reserves",
+		"text": "Once per session, when you are compelled because of your financial needs or economic circumstances, you may reject the compel without paying a fate point.",
+		"skill": "resources",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Trader to the Stars",
+		"text": "After you use Resources to create advantages that represent the acquisition of trade goods or valuable commodities, you may trade any unused free invocations on those advantages for fate points, one to one, but you must do so at a market for those goods. However, at the end of a session, you lose any fate points you have above your refresh. Note that others do not lose any excess accrued fate points, reflecting the volatility of the market.",
+		"skill": "resources",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "All the Way to the Bank",
+		"text": "At the end of a session, if you have three or more fate points in excess of your refresh, you may spend three fate points to increase your refresh by one. (GMs, as written this is a pretty powerful effect, so you may wish to slow advancement by setting the threshold for advancing to four, five, six, or even more excess fate points, depending on the circumstances of the campaign.)",
+		"skill": "resources",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "L-5 Colony Windage",
+		"text": "Because you are experienced in correcting for the effects of being inside rotating cylindrical habitats and similar places, you can attack with Shoot with no increase in difficulty due to Coriolis force, as described in “Microgravity”.",
+		"skill": "shoot",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Camouflage Circuit",
+		"text": "Because you have a suit with a light-bending fiber-optic lattice, you may spend a fate point to remove yourself from the scene. You may later reintroduce yourself to the scene in any place that you could have reached while you were out of sight, even interrupting another’s action to do so. If you didn’t act during the exchange in which you vanished, you may act immediately. Otherwise, you simply reappear and will act during the next exchange.",
+		"skill": "stealth",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Prana Bindu Training",
+		"text": "Because you have been trained in a graceful and subtle martial art, you may defend with Stealth against Fight attacks as long as you have suffered no stress or consequences in the current conflict.",
+		"skill": "stealth",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Alien Mindset",
+		"text": "Because your alien physiology makes you quite emotionally stable, you gain +2 to defend with Will against efforts to move or persuade you with emotional appeals, particularly those that try to “get your goat” or “get under your skin.”",
+		"skill": "will",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "Total Recall",
+		"text": "Because you have a library of data implanted in your skull, you gain +2 to Will when overcoming obstacles involving memory.",
+		"skill": "will",
+		"theme": "space",
+		"source": "space"
+	},
+	{
+		"name": "No Gravity? No Problem",
+		"text": "While in zero gravity, you receive +2 to any roll to move between zones or to move extra zones in a single action.",
+		"skill": "athletics",
+		"theme": "space",
+		"source": "sails"
+	},
+	{
+		"name": "Freefall Wrestling",
+		"text": "While in zero gravity, you can use Athletics instead of Fight to make unarmed, hand-to-hand attacks against an opponent.",
+		"skill": "athletics",
+		"theme": "space",
+		"source": "sails"
+	},
+	{
+		"name": "Miracle Worker",
+		"text": "Once per session, after you succeed on a Crafts roll to begin recovering a ship’s consequence when outside combat, you can spend a fate point to immediately remove the consequence.",
+		"skill": "craft",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "The Finest Snake Oil",
+		"text": "You’ve learned enough scientific jargon to convince people that the flasks of colored vinegar you’re selling are elixirs of youth or miracle cure-alls. +2 to Deceive while trying to convince someone that you’ve produced a remarkable feat of alchemy.",
+		"skill": "deceive",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "Empty Fort Strategy",
+		"text": "Your knowledge of armies and warfare allows you to construct a convincing illusion on the battlefield. You can use Lore instead of Deceive to create a plausible but untrue situation aspect on a zone. Creating this aspect requires enough time before the enemy arrives to arrange the scene appropriately—creating false tracks, propping up rifles in windows, and so forth.",
+		"skill": "lore",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "We Have Already Won",
+		"text": "Before a physical conflict begins, if you have advance knowledge of the area in which the battle will take place, and you have the opportunity to discuss tactics with allies, you can use Notice to create an aspect on a single zone without actually being there. This aspect represents the benefits of planning and scouting, such as Coordinated Ambush or We’ll Hold Them At This Pass. You can use this stunt for crew battles and for conflicts between individual characters.",
+		"skill": "notice",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "It’s A Trap!",
+		"text": "+2 to Notice to detect hidden aspects, such as Concealed Trenches or Snipers Watching, on any zone you can see.",
+		"skill": "notice",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "Iron Grip",
+		"text": "Your crew is too afraid of you to keep any secrets from you. You can use Provoke instead of Empathy to detect changes in the crew’s mood or to discover any secrets or plots the crew is hiding from you.",
+		"skill": "provoke",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "Good Show!",
+		"text": "When you show approval of a job well done, you encourage your allies to achieve greater success. Once per scene, if an ally successfully creates an advantage, you can grant another free invoke on the same aspect if you are close enough to issue encouragement or congratulations. This does not require an action.",
+		"skill": "rapport",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "Warning Shots",
+		"text": "A well-timed volley of cannon fire can discourage enemy ships. Once per exchange, you can use Shoot to oppose an enemy ship’s attempt to create a position aspect against any ship.",
+		"skill": "shoot",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "Master and Commander",
+		"text": "Once per scene, when your crew or battle unit performs a single action under your command, you can substitute your Will for any skill the crew or unit would have used. This Will roll cannot be improved with teamwork bonuses.",
+		"skill": "will",
+		"theme": "war",
+		"source": "sails"
+	},
+	{
+		"name": "Stiletto",
+		"text": "Because I hide a nasty stiletto in my boot-top, I get +2 to attacks with Fight when my opponent have their back to me.",
+		"skill": "fight",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Knight's Shield",
+		"text": "Because I have my knight's shield, I get +2 to defend with Fight from opponents coming from my left.",
+		"skill": "fight",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Sword of Theseus",
+		"text": "Because I wield the ancient sword of the hero Theseus, I can use Fight instead of Provoke to create an advantage by intimidating my opponents when they have a clear view of the brandished sword.",
+		"skill": "fight",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Two-Handed Battle Axe",
+		"text": "Because my trusty two-handed battle axe has a mighty arc, I get a +2 when I Quickly attack from above (such as leaping off a building).",
+		"approach": "quick",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "My Father's Helmet",
+		"text": "Because I have my father's helmet, I get a +2 bonus when I Flashily create an advantage by yelling a short encouragement to my troops on the battlefield.",
+		"approach": "flashy",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Round Buckler",
+		"text": "Because I have a round buckler, I get a +2 when I Carefully defend when facing only one opponent.",
+		"approach": "careful",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Florentine Style",
+		"text": "Because I fight with sword and dagger, I get +2 when I successfully make a Fight attack against an opponent in single combat.",
+		"skill": "fight",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Sword and Shield",
+		"text": "Because I have a sword and shield, I get +2 when I Carefully defend against damage coming from my off-side.",
+		"approach": "careful",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Alchemical Bombs",
+		"text": "Because I create volatile alchemical concoctions, once per session I can attack every opponent in my zone.",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Heavy Shield",
+		"text": "Because I have a heavy shield on my right arm, I get +2 to Forcefully push an opponent into an adjacent zone.",
+		"approach": "forceful",
+		"theme": "fantasy",
+		"source": "ashes"
+	},
+	{
+		"name": "Security Specialist",
+		"text": "You don’t have to be present to provide active opposition to someone trying to overcome security measures you put in place or worked on. (Normally, a character would roll against passive opposition for that.)",
+		"skill": "burglary",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Ramming Speed!",
+		"text": "When ramming another vehicle, you ignore two shifts of damage. So if you ram and hit for four shifts, you only take two yourself.",
+		"skill": "drive",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Heavy Hitter",
+		"text": "When you succeed with style on a Fight attack and choose to reduce the result by one to gain a boost, you gain a full situation aspect with a free invocation instead.",
+		"skill": "fight",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Danger Sense",
+		"text": "You have an almost preternatural capacity for detecting danger. Your Notice skill works unimpeded by conditions like total concealment, darkness, or other sensory impairments in situations where someone or something intends to harm you.",
+		"skill": "notice",
+		"theme": "any",
+		"source": "core"
+	},
+	{
+		"name": "Smooth Talker",
+		"text": "Because I am a Smooth Talker, I get a +2 when I Sneakily create advantages when I’m in conversation with someone.",
+		"approach": "sneaky",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Lover of Puzzles",
+		"text": "Because I am a Lover of Puzzles, I get a +2 when I Cleverly overcome obstacles when I am presented with a puzzle, riddle, or similar conundrum.",
+		"approach": "clever",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "World-Class Duelist",
+		"text": "Because I am a World-Class Duelist, I get a +2 when I Flashily attack when engaged in a one-on-one swordfight.",
+		"approach": "flashy",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Big Kite Shield",
+		"text": "Because I have a Big Kite Shield, I get a +2 when I Forcefully defend when I use my shield in close combat.",
+		"approach": "forceful",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Well Connected",
+		"text": "Because I am Well Connected, once per game session I can find a helpful ally in just the right place.",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Run Circles Around a Leopard",
+		"text": "Because I can Run Circles Around a Leopard, once per game session I can show up anywhere I want to, provided I could run there, no matter where I started.",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Stance of the Defiant Sun",
+		"text": "Because I have perfected the Stance of the Defiant Sun, I gain a +2 to Forcefully defend in hand-to-hand combat.",
+		"approach": "forceful",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Swashbuckling Swordswoman",
+		"text": "Because I am a Swashbuckling Swordswoman, I gain a +2 to Flashy attacks when crossing blades with a single opponent.",
+		"approach": "flashy",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Teacher’s Favorite",
+		"text": "Because I am a Teacher’s Favorite, once per session I may declare that a helpful teacher arrives in the scene.",
+		"theme": "any",
+		"source": "accelerated"
+	},
+	{
+		"name": "Gadgeteer",
+		"text": "Because I am a Gadgeteer, once per session I may declare that I have an especially useful device that lets me eliminate one situation aspect.",
+		"theme": "any",
+		"source": "accelerated"
+	}
+]

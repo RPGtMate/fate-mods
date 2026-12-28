@@ -1,0 +1,32 @@
+{
+	"name": "Community library",
+	"description": {
+		"short": "Ready aspects, traits and stunts to choose from",
+		"full": "Ready aspects, traits and stunts from the open Fate books and our own. Open the library on the character sheet, search or choose a setting, and tap an entry to add it. Stunts are shown only for the skills your character can have."
+	},
+	"own": "Our own",
+	"theme": {
+		"any": "Any setting",
+		"fantasy": "Fantasy",
+		"space": "Space",
+		"modern": "Modern",
+		"horror": "Horror",
+		"pirates": "Swashbuckling",
+		"war": "Command and war",
+		"body": "Disability and devices"
+	},
+	"changes": "The texts are taken from these books. Some are shortened or grouped differently; translations are ours. Evil Hat Productions does not endorse this mod.",
+	"aspect": "Ready aspects",
+	"stunt": "Ready stunts",
+	"search": "Search",
+	"all": "All",
+	"setting": "Setting",
+	"close": "Close",
+	"nothing": "Nothing found",
+	"authors": "Sources and licence",
+	"type": {
+		"high-concept": "High concept",
+		"trouble": "Trouble",
+		"other": "Other"
+	}
+}
