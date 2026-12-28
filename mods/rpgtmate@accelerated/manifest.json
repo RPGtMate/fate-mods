@@ -1,0 +1,35 @@
+{
+	"appVersion": ">=2.0.0",
+	"author": {
+		"github": "RPGtMate",
+		"name": "RPGtMate"
+	},
+	"capabilities": [
+		"sheetComponents"
+	],
+	"config": {
+		"groups": [],
+		"options": []
+	},
+	"description": {
+		"full": "t.description.full",
+		"short": "t.description.short"
+	},
+	"entry": "bundle.mjs",
+	"id": "rpgtmate@accelerated",
+	"languages": [
+		"en",
+		"ru"
+	],
+	"loadPriority": 1100,
+	"name": "t.name",
+	"sdk": "^3.0.0",
+	"tags": [
+		"rules",
+		"fate-accelerated"
+	],
+	"version": "1.0.0",
+	"incompatibleWith": [
+		"rpgtmate@condensed"
+	]
+}
