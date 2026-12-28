@@ -1,16 +1,19 @@
 # rpgtmate@community-library
 
-Ready aspects, traits and stunts for the Fate sheet: 137 aspects and 161 stunts,
+Ready aspects, traits and stunts for any Fate rules: 137 aspects and 192 stunts,
 in English and Russian.
 
-Adds one section to the character sheet with two buttons. Each opens a list with
+Adds a section to the character sheet with two buttons. Each opens a list with
 a search field and a choice of setting (fantasy, space, horror…). Tap an entry to
-add it to the character; it then behaves like one typed in by hand.
+add it to the character.
 
-- Works with the built-in aspects, stunts and skills. A button is shown only if
-  the character has that section.
-- Stunts are shown only for skills the character can have, the best skills first.
-- No network access and no data of its own: removing the mod keeps what was added.
+- Stunts can also be filtered by rules: Fate Core, Fate Accelerated or Fate
+  Condensed. The list starts with the rules of the character; "Any rules" shows
+  everything. Aspects fit any rules.
+- The built-in stunts need the built-in skills. A character without them gets a
+  stunt list here, with a mark for stunts that work once per session.
+- A stunt of a skill that the character does not have is added without the skill.
+- No network access.
 
 ## Where the texts come from
 
