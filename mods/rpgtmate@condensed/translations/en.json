@@ -1,0 +1,8 @@
+{
+	"name": "Fate Condensed",
+	"description": {
+		"short": "One-point stress boxes and the Academics skill",
+		"full": "Sets the sheet up for Fate Condensed: every stress box is worth 1 point, three are open and three more can be unlocked, and the Academics skill is added. It also works with the Approaches mod. When this mod is removed, the usual stress boxes come back."
+	},
+	"academics": "Academics"
+}
