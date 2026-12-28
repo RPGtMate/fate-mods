@@ -1,0 +1,15 @@
+{
+	"name": "AI character",
+	"description": { "short": "Puts a whole character together from the community library", "full": "Adds a button to the AI block of the character sheet: describe who you want to play, and the AI picks aspects, stunts and the best skills or approaches. It only chooses from the ready texts of the community library, and the ranks are the ones from the rules. You accept each part on its own. Needs the AI extension, one AI mod and the community library." },
+	"title": "Whole character",
+	"who": "Who do you want to play?",
+	"whoHint": "a former thief who now guards the temple",
+	"setting": "Setting",
+	"themes": { "any": "Any", "fantasy": "Fantasy", "space": "Space", "modern": "Modern", "horror": "Horror", "pirates": "Swashbuckling" },
+	"types": { "high-concept": "High concept", "trouble": "Trouble", "other": "Aspect" },
+	"stunt": "Stunt",
+	"skills": "Skills",
+	"levels": "Approaches",
+	"replaces": "Replaces the present ranks",
+	"approaches": { "careful": "Careful", "clever": "Clever", "flashy": "Flashy", "forceful": "Forceful", "quick": "Quick", "sneaky": "Sneaky" }
+}
