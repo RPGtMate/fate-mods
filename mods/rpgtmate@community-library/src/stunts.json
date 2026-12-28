@@ -1109,5 +1109,222 @@
 		"text": "Because I am a Gadgeteer, once per session I may declare that I have an especially useful device that lets me eliminate one situation aspect.",
 		"theme": "any",
 		"source": "accelerated"
+	},
+	{
+		"name": "Rooftop Runner",
+		"text": "Because I grew up on the rooftops, I get +2 when I use Athletics to overcome heights, gaps and fences.",
+		"skill": "athletics",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Old Locks",
+		"text": "Because I have opened hundreds of locks, I get +2 when I use Burglary to overcome a mechanical lock.",
+		"skill": "burglary",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Know a Guy",
+		"text": "Because people owe me favours, once per game session I can say that someone I know is in this place and will help with one small thing.",
+		"skill": "contacts",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Hold It Together",
+		"text": "Because I am used to repairs without spare parts, I get +2 when I use Crafts to overcome a breakdown in a hurry.",
+		"skill": "craft",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "One of Us",
+		"text": "Because I play roles well, I get +2 when I use Deceive to create an advantage while disguised.",
+		"skill": "deceive",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Tight Corner",
+		"text": "Because I know what my machine can do, I get +2 when I use Drive to defend in a chase.",
+		"skill": "drive",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Hear a Lie",
+		"text": "Because I notice small signs, I get +2 when I use Empathy to defend against lies.",
+		"skill": "empathy",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Back to the Wall",
+		"text": "Because I have been outnumbered often, I get +2 when I use Fight to defend against two or more opponents.",
+		"skill": "fight",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Fresh Tracks",
+		"text": "Because I know where to look, I get +2 when I use Investigate to create an advantage where something happened less than an hour ago.",
+		"skill": "investigate",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "There Is a Legend",
+		"text": "Because I collect old stories, once per game session I can state a true fact about an old place or thing.",
+		"skill": "lore",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Light Sleeper",
+		"text": "Because I am always on guard, I get +2 when I use Notice to defend against an ambush.",
+		"skill": "notice",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Only a Scratch",
+		"text": "Because I am hard to break, once per game session I can lower the stress of one physical hit by 2.",
+		"skill": "physique",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Heavy Look",
+		"text": "Because my name is known, I get +2 when I use Provoke to create an advantage by scaring someone who has heard of me.",
+		"skill": "provoke",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Soul of the Party",
+		"text": "Because I am at home at any table, I get +2 when I use Rapport to create an advantage over food or drink.",
+		"skill": "rapport",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "For a Rainy Day",
+		"text": "Because I save money, once per game session I can pay for one thing without rolling Resources.",
+		"skill": "resources",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Steady Hand",
+		"text": "Because I take my time, I get +2 when I use Shoot to attack if I did not move in this exchange.",
+		"skill": "shoot",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Friend of Shadows",
+		"text": "Because I like the dark, I get +2 when I use Stealth to overcome guards at night or without light.",
+		"skill": "stealth",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "My Head, My Rules",
+		"text": "Because I know who I am, I get +2 when I use Will to defend against someone taking over my mind.",
+		"skill": "will",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Quiet Library",
+		"text": "Because I know how to search, I get +2 when I use Academics to overcome a question with books or an archive at hand.",
+		"skill": "academics",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Cold Aim",
+		"text": "Because I never rush a shot, I get +2 when I carefully attack a target that cannot see me.",
+		"approach": "careful",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "All Checked",
+		"text": "Because I always prepare, once per game session I can produce a small useful item I thought to bring.",
+		"approach": "careful",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Weak Spot",
+		"text": "Because I study how things work, I get +2 when I cleverly create an advantage against a machine.",
+		"approach": "clever",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Read About This",
+		"text": "Because I remember what I read, once per game session I can state a useful fact about a place, creature or object.",
+		"approach": "clever",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "All Eyes on Me",
+		"text": "Because I love an audience, I get +2 when I flashily create an advantage in front of a crowd.",
+		"approach": "flashy",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Loud Entrance",
+		"text": "Because nobody can miss me, once per game session I can appear in a scene even if I was far away.",
+		"approach": "flashy",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Living Ram",
+		"text": "Because I am hard to stop, I get +2 when I forcefully overcome doors, walls and other barriers.",
+		"approach": "forceful",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Still Standing",
+		"text": "Because one blow does not drop me, once per game session I can take no stress from one physical attack.",
+		"approach": "forceful",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Fast Feet",
+		"text": "Because I am always moving, I get +2 when I quickly defend against shooting in the open.",
+		"approach": "quick",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Me First",
+		"text": "Because I have fast reactions, once per game session I can act first in a physical conflict.",
+		"approach": "quick",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "Honest Face",
+		"text": "Because people trust me easily, I get +2 when I sneakily overcome distrust in a private talk.",
+		"approach": "sneaky",
+		"theme": "any",
+		"source": "own"
+	},
+	{
+		"name": "I Was Never Here",
+		"text": "Because I know how to vanish, once per game session I can leave a scene unnoticed if nobody holds me.",
+		"approach": "sneaky",
+		"theme": "any",
+		"source": "own"
 	}
 ]
