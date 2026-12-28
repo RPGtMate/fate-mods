@@ -12,7 +12,7 @@ const any = computed(() => tools.value.some(tool => tool.place === 'sheet'))
 	<!-- Without a mod that does something for characters there is nothing to show. -->
 	<SheetSection
 		v-if="any"
-		:title="$t(k('name'))"
+		:title="$t(k('title'))"
 	>
 		<Tools
 			v-model="character"

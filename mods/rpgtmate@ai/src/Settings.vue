@@ -11,7 +11,7 @@ const router = useIonRouter()
 		<ion-toolbar>
 			<!-- eslint-disable-next-line vue/no-deprecated-slot-attribute -- native Ionic web-component slot, not a Vue slot -->
 			<ion-buttons slot="start"><ion-back-button default-href="/tabs/settings" /></ion-buttons>
-			<ion-title>{{ $t(k('name')) }}</ion-title>
+			<ion-title>{{ $t(k('title')) }}</ion-title>
 		</ion-toolbar>
 	</ion-header>
 	<ion-content class="ion-padding">
