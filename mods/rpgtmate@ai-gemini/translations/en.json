@@ -1,0 +1,15 @@
+{
+	"name": "AI: Gemini",
+	"description": {
+		"short": "Google Gemini for the AI mods, with your own key",
+		"full": "Lets the AI mods use Google Gemini over the internet. You need your own key from Google; there is a free tier. The key stays on this device. What an AI mod asks about, such as your character's aspects, is sent to Google."
+	},
+	"about": "Online, with your own key. Good quality on any phone.",
+	"privacy": "Your requests go to Google, together with what they need from the character. On the free tier, Google may use them to improve its products.",
+	"howTo": "Get a key here:",
+	"key": "Key",
+	"save": "Save the key",
+	"hasKey": "The key is saved on this device only.",
+	"forget": "Delete the key",
+	"model": "Model"
+}
