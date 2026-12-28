@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T19:35:53.792Z",
+  "generatedAt": "2026-12-28T20:15:02.647Z",
   "blocklist": {},
   "mods": [
     {
@@ -30,7 +30,7 @@
       ],
       "version": "1.0.1",
       "latestVersion": "1.0.1",
-      "publishedAt": "2026-12-28T19:35:47.357Z",
+      "publishedAt": "2026-12-28T20:14:37.846Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai/1.0.1/bundle.mjs",
@@ -173,358 +173,358 @@
       "tags": [
         "multiplayer"
       ],
-      "version": "2.0.0",
-      "latestVersion": "2.0.0",
-      "publishedAt": "2026-12-28T19:35:47.877Z",
+      "version": "2.0.1",
+      "latestVersion": "2.0.1",
+      "publishedAt": "2026-12-28T20:14:40.095Z",
       "files": {
         "bundle.mjs": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/bundle.mjs",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/bundle.mjs",
           "sha256": "54f78f8da922c7adc52ca85ccb7c5ad5af075366243daccbbe72041009015fcf",
           "size": 115302
         },
         "manifest.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/manifest.json",
-          "sha256": "1bd5d9afb70c8c7d7776bb4d087bd8639cdc778a8c1bf50948530f77d32352a6",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/manifest.json",
+          "sha256": "22763e8c68da18cfcb166052fe21d17d8516675505e005441eb286d060c55a73",
           "size": 643
         },
         "translations/ar.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ar.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ar.json",
           "sha256": "7a23491cc6f8d5a7b3a9704762380177f85eef27e05371b23e9151dc5a372fca",
           "size": 7162
         },
         "translations/be.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/be.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/be.json",
           "sha256": "a0d3878090ae735f5b27839be9db6e9658bf39be308b9e08067aa7a4e1e45c51",
           "size": 7756
         },
         "translations/bn.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/bn.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/bn.json",
           "sha256": "64646dd6ac4fa57167131fff807623d3483adf2cefe4534b621c087858a3feb8",
           "size": 9313
         },
         "translations/cs.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/cs.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/cs.json",
           "sha256": "0e3747731d24f642ad89b1d8985818047baf71054e090f155724db081461d77b",
           "size": 5505
         },
         "translations/da.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/da.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/da.json",
           "sha256": "8ca757a887ae580bcd05e51cf635c50edd21d0d0de0cab6b641617e75c4f3515",
           "size": 5742
         },
         "translations/de.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/de.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/de.json",
           "sha256": "2b407ffa8cb4f91f34792b6c11c7f748a540263b2e4ee1bb16691e7394955a2b",
           "size": 5827
         },
         "translations/el.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/el.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/el.json",
           "sha256": "899ab75d8a2d5b181c8e7e06f802543e36bb14d124d508f946e4c0019a2d03ce",
           "size": 8548
         },
         "translations/en.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/en.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/en.json",
           "sha256": "abf52e2e98452c7d070f4b1b7d89e4733e5a911a524df1e0bed40059ba7b037d",
           "size": 5273
         },
         "translations/es.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/es.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/es.json",
           "sha256": "6fef0cfe7613b7a3575f4a77d64c20c16805d2dff8eefef64b66e5ccece0d11e",
           "size": 5894
         },
         "translations/fa.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fa.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/fa.json",
           "sha256": "1d38cd8f31aff0cf798500fbbf7893ec1e2c0fcbd5e5968752ca8f40161fe21e",
           "size": 7656
         },
         "translations/fi.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fi.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/fi.json",
           "sha256": "44a3c8d4cc9d56548498ff7715fd4f359ccccbdcfbd48d047d3fc7688903f28a",
           "size": 5824
         },
         "translations/fr.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fr.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/fr.json",
           "sha256": "61754a61e37e2a4d170ac2f5a0ed86c3f7b2d343694710ce7a3250ac9e91c13f",
           "size": 6039
         },
         "translations/he.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/he.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/he.json",
           "sha256": "08e7d2c8c379bd4ef4538a9318a6a4bb42591c1e1c1a5ad7e95bfcce400cb4b9",
           "size": 6984
         },
         "translations/hi.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/hi.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/hi.json",
           "sha256": "c14fedd9639438428402761a2058338ce38c67b01b106221887b906b8de95a23",
           "size": 9409
         },
         "translations/id.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/id.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/id.json",
           "sha256": "30773b7906d5402830098e94ed794e72ffa1a860cd4fd10f236b6ea9f28ec06d",
           "size": 5633
         },
         "translations/it.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/it.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/it.json",
           "sha256": "3961b5bb9026c2ec331197b78a78ec7c87c5b7242f2f7a292e563122591e22e0",
           "size": 5869
         },
         "translations/ja.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ja.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ja.json",
           "sha256": "f6216b53e50ba78975152e7c407bc70ad9fc43bc553a1349834f59223ccc954f",
           "size": 6788
         },
         "translations/ko.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ko.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ko.json",
           "sha256": "bd54e299c8a6c61287c81d622220a5c167e056287626624e60c8053724e6dcb3",
           "size": 6253
         },
         "translations/nl.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/nl.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/nl.json",
           "sha256": "811804bfeef51816812764f2717cbe4bd084c38960b06f7048051aa8a67bca37",
           "size": 5800
         },
         "translations/no.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/no.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/no.json",
           "sha256": "146ad833e5b67032ba54e1514fa1d1882ac55d15e9c962564c959b372ecb9394",
           "size": 5627
         },
         "translations/pl.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pl.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/pl.json",
           "sha256": "af3299b16101a91275798fdaeb5d57b25d1e43a10abb5e7f74ec05ad99cd0b33",
           "size": 5541
         },
         "translations/pt.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pt.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/pt.json",
           "sha256": "faabcca08e169194039d1fc9c5d8fa13feb3106272ff3e90c9260e0190acc90a",
           "size": 5703
         },
         "translations/ro.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ro.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ro.json",
           "sha256": "136e32ff7a57b647aaa99f5dc7d75276b3b17b512a55b9885fad7e5364ea74c1",
           "size": 5845
         },
         "translations/ru.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ru.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ru.json",
           "sha256": "f965f24653f4b295dd4961d6d7377c02282bdefe5fdc6db0c80c25455a058f11",
           "size": 7981
         },
         "translations/sv.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sv.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/sv.json",
           "sha256": "f3584c8d2add14596e2d216fa68e5de80030cd44c7c6dd0feb914368e476f98b",
           "size": 5601
         },
         "translations/sw.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sw.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/sw.json",
           "sha256": "536363b1fb0f0e5e6c6fd3e9be84eed309d1b183f25f7613f4ab1fe239440003",
           "size": 5591
         },
         "translations/th.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/th.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/th.json",
           "sha256": "2615a0b48e9f2c3bced3be409c04b40b3507e92789d50b6a47945d2c16b1a0c0",
           "size": 9423
         },
         "translations/tr.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/tr.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/tr.json",
           "sha256": "f61fd4c205b918959c13e8208a19a2889fa37628386a7495287a8fd71abcb822",
           "size": 5640
         },
         "translations/uk.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/uk.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/uk.json",
           "sha256": "c2ffb058d494dd6681104470a03ffbf213e49e47403e8de2220e29ce29a4536d",
           "size": 7789
         },
         "translations/zh.json": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/translations/zh.json",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/translations/zh.json",
           "sha256": "5c5e5c8cf1fcf48ab9acd3f9638f9381ad776a126733a6121b1e103cb02861e0",
           "size": 5427
         },
         "README.md": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/README.md",
+          "url": "mods/rpgtmate@multiplayer/2.0.1/README.md",
           "sha256": "d91e6df82ee47e29669b8c014c11106ead40c550843bf77bac18fb935c9884f1",
           "size": 1195
         },
         "CHANGELOG.md": {
-          "url": "mods/rpgtmate@multiplayer/2.0.0/CHANGELOG.md",
-          "sha256": "b05b98d30d1362f2bddc1fad7f9ae0f2026022ce5df64b8b02768c7bdb1ffe3b",
-          "size": 118
+          "url": "mods/rpgtmate@multiplayer/2.0.1/CHANGELOG.md",
+          "sha256": "0036a528868ea40eef1efeaeda41f06561d521fdc35ec744fdf719561427e839",
+          "size": 238
         }
       },
-      "readmeUrl": "mods/rpgtmate@multiplayer/2.0.0/README.md",
+      "readmeUrl": "mods/rpgtmate@multiplayer/2.0.1/README.md",
       "versions": [
-        "2.0.0"
+        "2.0.1"
       ],
       "releases": {
-        "2.0.0": {
-          "version": "2.0.0",
+        "2.0.1": {
+          "version": "2.0.1",
           "appVersion": ">=2.0.0",
           "sdk": "^3.1.0",
           "files": {
             "CHANGELOG.md": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/CHANGELOG.md",
-              "sha256": "b05b98d30d1362f2bddc1fad7f9ae0f2026022ce5df64b8b02768c7bdb1ffe3b",
-              "size": 118
+              "url": "mods/rpgtmate@multiplayer/2.0.1/CHANGELOG.md",
+              "sha256": "0036a528868ea40eef1efeaeda41f06561d521fdc35ec744fdf719561427e839",
+              "size": 238
             },
             "README.md": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/README.md",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/README.md",
               "sha256": "d91e6df82ee47e29669b8c014c11106ead40c550843bf77bac18fb935c9884f1",
               "size": 1195
             },
             "bundle.mjs": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/bundle.mjs",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/bundle.mjs",
               "sha256": "54f78f8da922c7adc52ca85ccb7c5ad5af075366243daccbbe72041009015fcf",
               "size": 115302
             },
             "manifest.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/manifest.json",
-              "sha256": "1bd5d9afb70c8c7d7776bb4d087bd8639cdc778a8c1bf50948530f77d32352a6",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/manifest.json",
+              "sha256": "22763e8c68da18cfcb166052fe21d17d8516675505e005441eb286d060c55a73",
               "size": 643
             },
             "translations/ar.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ar.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ar.json",
               "sha256": "7a23491cc6f8d5a7b3a9704762380177f85eef27e05371b23e9151dc5a372fca",
               "size": 7162
             },
             "translations/be.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/be.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/be.json",
               "sha256": "a0d3878090ae735f5b27839be9db6e9658bf39be308b9e08067aa7a4e1e45c51",
               "size": 7756
             },
             "translations/bn.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/bn.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/bn.json",
               "sha256": "64646dd6ac4fa57167131fff807623d3483adf2cefe4534b621c087858a3feb8",
               "size": 9313
             },
             "translations/cs.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/cs.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/cs.json",
               "sha256": "0e3747731d24f642ad89b1d8985818047baf71054e090f155724db081461d77b",
               "size": 5505
             },
             "translations/da.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/da.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/da.json",
               "sha256": "8ca757a887ae580bcd05e51cf635c50edd21d0d0de0cab6b641617e75c4f3515",
               "size": 5742
             },
             "translations/de.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/de.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/de.json",
               "sha256": "2b407ffa8cb4f91f34792b6c11c7f748a540263b2e4ee1bb16691e7394955a2b",
               "size": 5827
             },
             "translations/el.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/el.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/el.json",
               "sha256": "899ab75d8a2d5b181c8e7e06f802543e36bb14d124d508f946e4c0019a2d03ce",
               "size": 8548
             },
             "translations/en.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/en.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/en.json",
               "sha256": "abf52e2e98452c7d070f4b1b7d89e4733e5a911a524df1e0bed40059ba7b037d",
               "size": 5273
             },
             "translations/es.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/es.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/es.json",
               "sha256": "6fef0cfe7613b7a3575f4a77d64c20c16805d2dff8eefef64b66e5ccece0d11e",
               "size": 5894
             },
             "translations/fa.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fa.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/fa.json",
               "sha256": "1d38cd8f31aff0cf798500fbbf7893ec1e2c0fcbd5e5968752ca8f40161fe21e",
               "size": 7656
             },
             "translations/fi.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fi.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/fi.json",
               "sha256": "44a3c8d4cc9d56548498ff7715fd4f359ccccbdcfbd48d047d3fc7688903f28a",
               "size": 5824
             },
             "translations/fr.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/fr.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/fr.json",
               "sha256": "61754a61e37e2a4d170ac2f5a0ed86c3f7b2d343694710ce7a3250ac9e91c13f",
               "size": 6039
             },
             "translations/he.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/he.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/he.json",
               "sha256": "08e7d2c8c379bd4ef4538a9318a6a4bb42591c1e1c1a5ad7e95bfcce400cb4b9",
               "size": 6984
             },
             "translations/hi.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/hi.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/hi.json",
               "sha256": "c14fedd9639438428402761a2058338ce38c67b01b106221887b906b8de95a23",
               "size": 9409
             },
             "translations/id.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/id.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/id.json",
               "sha256": "30773b7906d5402830098e94ed794e72ffa1a860cd4fd10f236b6ea9f28ec06d",
               "size": 5633
             },
             "translations/it.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/it.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/it.json",
               "sha256": "3961b5bb9026c2ec331197b78a78ec7c87c5b7242f2f7a292e563122591e22e0",
               "size": 5869
             },
             "translations/ja.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ja.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ja.json",
               "sha256": "f6216b53e50ba78975152e7c407bc70ad9fc43bc553a1349834f59223ccc954f",
               "size": 6788
             },
             "translations/ko.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ko.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ko.json",
               "sha256": "bd54e299c8a6c61287c81d622220a5c167e056287626624e60c8053724e6dcb3",
               "size": 6253
             },
             "translations/nl.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/nl.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/nl.json",
               "sha256": "811804bfeef51816812764f2717cbe4bd084c38960b06f7048051aa8a67bca37",
               "size": 5800
             },
             "translations/no.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/no.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/no.json",
               "sha256": "146ad833e5b67032ba54e1514fa1d1882ac55d15e9c962564c959b372ecb9394",
               "size": 5627
             },
             "translations/pl.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pl.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/pl.json",
               "sha256": "af3299b16101a91275798fdaeb5d57b25d1e43a10abb5e7f74ec05ad99cd0b33",
               "size": 5541
             },
             "translations/pt.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/pt.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/pt.json",
               "sha256": "faabcca08e169194039d1fc9c5d8fa13feb3106272ff3e90c9260e0190acc90a",
               "size": 5703
             },
             "translations/ro.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ro.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ro.json",
               "sha256": "136e32ff7a57b647aaa99f5dc7d75276b3b17b512a55b9885fad7e5364ea74c1",
               "size": 5845
             },
             "translations/ru.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/ru.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/ru.json",
               "sha256": "f965f24653f4b295dd4961d6d7377c02282bdefe5fdc6db0c80c25455a058f11",
               "size": 7981
             },
             "translations/sv.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sv.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/sv.json",
               "sha256": "f3584c8d2add14596e2d216fa68e5de80030cd44c7c6dd0feb914368e476f98b",
               "size": 5601
             },
             "translations/sw.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/sw.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/sw.json",
               "sha256": "536363b1fb0f0e5e6c6fd3e9be84eed309d1b183f25f7613f4ab1fe239440003",
               "size": 5591
             },
             "translations/th.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/th.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/th.json",
               "sha256": "2615a0b48e9f2c3bced3be409c04b40b3507e92789d50b6a47945d2c16b1a0c0",
               "size": 9423
             },
             "translations/tr.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/tr.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/tr.json",
               "sha256": "f61fd4c205b918959c13e8208a19a2889fa37628386a7495287a8fd71abcb822",
               "size": 5640
             },
             "translations/uk.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/uk.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/uk.json",
               "sha256": "c2ffb058d494dd6681104470a03ffbf213e49e47403e8de2220e29ce29a4536d",
               "size": 7789
             },
             "translations/zh.json": {
-              "url": "mods/rpgtmate@multiplayer/2.0.0/translations/zh.json",
+              "url": "mods/rpgtmate@multiplayer/2.0.1/translations/zh.json",
               "sha256": "5c5e5c8cf1fcf48ab9acd3f9638f9381ad776a126733a6121b1e103cb02861e0",
               "size": 5427
             }
@@ -720,7 +720,7 @@
         "rpgtmate@condensed"
       ],
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:48.166Z",
+      "publishedAt": "2026-12-28T20:14:41.270Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@accelerated/1.0.0/bundle.mjs",
@@ -840,7 +840,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:48.503Z",
+      "publishedAt": "2026-12-28T20:14:42.571Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-aspects/1.0.0/bundle.mjs",
@@ -962,7 +962,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:48.846Z",
+      "publishedAt": "2026-12-28T20:14:43.832Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-character/1.0.0/bundle.mjs",
@@ -1081,7 +1081,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:49.205Z",
+      "publishedAt": "2026-12-28T20:14:45.160Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-gemini/1.0.0/bundle.mjs",
@@ -1202,7 +1202,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:49.569Z",
+      "publishedAt": "2026-12-28T20:14:46.556Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-gm/1.0.0/bundle.mjs",
@@ -1321,7 +1321,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:49.911Z",
+      "publishedAt": "2026-12-28T20:14:47.937Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-names/1.0.0/bundle.mjs",
@@ -1440,7 +1440,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:50.332Z",
+      "publishedAt": "2026-12-28T20:14:49.721Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-openrouter/1.0.0/bundle.mjs",
@@ -1559,7 +1559,7 @@
       ],
       "version": "1.0.1",
       "latestVersion": "1.0.1",
-      "publishedAt": "2026-12-28T19:35:50.748Z",
+      "publishedAt": "2026-12-28T20:14:51.353Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-phone/1.0.1/bundle.mjs",
@@ -1680,7 +1680,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:51.093Z",
+      "publishedAt": "2026-12-28T20:14:52.563Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@ai-stunts/1.0.0/bundle.mjs",
@@ -1814,7 +1814,7 @@
       ],
       "version": "1.0.0",
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:51.527Z",
+      "publishedAt": "2026-12-28T20:14:54.138Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@approaches/1.0.0/bundle.mjs",
@@ -1950,7 +1950,7 @@
       ],
       "version": "1.2.1",
       "latestVersion": "1.2.1",
-      "publishedAt": "2026-12-28T19:35:52.015Z",
+      "publishedAt": "2026-12-28T20:14:55.831Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@community-library/1.2.1/bundle.mjs",
@@ -2084,7 +2084,7 @@
         "rpgtmate@accelerated"
       ],
       "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T19:35:52.312Z",
+      "publishedAt": "2026-12-28T20:14:57.042Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/rpgtmate@condensed/1.0.0/bundle.mjs",
@@ -2233,7 +2233,7 @@
         "options": []
       },
       "latestVersion": "1.2.0",
-      "publishedAt": "2026-12-28T19:35:52.614Z",
+      "publishedAt": "2026-12-28T20:14:58.250Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/sonder@dice-d20/1.2.0/bundle.mjs",
@@ -2811,7 +2811,7 @@
         "options": []
       },
       "latestVersion": "1.4.0",
-      "publishedAt": "2026-12-28T19:35:52.944Z",
+      "publishedAt": "2026-12-28T20:14:59.483Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/sonder@dice-d6/1.4.0/bundle.mjs",
@@ -3390,7 +3390,7 @@
       ],
       "version": "1.1.0",
       "latestVersion": "1.1.0",
-      "publishedAt": "2026-12-28T19:35:53.791Z",
+      "publishedAt": "2026-12-28T20:15:02.644Z",
       "files": {
         "bundle.mjs": {
           "url": "mods/sonder@relationships/1.1.0/bundle.mjs",
