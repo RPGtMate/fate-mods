@@ -48,12 +48,14 @@ async function main(): Promise<void> {
 		.filter(Boolean)
 
 	const modIds = new Set<string>()
+	const folders = new Map<string, string>()
 	const outsideMods: string[] = []
 	const ALLOWED_OUTSIDE = new Set(['owners.json', 'blocklist.json'])
 	for (const file of changed) {
-		const match = /^mods\/([^/]+)\//.exec(file)
+		const match = /^(mods|extensions)\/([^/]+)\//.exec(file)
 		if (match) {
-			modIds.add(match[1])
+			modIds.add(match[2])
+			folders.set(match[2], match[1])
 		} else if (!file.startsWith('.github/') && !file.startsWith('docs/') && !ALLOWED_OUTSIDE.has(file) && file !== 'registry.schema.json' && file !== 'eslint.config.js') {
 			outsideMods.push(file)
 		}
@@ -86,7 +88,7 @@ async function main(): Promise<void> {
 	}
 
 	const modId = [...modIds][0]
-	const modDir = `mods/${modId}`
+	const modDir = `${folders.get(modId)}/${modId}`
 	const manifestPath = path.join(root, modDir, 'manifest.json')
 
 	if (!fs.existsSync(manifestPath)) {
@@ -110,7 +112,7 @@ async function main(): Promise<void> {
 	const authorGithub = (manifest.author as { github?: string } | undefined)?.github
 
 	if (modId !== manifest.id) {
-		errors.push(`Folder name "mods/${modId}" doesn't match manifest.id "${String(manifest.id)}".`)
+		errors.push(`Folder name "${modDir}" doesn't match manifest.id "${String(manifest.id)}".`)
 	}
 
 	if (owners[modId]) {

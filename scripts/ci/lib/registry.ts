@@ -24,6 +24,8 @@ export interface RegistryModEntry {
 	publishedAt: string
 	files: Record<string, RegistryFileEntry>
 	readmeUrl?: string
+	/** Only for what lies in extensions/. */
+	kind?: 'extension'
 	versions: string[]
 	releases: Record<string, RegistryReleaseEntry>
 	/** Per-language display strings, extracted at publish time so the Mod

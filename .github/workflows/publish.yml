@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'mods/**'
+      - 'extensions/**'
       - 'blocklist.json'
 
 permissions:
@@ -42,7 +43,7 @@ jobs:
           echo "$CHANGED"
           # Trailing slash is required: mods/<id>/... is a mod folder, but a
           # file directly under mods/ (e.g. mods/README.md) is not.
-          MOD_DIRS=$(echo "$CHANGED" | grep -oE '^mods/[^/]+/' | sed 's:/$::' | sort -u)
+          MOD_DIRS=$(echo "$CHANGED" | grep -oE '^(mods|extensions)/[^/]+/' | sed 's:/$::' | sort -u)
           if [ -n "$MOD_DIRS" ]; then
             {
               echo "mod-dirs<<PUBLISH_MOD_DIRS_EOF"
