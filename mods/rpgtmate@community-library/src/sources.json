@@ -1,0 +1,38 @@
+{
+	"core": {
+		"name": "Fate Core",
+		"notice": "This work is based on Fate Core System and Fate Accelerated Edition (found at http://www.faterpg.com/), products of Evil Hat Productions, LLC, developed, authored, and edited by Leonard Balsera, Brian Engard, Jeremy Keller, Ryan Macklin, Mike Olson, Clark Valentine, Amanda Valentine, Fred Hicks, and Rob Donoghue, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"accessibility": {
+		"name": "Fate Accessibility Toolkit",
+		"notice": "This work is based on the Fate Accessibility Toolkit SRD (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by Elsa Sjunneson, Lillian Cohen-Moore, Philippe-Antoine Ménard, Clark Valentine, Zeph Wibby, Mysty Vander, ASL For RPG, Amanda Valentine, Ruth Tillman, Sophie Lagacé, and Jaydot Sloane, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"robo": {
+		"name": "Atomic Robo RPG",
+		"notice": "This work is based on the Atomic Robo RPG SRD (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by Mike Olson, Jeremy Keller, Adam Jury, Brian Clevinger, Brian Engard, Morgan Ellis, and Fred Hicks, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"rocketeers": {
+		"name": "No-Skill Swashbuckling",
+		"notice": "This work is based on the No-Skill Swashbuckling SRD (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by PK Sullivan, Mike Olson, Rob Donoghue, John Adamus, and Fred Hicks, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"space": {
+		"name": "Fate Space Toolkit",
+		"notice": "This work is based on the Fate Space Toolkit SRD (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by Bill White, C. W. Marshall, Joshua A.C. Newman, Mikki Kendall, Mike Olson, Joshua Yearsley, and Anna Meade, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"sails": {
+		"name": "Sails Full of Stars",
+		"notice": "This work is based on the Sails Full of Stars SRD (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by Don Bisdorf, Mike Olson, Rob Donoghue, Joshua Yearsley, and Fred Hicks, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"ashes": {
+		"name": "War of Ashes: Fate of Agaptus",
+		"notice": "This work is based on the War of Ashes: Fate of Agaptus SRD (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by Sophie Lagace, Mike Olson, Karen Twelves, and Sean Nittner, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"horror": {
+		"name": "Fate Horror Toolkit",
+		"notice": "This work is based on the Fate Horror Toolkit SRD (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by Richard Bellingham, Bruce Baugh, Elsa S. Henry, Marissa Kelly, Jennifer Lewis, Phil Lewis, Nick Pilon, Sarah Richardson, Lara Turner, Amanda Valentine, and Anna K. Meade, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	},
+	"accelerated": {
+		"name": "Fate Accelerated",
+		"notice": "This work is based on Fate Core System and Fate Accelerated Edition (found at http://www.faterpg.com/), products of Evil Hat Productions, LLC, developed, authored, and edited by Leonard Balsera, Brian Engard, Jeremy Keller, Ryan Macklin, Mike Olson, Clark Valentine, Amanda Valentine, Fred Hicks, and Rob Donoghue, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/)."
+	}
+}
