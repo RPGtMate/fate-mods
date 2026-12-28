@@ -94,7 +94,7 @@ function remove() {
 		:disabled="!form.name.trim()"
 		@click="emit('save', { ...form, name: form.name.trim() })"
 	>
-		{{ $t(k(stunt ? 'form.save' : 'form.add')) }}
+		{{ $t(k(stunt ? 'ownStunts.form.save' : 'ownStunts.form.add')) }}
 	</ion-button>
 	<ion-button
 		v-if="stunt"
