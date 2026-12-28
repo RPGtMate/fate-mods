@@ -1,0 +1,11 @@
+{
+	"name": "AI aspects",
+	"description": { "short": "Suggests a high concept, a trouble or other aspects", "full": "Adds a button to the AI block of the character sheet: choose the kind of aspect, give an idea if you have one, and get five suggestions that fit the character. You can correct each one before you accept it. Needs the AI extension and one AI mod." },
+	"title": "Aspects",
+	"type": "What kind",
+	"types": { "high-concept": "High concept", "trouble": "Trouble", "other": "Other aspect" },
+	"idea": "Your idea",
+	"ideaHint": "something about an old debt",
+	"setting": "World or style",
+	"settingHint": "dark fantasy"
+}
