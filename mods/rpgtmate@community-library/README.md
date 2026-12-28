@@ -13,6 +13,8 @@ add it to the character.
 - The built-in stunts need the built-in skills. A character without them gets a
   stunt list here, with a mark for stunts that work once per session.
 - A stunt of a skill that the character does not have is added without the skill.
+- Other mods can use the ideas through `context.shared['rpgtmate@community-library']`:
+  `ideas(kind, locale)` and `take(character, kind, idea, hasSkill)`.
 - No network access.
 
 ## Where the texts come from
