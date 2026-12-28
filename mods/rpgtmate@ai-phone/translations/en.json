@@ -21,6 +21,11 @@
 	"noSpace": "There is not enough free space.",
 	"speed": "Six names took {seconds} s ({on}).",
 	"loading": "{done} of {size} GB. You can leave the app: the download goes on.",
+	"wait": {
+		"wifi": "Waiting for Wi-Fi. To go on over mobile data, turn on the switch above.",
+		"network": "No internet connection. The download goes on by itself when it is back.",
+		"retry": "The connection broke. Trying again from the same place…"
+	},
 	"checking": "Checking the file…",
 	"failed": "The download did not work. Try again.",
 	"download": "Download",

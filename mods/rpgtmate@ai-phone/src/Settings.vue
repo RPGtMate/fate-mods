@@ -20,6 +20,10 @@ async function run(what: () => Promise<void>) {
 		problem.value = String((error as Error).message ?? error).slice(0, 200)
 	}
 }
+/** A running download goes on from the same place by the new rule. */
+async function changeNetwork() {
+	for (const model of MODELS) if (stateOf(model) === 'loading') await download(model, metered.value)
+}
 async function measure(model: Model) {
 	work = new AbortController()
 	testing.value = model.id
@@ -45,6 +49,8 @@ async function measure(model: Model) {
 			v-model="metered"
 			justify="space-between"
 			class="metered"
+			data-testid="phone-metered"
+			@ion-change="run(changeNetwork)"
 		>
 			{{ $t(k('metered')) }}
 		</ion-toggle>
@@ -64,10 +70,16 @@ async function measure(model: Model) {
 			<p v-if="speeds[model.id]">{{ $t(k('speed'), { seconds: speeds[model.id]!.seconds, on: speeds[model.id]!.backend }) }}</p>
 			<template v-if="stateOf(model) === 'loading'">
 				<ion-progress-bar :value="states[model.id]!.done / model.size" />
-				<p>{{ $t(k('loading'), { done: gb(states[model.id]!.done), size: gb(model.size) }) }}</p>
+				<p
+					v-if="states[model.id]!.wait"
+					data-testid="phone-wait"
+				>
+					{{ $t(k(`wait.${states[model.id]!.wait}`)) }}
+				</p>
+				<p>{{ $t(k('loading'), { done: (states[model.id]!.done / 1e9).toFixed(2), size: gb(model.size) }) }}</p>
 			</template>
 			<p v-else-if="stateOf(model) === 'checking'">{{ $t(k('checking')) }}</p>
-			<p v-else-if="stateOf(model) === 'failed'">{{ $t(k('failed')) }}</p>
+			<p v-else-if="stateOf(model) === 'failed'">{{ $t(k(states[model.id]!.reason === 'SPACE' ? 'noSpace' : 'failed')) }}</p>
 			<p v-else-if="stateOf(model) === 'none' && fits(model) && !hasSpace(model)">{{ $t(k('noSpace')) }}</p>
 			<div class="buttons">
 				<ion-button
