@@ -9,12 +9,14 @@ export const k = (key: string) => `${manifest.id}.${key}`
 /** The plugin of the app: android/app/src/main/java/com/sonder/fate_core/ai/LocalAiPlugin.java */
 export type LocalAi = {
 	device(): Promise<{ supported: boolean; memory: number; space: number }>
-	status(options: { file: string }): Promise<{ state: State; done: number }>
+	status(options: { file: string }): Promise<Status>
 	download(options: { file: string; url: string; sha256: string; title: string; metered: boolean }): Promise<void>
 	remove(options: { file: string }): Promise<void>
 	ask(options: { file: string; system: string; prompt: string; schema: string; maxTokens: number; temperature: number }): Promise<{ text: string; backend: string; loadMs: number; ms: number }>
 	cancel(): Promise<void>
 }
+/** `wait`: why it stands still. `reason`: why it failed. Both only from newer versions of the plugin. */
+export type Status = { state: State; done: number; wait?: '' | 'wifi' | 'network' | 'retry'; reason?: '' | 'SPACE' | 'GONE' | 'WRONG' }
 export type State = 'none' | 'loading' | 'checking' | 'ready' | 'failed'
 /** `memory`: what the phone must report in all; a "8 GB" phone reports about 7.5. */
 export type Model = { id: string; name: string; file: string; repo: string; revision: string; size: number; sha256: string; memory: number }
@@ -57,7 +59,7 @@ const SPARE = 1e9
 
 export const native = ref<LocalAi>()
 export const device = ref<Awaited<ReturnType<LocalAi['device']>>>()
-export const states = ref<Record<string, { state: State; done: number }>>({})
+export const states = ref<Record<string, Status>>({})
 const chosen = ref('')
 /** Tokens are not counted by every service, so the speed is told in seconds for a usual request. */
 export const speeds = ref<Record<string, { seconds: number; backend: string }>>({})

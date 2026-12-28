@@ -1,0 +1,54 @@
+/* Everything is under .tm, so it touches neither the app nor the app's sheet, which stands outside of it. */
+.tm-root { --bg: #f6f3ee; --card: #fff; --ink: #221e1a; --soft: #6f675d; --line: #ddd5ca; --main: #8a3324; --on-main: #fff; --chip: #efe8dd; --warn: #b3261e; height: 100%; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); font: 16px/1.4 system-ui, sans-serif; padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left) }
+.ion-palette-dark .tm-root { --bg: #171412; --card: #231f1b; --ink: #f1ebe2; --soft: #a99f92; --line: #3a342d; --main: #d9775f; --on-main: #1d0f0b; --chip: #332d27; --warn: #ff8a80 }
+.tm-sheet { flex: 1; min-height: 0; overflow: auto; background: var(--ion-background-color) } .tm-line { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 12px 0 }
+.tm.fill { flex: 1; min-height: 0; display: flex; flex-direction: column }
+.tm *, .tm { box-sizing: border-box; -webkit-tap-highlight-color: transparent }
+.tm-toast { position: fixed; left: 16px; right: 16px; bottom: 24px; z-index: 9; background: var(--ink); color: var(--bg); padding: 12px 16px; border-radius: 12px; text-align: center }
+.tm * { box-sizing: border-box; -webkit-tap-highlight-color: transparent }
+.tm body { background: var(--bg); color: var(--ink); font: 16px/1.4 system-ui, sans-serif }
+.tm h1, .tm h2, .tm h3, .tm p { margin: 0 }
+.tm h1 { font-size: 20px }
+.tm h2 { font-size: 17px }
+.tm h3 { font-size: 14px; color: var(--soft); font-weight: 600 }
+.tm button, .tm input, .tm select, .tm textarea { font: inherit; color: inherit; min-height: 44px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); padding: 8px 12px; min-width: 0 }
+.tm input, .tm select, .tm textarea { width: 100% }
+.tm textarea { resize: vertical; min-height: 72px }
+.tm input[type=checkbox] { width: 22px; height: 22px; min-height: 0; margin: 0; accent-color: var(--main); flex: none }
+.tm button { cursor: pointer }
+.tm button:disabled { opacity: .45 }
+.tm button.main { background: var(--main); color: var(--on-main); border-color: transparent; font-weight: 600 }
+.tm button[aria-label='−1'], .tm button[aria-label='+1'] { width: 44px; padding: 0; flex: none }
+.tm button.danger { color: var(--warn) }
+.tm button.icon { width: 44px; padding: 0; flex: none; background: none; border: 0; font-size: 20px }
+.tm button.bare { background: none; border: 0; text-align: start; flex: 1 }
+.tm :focus-visible { outline: 2px solid var(--main); outline-offset: 1px }
+.tm label { display: block; font-size: 14px; color: var(--soft) }
+.tm label > input, .tm label > select, .tm label > textarea { margin-top: 4px; color: var(--ink); font-size: 16px }
+.tm label.check { display: flex; gap: 8px; align-items: center; min-height: 40px; color: var(--ink) }
+.tm header { display: flex; align-items: center; gap: 8px; padding: 6px 8px; min-height: 56px }
+.tm header h1 { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.tm main { flex: 1; overflow: auto; padding: 8px 12px 24px; display: flex; flex-direction: column; gap: 12px }
+.tm .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 10px }
+.tm .row { display: flex; gap: 8px; align-items: center }
+.tm .row > .grow { flex: 1; min-width: 0 }
+.tm .wrap { flex-wrap: wrap }
+.tm .soft { color: var(--soft); font-size: 14px }
+.tm .end { justify-content: flex-end }
+.tm .chip { min-height: 38px; padding: 4px 12px; border-radius: 19px; background: var(--chip); border-color: transparent }
+.tm .chip.on { background: var(--main); color: var(--on-main) }
+.tm .tabs { display: flex; border-bottom: 1px solid var(--line) }
+.tm .tabs button { flex: 1; background: none; border: 0; border-bottom: 3px solid transparent; border-radius: 0; padding: 8px 2px; font-size: 14px }
+.tm .tabs button.on { border-bottom-color: var(--main); font-weight: 600 }
+.tm .bar { padding: 8px; border-top: 1px solid var(--line); display: flex; gap: 8px; align-items: center }
+.tm .note { background: var(--chip); padding: 8px 12px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 14px }
+.tm .shade { position: fixed; inset: 0; background: #0008; display: flex; align-items: flex-end; justify-content: center; z-index: 5 }
+.tm .shade > .card { width: 100%; max-width: 520px; max-height: 88vh; overflow: auto; border-radius: 18px 18px 0 0; padding: 16px 16px calc(16px + env(safe-area-inset-bottom)) }
+.tm .boxes button { width: 44px; padding: 0 }
+.tm .boxes button.on { background: var(--main); color: var(--on-main) }
+.tm .line { padding: 4px 0; overflow-wrap: anywhere }
+.tm .line b { font-weight: 600 }
+.tm .line.quiet { font-style: italic }
+.tm .die { display: inline-block; vertical-align: middle; width: 24px; height: 24px; line-height: 22px; text-align: center; border: 1px solid var(--line); border-radius: 6px; margin-right: 3px; font-weight: 700; background: var(--card) }
+[dir=rtl] .tm header > .icon:first-child, [dir=rtl] .tm [data-id=send] { transform: scaleX(-1) }
+.tm .part { margin-left: 5px }

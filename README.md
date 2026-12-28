@@ -15,6 +15,17 @@ into the app's Mod Store.
   There is no code sandbox — **the PR review is the trust boundary**, and a
   merged mod runs with full app privileges on users' devices.
 
+## This fork
+
+The registry of [RPGtMate/fate](https://github.com/RPGtMate/fate), the version of the app with extensions,
+multiplayer and AI. Next to the original mods it has:
+
+- [`extensions/`](./extensions): multiplayer and AI support, which add to the app itself;
+- `mods/rpgtmate@*`: Fate Accelerated, Fate Condensed, approaches, the community library, and the AI mods.
+
+The built files are in the branch `registry`; that is where the app downloads them from. SDK 3.1 is not on npm
+yet, so they are built with `packages/` of the app fork, by the same `scripts/ci/publish.ts` as in the original.
+
 ## How trust works here
 
 - Every submission is a source-only PR (`mods/<id>/`, never `dist/`);

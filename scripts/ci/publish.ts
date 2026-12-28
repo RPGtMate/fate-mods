@@ -193,6 +193,8 @@ async function publishMod(modDir: string, ghPagesDir: string): Promise<void> {
 				...(existingIndex >= 0 ? index.mods[existingIndex].releases : {}),
 				[version]: collectRelease(ghPagesDir, modId, version)
 			},
+			// What lies in extensions/ gets a list of its own in the Mod Store.
+			...(path.basename(path.dirname(path.resolve(modDir))) === 'extensions' ? { kind: 'extension' as const } : {}),
 			strings
 		}
 
