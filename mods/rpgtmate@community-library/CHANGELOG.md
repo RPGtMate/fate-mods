@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Other mods can use the ideas: `context.shared['rpgtmate@community-library']`.
+
 ## 1.1.0
 
 - A filter by rules: Fate Core, Fate Accelerated, Fate Condensed.
