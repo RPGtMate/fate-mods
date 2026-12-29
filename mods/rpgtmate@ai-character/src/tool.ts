@@ -58,11 +58,11 @@ export function setup(host: FateExtensionHost): void {
 					maxTokens: 120,
 					schema: {
 						type: 'object',
-						properties: { concept: number(concepts.length), trouble: number(troubles.length), others: { type: 'array', items: number(others.length), minItems: 2, maxItems: 3 } },
+						properties: { concept: number(concepts.length), trouble: number(troubles.length), others: { type: 'array', items: number(others.length), minItems: 2, maxItems: 2 } },
 						required: ['concept', 'trouble', 'others'],
 						additionalProperties: false
 					},
-					task: ['Choose what fits this character best and fits together. Answer with the numbers from the lists.', who, `"concept", who the character is:\n${listed(concepts)}`, `"trouble", what makes life hard:\n${listed(troubles)}`, `"others", 2 or 3 more:\n${listed(others)}`].join('\n\n')
+					task: ['Choose what fits this character best and fits together. Answer with the numbers from the lists.', who, `"concept", who the character is and what drives them:\n${listed(concepts)}`, `"trouble", what gets in the way of this concept:\n${listed(troubles)}`, `"others", 2 more that show other sides of the character than the concept and the trouble:\n${listed(others)}`].join('\n\n')
 				})
 				for (const [type, ideas] of [
 					['high-concept', picked(concepts, [answer.concept])],
