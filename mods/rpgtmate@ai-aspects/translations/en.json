@@ -1,11 +1,49 @@
 {
 	"name": "AI aspects",
-	"description": { "short": "Suggests a high concept, a trouble or other aspects", "full": "Adds a button to the AI block of the character sheet: choose the kind of aspect, give an idea if you have one, and get five suggestions that fit the character. You can correct each one before you accept it. Needs the AI extension and one AI mod." },
+	"description": {
+		"short": "Suggests a high concept, a trouble or other aspects",
+		"full": "Adds a button to the AI block of the character sheet: choose the kind of aspect, give an idea if you have one, and get three suggestions that fit the character, each with two ways to use it for the character and two against. A high concept names a goal, a trouble gets in its way, other aspects open a new side. You can correct each one before you accept it. Needs the AI extension and one AI mod."
+	},
 	"title": "Aspects",
 	"type": "What kind",
-	"types": { "high-concept": "High concept", "trouble": "Trouble", "other": "Other aspect" },
+	"types": {
+		"high-concept": "High concept",
+		"trouble": "Trouble",
+		"other": "Other aspect"
+	},
 	"idea": "Your idea",
 	"ideaHint": "something about an old debt",
 	"setting": "World or style",
-	"settingHint": "dark fantasy"
+	"settingHint": "dark fantasy",
+	"examples": {
+		"high-concept": {
+			"1": "I will win back my father's ship, even if I have to steal",
+			"2": "I am the last knight of the order and I will find who betrayed us",
+			"3": "I heal strangers until I find the cure for my sister",
+			"4": "I will sit on my father's throne or die"
+		},
+		"trouble": {
+			"1": "I cannot walk past a hungry child",
+			"2": "The harbour master holds my signed debt",
+			"3": "My sister tells everybody my secrets",
+			"4": "Since the fire I fear even a candle"
+		},
+		"other": {
+			"1": "My brother Tim taught me to open any lock",
+			"2": "I never drink with people I trust",
+			"3": "In every port some innkeeper owes me money",
+			"4": "My mother's compass lies, but I believe it"
+		}
+	},
+	"whole": {
+		"reason": "Saves money to buy back father's ship from the moneylender.",
+		"helps": {
+			"1": "Father's old sailors hide them from the guards",
+			"2": "Stands firm when the moneylender threatens"
+		},
+		"hinders": {
+			"1": "Takes a dirty job for the money",
+			"2": "Leaves friends behind on seeing the ship at sea"
+		}
+	}
 }
