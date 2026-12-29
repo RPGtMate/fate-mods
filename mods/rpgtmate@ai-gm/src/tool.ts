@@ -83,7 +83,9 @@ export function setup(host: FateExtensionHost): void {
 				maxTokens: 900,
 				task: [
 					'Suggest 3 different non-player characters for the game master. No game numbers.',
-					'"concept" and "trouble" are aspects: vivid phrases of 2 to 8 words. "manner": how the person speaks or behaves, one short sentence. "wants": what the person wants right now, one short sentence.',
+					'"concept" and "trouble" are aspects: each is one laconic sentence of 4 to 12 words that the person says about themselves, a definite fact and no poetic title. Each must be able to help the person in at least two situations and to harm in at least two others.',
+					'"concept": who the person is and the goal behind everything they do. "trouble": who or what keeps them from reaching exactly this goal.',
+					'"manner": how the person speaks or behaves, one short sentence. "wants": what the person wants right now, one short sentence.',
 					`"best": the numbers of what the person is good at, the best first, up to ${strength.length}: ${skills.map((one, i) => `${i + 1} ${one.name}`).join(', ')}.`,
 					`Wanted: <data>${(values.npc || 'anybody who fits the scene').replaceAll('<', '‹')}</data>`,
 					`The latest events:\n<data>${story().slice(-1500) || 'nothing yet'}</data>`
