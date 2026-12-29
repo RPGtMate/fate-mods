@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T20:15:02.647Z",
+  "generatedAt": "2026-12-29T06:40:52.120Z",
   "blocklist": {},
   "mods": [
     {
@@ -838,80 +838,80 @@
         "ai",
         "aspects"
       ],
-      "version": "1.0.0",
-      "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T20:14:42.571Z",
+      "version": "1.1.0",
+      "latestVersion": "1.1.0",
+      "publishedAt": "2026-12-29T06:40:51.156Z",
       "files": {
         "bundle.mjs": {
-          "url": "mods/rpgtmate@ai-aspects/1.0.0/bundle.mjs",
-          "sha256": "1c224f242f5b2a36551124f64a8c6112351d5790ac0c86e74a2717cef3c6567d",
-          "size": 25307
+          "url": "mods/rpgtmate@ai-aspects/1.1.0/bundle.mjs",
+          "sha256": "c51cd26f2068385ff3d26f94af0e2019af7267913cac92d6825199b7b979c6e1",
+          "size": 29555
         },
         "manifest.json": {
-          "url": "mods/rpgtmate@ai-aspects/1.0.0/manifest.json",
-          "sha256": "04e3a7dd7bf31f7136fd9cfd46ef8d3c3af5bc1d516ece05295a41a09332cd65",
+          "url": "mods/rpgtmate@ai-aspects/1.1.0/manifest.json",
+          "sha256": "7a81ffbf1d510ab09de0d4882e5c34321ed387c1d0b839847d4d7422b9b5940b",
           "size": 468
         },
         "translations/en.json": {
-          "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/en.json",
-          "sha256": "8bc18cfec31ab0cdb97b4cade6cdaf9a8ad58974f16852e2229c8d55a7780e0a",
-          "size": 631
+          "url": "mods/rpgtmate@ai-aspects/1.1.0/translations/en.json",
+          "sha256": "a3b769ae9c42f80a135f377e3b96bfc5e6ec14b5cf94c4e94ae4c6c12bea72d5",
+          "size": 1871
         },
         "translations/ru.json": {
-          "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/ru.json",
-          "sha256": "c760c5dbaeeeb49ee74b6106bab41f2674c5b0edf5cb7dca88e315162e316a37",
-          "size": 1002
+          "url": "mods/rpgtmate@ai-aspects/1.1.0/translations/ru.json",
+          "sha256": "ca29f3a55901c9f05ea546a1e8e57b9d9db2e0f9e2be9d68f4e8fb7b830bdcd7",
+          "size": 2918
         },
         "README.md": {
-          "url": "mods/rpgtmate@ai-aspects/1.0.0/README.md",
+          "url": "mods/rpgtmate@ai-aspects/1.1.0/README.md",
           "sha256": "35392cf5bd8ea2ec6156a080b612aae8348d65a3aefa41e905aca27bbbf99ab7",
           "size": 618
         },
         "CHANGELOG.md": {
-          "url": "mods/rpgtmate@ai-aspects/1.0.0/CHANGELOG.md",
-          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
-          "size": 64
+          "url": "mods/rpgtmate@ai-aspects/1.1.0/CHANGELOG.md",
+          "sha256": "f4ace655e96b65afd925e396b995d41c30fe4e2544bf4aac0c3e03ed1806eb38",
+          "size": 292
         }
       },
-      "readmeUrl": "mods/rpgtmate@ai-aspects/1.0.0/README.md",
+      "readmeUrl": "mods/rpgtmate@ai-aspects/1.1.0/README.md",
       "versions": [
-        "1.0.0"
+        "1.1.0"
       ],
       "releases": {
-        "1.0.0": {
-          "version": "1.0.0",
+        "1.1.0": {
+          "version": "1.1.0",
           "appVersion": ">=2.0.0",
           "sdk": "^3.1.0",
           "files": {
             "CHANGELOG.md": {
-              "url": "mods/rpgtmate@ai-aspects/1.0.0/CHANGELOG.md",
-              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
-              "size": 64
+              "url": "mods/rpgtmate@ai-aspects/1.1.0/CHANGELOG.md",
+              "sha256": "f4ace655e96b65afd925e396b995d41c30fe4e2544bf4aac0c3e03ed1806eb38",
+              "size": 292
             },
             "README.md": {
-              "url": "mods/rpgtmate@ai-aspects/1.0.0/README.md",
+              "url": "mods/rpgtmate@ai-aspects/1.1.0/README.md",
               "sha256": "35392cf5bd8ea2ec6156a080b612aae8348d65a3aefa41e905aca27bbbf99ab7",
               "size": 618
             },
             "bundle.mjs": {
-              "url": "mods/rpgtmate@ai-aspects/1.0.0/bundle.mjs",
-              "sha256": "1c224f242f5b2a36551124f64a8c6112351d5790ac0c86e74a2717cef3c6567d",
-              "size": 25307
+              "url": "mods/rpgtmate@ai-aspects/1.1.0/bundle.mjs",
+              "sha256": "c51cd26f2068385ff3d26f94af0e2019af7267913cac92d6825199b7b979c6e1",
+              "size": 29555
             },
             "manifest.json": {
-              "url": "mods/rpgtmate@ai-aspects/1.0.0/manifest.json",
-              "sha256": "04e3a7dd7bf31f7136fd9cfd46ef8d3c3af5bc1d516ece05295a41a09332cd65",
+              "url": "mods/rpgtmate@ai-aspects/1.1.0/manifest.json",
+              "sha256": "7a81ffbf1d510ab09de0d4882e5c34321ed387c1d0b839847d4d7422b9b5940b",
               "size": 468
             },
             "translations/en.json": {
-              "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/en.json",
-              "sha256": "8bc18cfec31ab0cdb97b4cade6cdaf9a8ad58974f16852e2229c8d55a7780e0a",
-              "size": 631
+              "url": "mods/rpgtmate@ai-aspects/1.1.0/translations/en.json",
+              "sha256": "a3b769ae9c42f80a135f377e3b96bfc5e6ec14b5cf94c4e94ae4c6c12bea72d5",
+              "size": 1871
             },
             "translations/ru.json": {
-              "url": "mods/rpgtmate@ai-aspects/1.0.0/translations/ru.json",
-              "sha256": "c760c5dbaeeeb49ee74b6106bab41f2674c5b0edf5cb7dca88e315162e316a37",
-              "size": 1002
+              "url": "mods/rpgtmate@ai-aspects/1.1.0/translations/ru.json",
+              "sha256": "ca29f3a55901c9f05ea546a1e8e57b9d9db2e0f9e2be9d68f4e8fb7b830bdcd7",
+              "size": 2918
             }
           }
         }
@@ -920,12 +920,12 @@
         "en": {
           "name": "AI aspects",
           "short": "Suggests a high concept, a trouble or other aspects",
-          "full": "Adds a button to the AI block of the character sheet: choose the kind of aspect, give an idea if you have one, and get five suggestions that fit the character. You can correct each one before you accept it. Needs the AI extension and one AI mod."
+          "full": "Adds a button to the AI block of the character sheet: choose the kind of aspect, give an idea if you have one, and get three suggestions that fit the character, each with two ways to use it for the character and two against. A high concept names a goal, a trouble gets in its way, other aspects open a new side. You can correct each one before you accept it. Needs the AI extension and one AI mod."
         },
         "ru": {
           "name": "Аспекты с ИИ",
           "short": "Предлагает концепцию, проблему или другие аспекты",
-          "full": "Добавляет кнопку в блок ИИ на листе персонажа: выберите тип аспекта, опишите свою идею, если она есть, и получите пять подходящих персонажу вариантов. Каждый можно исправить, прежде чем принять. Нужны дополнение «ИИ» и дополнение для выбранного ИИ."
+          "full": "Добавляет кнопку в блок ИИ на листе персонажа: выберите тип аспекта, опишите идею, если она есть, и получите три подходящих персонажу варианта. Для каждого — по два способа использовать его на пользу и во вред персонажу. Концепция задаёт цель, проблема мешает её достичь, другие аспекты раскрывают персонажа с новой стороны. Каждый вариант можно поправить, прежде чем принять. Нужны дополнение «ИИ» и один ИИ-мод."
         }
       }
     },
@@ -960,78 +960,78 @@
         "aspects",
         "stunts"
       ],
-      "version": "1.0.0",
-      "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T20:14:43.832Z",
+      "version": "1.0.1",
+      "latestVersion": "1.0.1",
+      "publishedAt": "2026-12-29T06:40:51.462Z",
       "files": {
         "bundle.mjs": {
-          "url": "mods/rpgtmate@ai-character/1.0.0/bundle.mjs",
-          "sha256": "f480412af8094fe50c1259c4c1689c63d439baad47501aeead847cb252d6ca6a",
-          "size": 28234
+          "url": "mods/rpgtmate@ai-character/1.0.1/bundle.mjs",
+          "sha256": "4ba6a21fb4ab63a903da8ccf943a694239d7ff00ad42abb3caf2b96e87e30b0b",
+          "size": 28338
         },
         "manifest.json": {
-          "url": "mods/rpgtmate@ai-character/1.0.0/manifest.json",
-          "sha256": "a77ffee1a479b4f2ec7f0a15854e7a4f5606f86ea6205b34862cd72ad3d27d1d",
+          "url": "mods/rpgtmate@ai-character/1.0.1/manifest.json",
+          "sha256": "b33c65cc91f7ee705d97e261415b162b6975e36081e31d3cda0969b6d0c8359f",
           "size": 524
         },
         "translations/en.json": {
-          "url": "mods/rpgtmate@ai-character/1.0.0/translations/en.json",
+          "url": "mods/rpgtmate@ai-character/1.0.1/translations/en.json",
           "sha256": "b88f62f9252eb3f7ca15327f611434c4810a9e76d6d5cfb899409f8509e951aa",
           "size": 1103
         },
         "translations/ru.json": {
-          "url": "mods/rpgtmate@ai-character/1.0.0/translations/ru.json",
+          "url": "mods/rpgtmate@ai-character/1.0.1/translations/ru.json",
           "sha256": "ca33bc31cd9cf452eca46655f04c68f5b484a53b5922fb21e0a17599ae8fc5bf",
           "size": 1757
         },
         "README.md": {
-          "url": "mods/rpgtmate@ai-character/1.0.0/README.md",
+          "url": "mods/rpgtmate@ai-character/1.0.1/README.md",
           "sha256": "07f743eb8894e3ca92ca54e8dc3b98dbb8837a0f93728034548afffed8b7954a",
           "size": 842
         },
         "CHANGELOG.md": {
-          "url": "mods/rpgtmate@ai-character/1.0.0/CHANGELOG.md",
-          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
-          "size": 64
+          "url": "mods/rpgtmate@ai-character/1.0.1/CHANGELOG.md",
+          "sha256": "e1451deed31ee5c9b7c962b998b91f1442d0e19caca66aa685746d500f27f62f",
+          "size": 182
         }
       },
-      "readmeUrl": "mods/rpgtmate@ai-character/1.0.0/README.md",
+      "readmeUrl": "mods/rpgtmate@ai-character/1.0.1/README.md",
       "versions": [
-        "1.0.0"
+        "1.0.1"
       ],
       "releases": {
-        "1.0.0": {
-          "version": "1.0.0",
+        "1.0.1": {
+          "version": "1.0.1",
           "appVersion": ">=2.0.0",
           "sdk": "^3.1.0",
           "files": {
             "CHANGELOG.md": {
-              "url": "mods/rpgtmate@ai-character/1.0.0/CHANGELOG.md",
-              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
-              "size": 64
+              "url": "mods/rpgtmate@ai-character/1.0.1/CHANGELOG.md",
+              "sha256": "e1451deed31ee5c9b7c962b998b91f1442d0e19caca66aa685746d500f27f62f",
+              "size": 182
             },
             "README.md": {
-              "url": "mods/rpgtmate@ai-character/1.0.0/README.md",
+              "url": "mods/rpgtmate@ai-character/1.0.1/README.md",
               "sha256": "07f743eb8894e3ca92ca54e8dc3b98dbb8837a0f93728034548afffed8b7954a",
               "size": 842
             },
             "bundle.mjs": {
-              "url": "mods/rpgtmate@ai-character/1.0.0/bundle.mjs",
-              "sha256": "f480412af8094fe50c1259c4c1689c63d439baad47501aeead847cb252d6ca6a",
-              "size": 28234
+              "url": "mods/rpgtmate@ai-character/1.0.1/bundle.mjs",
+              "sha256": "4ba6a21fb4ab63a903da8ccf943a694239d7ff00ad42abb3caf2b96e87e30b0b",
+              "size": 28338
             },
             "manifest.json": {
-              "url": "mods/rpgtmate@ai-character/1.0.0/manifest.json",
-              "sha256": "a77ffee1a479b4f2ec7f0a15854e7a4f5606f86ea6205b34862cd72ad3d27d1d",
+              "url": "mods/rpgtmate@ai-character/1.0.1/manifest.json",
+              "sha256": "b33c65cc91f7ee705d97e261415b162b6975e36081e31d3cda0969b6d0c8359f",
               "size": 524
             },
             "translations/en.json": {
-              "url": "mods/rpgtmate@ai-character/1.0.0/translations/en.json",
+              "url": "mods/rpgtmate@ai-character/1.0.1/translations/en.json",
               "sha256": "b88f62f9252eb3f7ca15327f611434c4810a9e76d6d5cfb899409f8509e951aa",
               "size": 1103
             },
             "translations/ru.json": {
-              "url": "mods/rpgtmate@ai-character/1.0.0/translations/ru.json",
+              "url": "mods/rpgtmate@ai-character/1.0.1/translations/ru.json",
               "sha256": "ca33bc31cd9cf452eca46655f04c68f5b484a53b5922fb21e0a17599ae8fc5bf",
               "size": 1757
             }
@@ -1200,78 +1200,78 @@
         "ai",
         "multiplayer"
       ],
-      "version": "1.0.0",
-      "latestVersion": "1.0.0",
-      "publishedAt": "2026-12-28T20:14:46.556Z",
+      "version": "1.1.0",
+      "latestVersion": "1.1.0",
+      "publishedAt": "2026-12-29T06:40:52.120Z",
       "files": {
         "bundle.mjs": {
-          "url": "mods/rpgtmate@ai-gm/1.0.0/bundle.mjs",
-          "sha256": "83b1f9c5360a1858a6f39602a016d6cf8148c9f8df9550b5f5d2202966c1e206",
-          "size": 29822
+          "url": "mods/rpgtmate@ai-gm/1.1.0/bundle.mjs",
+          "sha256": "bae29a94482137dd0a2f1527a276e4997065ae9fcebb0f909f6c5f677e25ea8e",
+          "size": 30169
         },
         "manifest.json": {
-          "url": "mods/rpgtmate@ai-gm/1.0.0/manifest.json",
-          "sha256": "832abe6b5e30259b3d7d5add7aa7d9a63ba85d74608b8f18738ed62bd6e655dc",
+          "url": "mods/rpgtmate@ai-gm/1.1.0/manifest.json",
+          "sha256": "caa3f3778306e8da94dfabc7393f4a0991cfb8b08cd2117712df545bf1656757",
           "size": 503
         },
         "translations/en.json": {
-          "url": "mods/rpgtmate@ai-gm/1.0.0/translations/en.json",
+          "url": "mods/rpgtmate@ai-gm/1.1.0/translations/en.json",
           "sha256": "66dc7a9ac15bd348fb466d77e4055b5a73e5bec25913f3447768c8453b7033fd",
           "size": 824
         },
         "translations/ru.json": {
-          "url": "mods/rpgtmate@ai-gm/1.0.0/translations/ru.json",
+          "url": "mods/rpgtmate@ai-gm/1.1.0/translations/ru.json",
           "sha256": "1b4e860d61967ded7eab692c2b2c95e8319b87871d2c69f23ce9f57c38be76ec",
           "size": 1370
         },
         "README.md": {
-          "url": "mods/rpgtmate@ai-gm/1.0.0/README.md",
+          "url": "mods/rpgtmate@ai-gm/1.1.0/README.md",
           "sha256": "8e716c77678dfd65a769fa14ed7ab2e3f7a425e584b3446f5b910aa6a4942f48",
           "size": 847
         },
         "CHANGELOG.md": {
-          "url": "mods/rpgtmate@ai-gm/1.0.0/CHANGELOG.md",
-          "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
-          "size": 64
+          "url": "mods/rpgtmate@ai-gm/1.1.0/CHANGELOG.md",
+          "sha256": "4f2fcd0d6272ee108f0fc31986e443b0933eb5434a4d29406d53954ef18411e0",
+          "size": 162
         }
       },
-      "readmeUrl": "mods/rpgtmate@ai-gm/1.0.0/README.md",
+      "readmeUrl": "mods/rpgtmate@ai-gm/1.1.0/README.md",
       "versions": [
-        "1.0.0"
+        "1.1.0"
       ],
       "releases": {
-        "1.0.0": {
-          "version": "1.0.0",
+        "1.1.0": {
+          "version": "1.1.0",
           "appVersion": ">=2.0.0",
           "sdk": "^3.1.0",
           "files": {
             "CHANGELOG.md": {
-              "url": "mods/rpgtmate@ai-gm/1.0.0/CHANGELOG.md",
-              "sha256": "b64a2f789500404d5ec863bc0f1ec43a0a82def03f609ee3c04a0dddd943658c",
-              "size": 64
+              "url": "mods/rpgtmate@ai-gm/1.1.0/CHANGELOG.md",
+              "sha256": "4f2fcd0d6272ee108f0fc31986e443b0933eb5434a4d29406d53954ef18411e0",
+              "size": 162
             },
             "README.md": {
-              "url": "mods/rpgtmate@ai-gm/1.0.0/README.md",
+              "url": "mods/rpgtmate@ai-gm/1.1.0/README.md",
               "sha256": "8e716c77678dfd65a769fa14ed7ab2e3f7a425e584b3446f5b910aa6a4942f48",
               "size": 847
             },
             "bundle.mjs": {
-              "url": "mods/rpgtmate@ai-gm/1.0.0/bundle.mjs",
-              "sha256": "83b1f9c5360a1858a6f39602a016d6cf8148c9f8df9550b5f5d2202966c1e206",
-              "size": 29822
+              "url": "mods/rpgtmate@ai-gm/1.1.0/bundle.mjs",
+              "sha256": "bae29a94482137dd0a2f1527a276e4997065ae9fcebb0f909f6c5f677e25ea8e",
+              "size": 30169
             },
             "manifest.json": {
-              "url": "mods/rpgtmate@ai-gm/1.0.0/manifest.json",
-              "sha256": "832abe6b5e30259b3d7d5add7aa7d9a63ba85d74608b8f18738ed62bd6e655dc",
+              "url": "mods/rpgtmate@ai-gm/1.1.0/manifest.json",
+              "sha256": "caa3f3778306e8da94dfabc7393f4a0991cfb8b08cd2117712df545bf1656757",
               "size": 503
             },
             "translations/en.json": {
-              "url": "mods/rpgtmate@ai-gm/1.0.0/translations/en.json",
+              "url": "mods/rpgtmate@ai-gm/1.1.0/translations/en.json",
               "sha256": "66dc7a9ac15bd348fb466d77e4055b5a73e5bec25913f3447768c8453b7033fd",
               "size": 824
             },
             "translations/ru.json": {
-              "url": "mods/rpgtmate@ai-gm/1.0.0/translations/ru.json",
+              "url": "mods/rpgtmate@ai-gm/1.1.0/translations/ru.json",
               "sha256": "1b4e860d61967ded7eab692c2b2c95e8319b87871d2c69f23ce9f57c38be76ec",
               "size": 1370
             }

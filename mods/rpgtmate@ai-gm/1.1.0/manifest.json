@@ -1,0 +1,32 @@
+{
+	"appVersion": ">=2.0.0",
+	"author": {
+		"github": "RPGtMate",
+		"name": "RPGtMate"
+	},
+	"capabilities": [
+		"extension"
+	],
+	"dependencies": {
+		"rpgtmate@ai": "^1.0.0",
+		"rpgtmate@multiplayer": "^2.0.0"
+	},
+	"description": {
+		"full": "t.description.full",
+		"short": "t.description.short"
+	},
+	"entry": "bundle.mjs",
+	"id": "rpgtmate@ai-gm",
+	"languages": [
+		"en",
+		"ru"
+	],
+	"loadPriority": 100,
+	"name": "t.name",
+	"sdk": "^3.1.0",
+	"tags": [
+		"ai",
+		"multiplayer"
+	],
+	"version": "1.1.0"
+}
