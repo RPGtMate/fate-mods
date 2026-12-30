@@ -1,0 +1,55 @@
+{
+	"appVersion": ">=2.0.0",
+	"author": {
+		"github": "RPGtMate",
+		"name": "RPGtMate"
+	},
+	"capabilities": [
+		"extension"
+	],
+	"description": {
+		"full": "t.description.full",
+		"short": "t.description.short"
+	},
+	"entry": "bundle.mjs",
+	"id": "rpgtmate@multiplayer",
+	"languages": [
+		"ar",
+		"be",
+		"bn",
+		"cs",
+		"da",
+		"de",
+		"el",
+		"en",
+		"es",
+		"fa",
+		"fi",
+		"fr",
+		"he",
+		"hi",
+		"id",
+		"it",
+		"ja",
+		"ko",
+		"nl",
+		"no",
+		"pl",
+		"pt",
+		"ro",
+		"ru",
+		"sv",
+		"sw",
+		"th",
+		"tr",
+		"uk",
+		"zh"
+	],
+	"loadPriority": 100,
+	"name": "t.tabGame",
+	"sdk": "^3.1.0",
+	"tags": [
+		"multiplayer"
+	],
+	"version": "2.0.3"
+}
