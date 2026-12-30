@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
-import { act, app, ask, bring as bringIn, code, confirm, exitGame, free, hosting, joinAsNew, leaveTable, media, mediaErrors, nick, nickField, online, openFor, panels, prompt, reconnect, refused, rulesField, setNick, shown as onScreen, status, stopRetrying, unsent, view } from '../state'
+import { act, addCharacter, app, ask, bring as bringIn, code, confirm, exitGame, free, hosting, joinAsNew, leaveTable, media, mediaErrors, nick, nickField, online, openFor, panels, prompt, reconnect, refused, rulesField, say, setNick, shown as onScreen, status, stopRetrying, unsent, view } from '../state'
 import { diff } from '../core/doc'
 import { conceptOf, rankOf, stuntsOf, tokensOf } from '../core/sheet'
 import { presetName, withRules } from '../rules'
@@ -26,6 +26,21 @@ const speaker = computed(() => speakers.value.find(c => c.id === as.value))
 // A character that was taken away must not stay chosen; a player without a choice gets the first one.
 watch([speakers, gm], () => { if (!speaker.value) as.value = gm.value ? '' : speakers.value[0]?.id ?? '' }, { immediate: true })
 const skills = useSkills(() => speaker.value?.sheet)
+/** Somebody who has just been added: chosen and opened as soon as the table shows them. */
+const coming = ref<(c: SeenCharacter) => boolean>()
+watch([() => view.value?.characters, coming], () => {
+	const one = coming.value && view.value?.characters.find(coming.value)
+	if (!one) return
+	coming.value = undefined
+	// On the scene tab the new card is in sight, and a GM who adds several NPCs goes on speaking as before.
+	if (tab.value !== 'scene' || one.pc) choose(one)
+})
+function choose(c: SeenCharacter): void {
+	if (speakers.value.includes(c)) as.value = c.id
+	opened.value = c.id
+}
+/** Whose sheets this phone may open while nobody is chosen. */
+const sheets = computed(() => (gm.value ? view.value?.characters ?? [] : speakers.value))
 const onSheet = computed(() => (gm.value && view.value?.characters.find(c => c.id === opened.value)) || speaker.value)
 const lines = computed(() => (view.value?.log ?? []).filter(l => l.channel === tab.value))
 const lastOwn = computed(() => lines.value.findLast(l => l.by === me.value && !l.roll)?.id)
@@ -82,11 +97,24 @@ async function rename() {
 }
 async function addNpc() {
 	const got = await prompt(t('addNpc'), [{ label: t('name'), value: '' }], t('add'))
-	if (got?.[0]?.trim()) void act({ do: 'add-npc', sheet: await withRules(app, view.value!.preset, { name: got[0].trim() }) })
+	if (!got?.[0]?.trim()) return
+	const before = new Set(view.value!.characters.map(c => c.id)), name = got[0].trim()
+	if (await act({ do: 'add-npc', sheet: await withRules(app, view.value!.preset, { name }) })) coming.value = c => !before.has(c.id) && c.name === name && c.owner === view.value!.host
 }
 async function bringOwn() {
 	const got = await prompt(t('bring'), [{ label: t('name'), value: String(free.value[0]!.id), options: free.value.map(one => ({ value: String(one.id), label: one.name || '?' })) }], t('add'))
-	if (got) void bringIn(Number(got[0]))
+	if (got) await seat(Number(got[0]))
+}
+async function seat(id: number) {
+	const uuid = await bringIn(id)
+	if (uuid) coming.value = c => c.id === uuid
+}
+/** A new character of one's own: into the app's list and to this table. */
+async function addOwn() {
+	const got = await prompt(t('newCharacter'), [{ label: t('name'), value: '' }, rulesField(view.value!.preset)], t('create'))
+	if (!got?.[0]?.trim()) return
+	const id = await addCharacter(got[0].trim(), got[1]!).catch(() => say(t('refused_not-saved')))
+	if (id !== undefined) await seat(id)
 }
 async function aspect(old?: { id: string; text: string; invokes: number }) {
 	const got = await prompt(t('sceneAspects'), [{ label: t('text'), value: old?.text ?? '' }, { label: t('invokes'), value: String(old?.invokes ?? 0), options: [0, 1, 2, 3, 4, 5].map(n => ({ value: String(n), label: String(n) })) }])
@@ -142,6 +170,7 @@ const remove = async (c: SeenCharacter) => { if (await confirm(c.name, t('remove
 				<div v-for="l in lines" :key="l.id" class="line" :class="{ quiet: l.to || l.gmOnly }" dir="auto" @click="touch(l)"><b>{{ l.name }}:</b> <span v-if="l.to" class="soft">({{ t('whisper') }} → {{ nickOf(l.to) }}) </span><span v-if="l.gmOnly">👁 </span><Dice v-if="l.roll" :roll="l.roll" /><template v-else>{{ l.text }}</template><div v-if="mayChange(l)"><button class="chip" data-id="change" @click.stop="changing = l.id">✎ {{ t('changeRoll') }}</button></div></div>
 			</main>
 			<div v-if="!gm && !speakers.length && free.length" style="padding: 0 8px 8px"><button class="main" style="width: 100%" data-id="bring-first" @click="bringOwn">{{ t('bring') }}</button></div>
+			<div v-else-if="!gm && !speakers.length" style="padding: 0 8px 8px"><button class="main" style="width: 100%" data-id="new-first" @click="addOwn">＋ {{ t('newCharacter') }}</button></div>
 			<div v-if="view.devices.length > 1" style="padding: 0 8px"><select v-model="to" data-id="to" :aria-label="t('to')"><option value="">{{ t('to') }}: {{ t('everybody') }}</option><option v-for="d in view.devices.filter(d => d.id !== me)" :key="d.id" :value="d.id">{{ t('whisper') }} → {{ d.nick }}</option></select></div>
 			<form class="bar" @submit.prevent="send"><input v-model="text" data-id="text" :placeholder="t('message')" maxlength="500" /><button :aria-label="t('send')" data-id="send">➤</button><button v-if="tab === 'ic'" type="button" class="main" :aria-label="t('dice')" data-id="dice" :disabled="!gm && !speaker" @click="rolling = ''">🎲</button></form>
 		</template>
@@ -157,7 +186,7 @@ const remove = async (c: SeenCharacter) => { if (await confirm(c.name, t('remove
 				<div v-for="a in view.aspects" :key="a.id" class="row"><button v-if="gm" class="bare" @click="aspect(a)">{{ a.text }}</button><span v-else class="grow">{{ a.text }}</span><span v-if="a.invokes" :aria-label="t('invokes')">◆{{ a.invokes }}</span><button v-if="gm" class="icon" :aria-label="t('remove')" @click="act({ do: 'remove-aspect', id: a.id })">✕</button></div>
 			</section>
 			<component :is="panel" v-for="(panel, i) in gm ? panels : []" :key="i" />
-			<div class="row wrap"><button v-if="gm" data-id="add-npc" @click="addNpc">＋ {{ t('addNpc') }}</button><button v-if="free.length" data-id="bring" @click="bringOwn">{{ t('bring') }}</button></div>
+			<div class="row wrap"><button v-if="gm" data-id="add-npc" @click="addNpc">＋ {{ t('addNpc') }}</button><button data-id="new-own" @click="addOwn">＋ {{ t('newCharacter') }}</button><button v-if="free.length" data-id="bring" @click="bringOwn">{{ t('bring') }}</button></div>
 			<section v-for="c in view.characters" :key="c.id" class="card" data-id="on-scene" :style="{ opacity: c.out ? 0.55 : 1 }">
 				<div class="row"><div class="grow"><b>{{ c.name }}</b><span v-if="c.count > 1"> ×{{ c.count }}</span><span v-if="c.hidden"> 👁</span><br /><span class="soft">{{ c.pc ? nickOf(c.controller) : t(c.side) }}{{ c.concept ? ` · ${c.concept}` : '' }}{{ c.acted ? ` · ${t('acted')}` : '' }}{{ c.out ? ` · ${t('out')}` : '' }}</span></div>
 					<button v-if="gm" @click="open(c)">{{ t('sheet') }}</button></div>
@@ -192,9 +221,12 @@ const remove = async (c: SeenCharacter) => { if (await confirm(c.name, t('remove
 	<div v-if="view && tab === 'sheet'" class="tm-sheet">
 		<div class="tm tm-line">
 			<button v-if="onSheet?.sheet && mayChangeRules(onSheet)" data-id="sheet-rules" @click="sheetRules(onSheet)">{{ t('rules') }}</button>
-			<button v-if="free.length" @click="bringOwn">{{ t('bring') }}</button>
-			<p v-if="!onSheet?.sheet" class="soft">{{ t('nobody') }}</p>
+			<button data-id="sheet-new" @click="addOwn">＋ {{ t('newCharacter') }}</button>
+			<button v-if="gm" data-id="sheet-npc" @click="addNpc">＋ {{ t('addNpc') }}</button>
+			<button v-if="free.length" data-id="sheet-bring" @click="bringOwn">{{ t('bring') }}</button>
+			<p v-if="!onSheet?.sheet && !sheets.length" class="soft">{{ t('nobody') }}</p>
 		</div>
+		<div v-if="!onSheet?.sheet" class="tm" data-id="sheet-list" style="padding: 0 12px"><button v-for="c in sheets" :key="c.id" style="width: 100%; margin-bottom: 8px; text-align: start" @click="choose(c)"><b>{{ c.name }}</b><span class="soft"> · {{ c.pc ? nickOf(c.controller) : t(c.side) }}</span></button></div>
 		<TableSheet v-if="onSheet?.sheet" :id="onSheet.id" :key="onSheet.id" />
 	</div>
 	<div class="tm">

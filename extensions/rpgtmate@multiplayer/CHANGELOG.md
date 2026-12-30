@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.3
+
+- A character that was just added is chosen and its sheet opens. Before, the Sheet tab went on saying "No character".
+- The Sheet tab always has "New character", for the GM "New NPC" too, and lists everybody while nobody is chosen.
+- A player without characters can make one right in the game.
+
 ## 2.0.2
 
 - Cancel and the 30-second limit now really hang up: a late answer no longer opens the game by itself.

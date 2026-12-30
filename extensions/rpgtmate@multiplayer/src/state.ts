@@ -113,9 +113,10 @@ export const nickField = (): Field => ({ label: t('nick'), hint: t('nickHint'), 
 export const rulesField = (value = 'core', hint?: string): Field => ({ label: t('rules'), value, hint, options: presets(app).map(id => ({ value: id, label: presetName(id) })) })
 
 /** A new character in the app's own list, by one of the rule sets. */
-export async function addCharacter(name: string, rules: string): Promise<void> {
-	await app.characters.add({ ...(await withRules(app, rules, { name })), avatar: '' } as unknown as Omit<Character, 'id'>)
+export async function addCharacter(name: string, rules: string): Promise<number> {
+	const { id } = await app.characters.add({ ...(await withRules(app, rules, { name })), avatar: '' } as unknown as Omit<Character, 'id'>)
 	say(`✓ ${name}`)
+	return id
 }
 
 /* ---- the open table ---- */
@@ -156,9 +157,11 @@ const withOwn = () => new Own(shelf(), links, () => write({ links }), { view: ()
 	const name = view.value?.characters.find(c => c.id === uuid)?.name ?? ''
 	return (await ask(t('askBoth', name), [{ id: 'game', label: t('keepGame') }, { id: 'mine', label: t('keepMine') }])).button === 'mine' ? 'mine' : 'game'
 }, closing)
-export async function bring(id: number): Promise<void> {
+/** Its name at the table, once it is there. */
+export async function bring(id: number): Promise<string | undefined> {
 	const answer = await own?.bring(id)
 	if (answer && answer !== 'left') say(why('refused', answer))
+	return answer ? undefined : Object.keys(links).find(uuid => links[uuid]!.id === id)
 }
 
 function look(next: View): void {
