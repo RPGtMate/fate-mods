@@ -16,6 +16,8 @@ export class Nearby implements Transport {
 	#codes = new Map<string, string>()
 	#up = new Set<string>()
 	#busy = new Set<string>()
+	/** We hung up; the plugin will still tell us so. */
+	#dropped = new Set<string>()
 	#on = new Map<Medium, { name: string; visible: boolean }>()
 	#text: ((peer: string, text: string) => void)[] = []
 	#peer: ((peer: string, up: boolean) => void)[] = []
@@ -45,7 +47,14 @@ export class Nearby implements Transport {
 		void phones()?.connect({ medium, id }).catch(() => this.#busy.delete(peer))
 	}
 	send(peer: string, text: string): void {
-		void phones()?.send({ ...placeOf(peer), text: JSON.stringify({ channel: CHANNEL, data: text }) }).catch(() => {})
+		void phones()?.send({ ...placeOf(peer), text: JSON.stringify({ channel: CHANNEL, data: text }) }).catch(() => this.drop(peer))
+	}
+	drop(peer: string): void {
+		if (!this.#up.delete(peer)) return
+		this.#codes.delete(peer)
+		this.#dropped.add(peer)
+		void phones()?.disconnect(placeOf(peer)).catch(() => {})
+		for (const f of this.#peer) f(peer, false)
 	}
 	onText(handler: (peer: string, text: string) => void): void { this.#text.push(handler) }
 	onPeer(handler: (peer: string, up: boolean) => void): void { this.#peer.push(handler) }
@@ -104,10 +113,12 @@ export class Nearby implements Transport {
 				break
 			case 'connected':
 				this.#busy.delete(peer)
+				this.#dropped.delete(peer)
 				this.#up.add(peer)
 				for (const f of this.#peer) f(peer, true)
 				break
 			case 'disconnected':
+				if (this.#dropped.delete(peer)) break
 				this.#busy.delete(peer)
 				this.#codes.delete(peer)
 				if (this.#up.delete(peer)) for (const f of this.#peer) f(peer, false)

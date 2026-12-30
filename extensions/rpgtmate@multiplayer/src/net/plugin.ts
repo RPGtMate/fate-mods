@@ -10,6 +10,7 @@ type Phones = {
 	stop(options: { medium: Medium }): Promise<void>
 	connect(options: At): Promise<void>
 	accept(options: At): Promise<void>
+	disconnect(options: At): Promise<void>
 	send(options: At & { text: string }): Promise<void>
 	addListener(event: 'event', listener: (event: PhoneEvent) => void): Promise<unknown>
 }

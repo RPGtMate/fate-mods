@@ -37,6 +37,10 @@ export class Client {
 	#frames = new Frames()
 	#host: string | undefined
 	#hello: { game: string; nonce: string } | undefined
+	/** We have answered the host as far as we must, so its views count. */
+	#proved = false
+	/** It turned us away, or we it, and the line is still open. */
+	#away: string | undefined
 	/** The first view of a connection counts even if its number is lower: the GM may have gone back to a saved copy. */
 	#fresh = true
 	#queue: Waiting[]
@@ -52,6 +56,7 @@ export class Client {
 		this.#queue = unsent.map(one => ({ ...one, done: () => {} }))
 		transport.onPeer(peer => {
 			this.#frames.forget(peer)
+			if (peer === this.#away) this.#away = undefined
 			if (peer === this.#host) this.#lostHost()
 		})
 		transport.onText((peer, part) => { if (this.status !== 'left') void this.#take(peer, this.#frames.join(peer, part)) })
@@ -82,23 +87,46 @@ export class Client {
 	exit(): void {
 		if (this.status === 'left') return
 		this.#stop('left')
-		this.#host = this.view = undefined
+		this.view = undefined
 		for (const one of this.#queue.splice(0)) one.done('left')
+	}
+	/** The table is closed, the seat stays: nothing more is told or sent, and what was not confirmed stays kept. */
+	close(): void {
+		clearTimeout(this.#timer)
+		this.status = 'left'
+		this.#host = this.#hello = undefined
+		for (const one of this.#queue.splice(0)) one.done('left')
+	}
+	/** Somebody was chosen to connect to. The one before, or an open line where we were turned away, must not be in the way. */
+	turnTo(peer: string): void {
+		if (this.#host !== peer) this.#hangUp()
+		else if (this.#away) this.transport.drop(this.#away)
 	}
 
 	#lostHost(): void {
 		this.#host = this.#hello = this.#done = undefined
+		this.#proved = false
 		if (this.status === 'joined') this.#retrying()
 	}
+	#hangUp(): void {
+		const lines = [this.#host, this.#away]
+		this.#host = this.#hello = this.#done = this.#away = undefined
+		this.#proved = false
+		for (const peer of lines) if (peer) this.transport.drop(peer)
+	}
 	#retrying(): void {
+		this.#hangUp()
+		clearTimeout(this.#timer)
 		this.transport.seek(true)
 		this.#timer = setTimeout(() => this.#stop('lost'), RETRY_MS)
 		this.#set('retrying')
 	}
-	#stop(status: 'lost' | 'left'): void {
+	#stop(status: 'lost' | 'left', why?: Refused): void {
 		clearTimeout(this.#timer)
 		this.transport.seek(false)
-		this.#set(status)
+		// An answer that comes too late must not open the table again.
+		this.#hangUp()
+		this.#set(status, why)
 	}
 	#set(status: Status, why?: Refused): void {
 		this.status = status
@@ -107,9 +135,14 @@ export class Client {
 	async #take(peer: string, raw: unknown): Promise<void> {
 		if (!isRaw(raw)) return
 		if (raw.is === 'offer' && typeof raw.game === 'string') {
-			if (this.#host || (this.#game !== undefined && this.#game !== raw.game)) return
-			if (raw.v !== PROTOCOL) return this.options.onStatus(this.status, 'version')
+			if (this.#host) return
+			// The person was told that it is lost, and chooses.
+			if (this.status === 'lost') return this.transport.drop(peer)
+			// Somebody else's game under the same name: hang up, so that the right one can be tried.
+			if (this.#game !== undefined && this.#game !== raw.game) return this.transport.drop(peer)
 			this.#host = peer
+			this.#proved = false
+			if (raw.v !== PROTOCOL) return this.#turnAway('version')
 			this.#fresh = true
 			this.#half = this.#done = undefined
 			this.#sheets.clear()
@@ -125,13 +158,17 @@ export class Client {
 				if (this.#hello !== hello) return
 				if (used) return this.#turnAway('forgotten')
 				this.options.onCode?.(this.transport.code(peer))
+				this.#proved = true
 				return this.#send({ is: 'join', secret, nick })
 			}
 			const nonces = [hello.nonce, String(raw.nonce), this.transport.code(peer)]
 			const right = raw.proof === (await proof(secret, 'host', hello.game, device, nonces)), mine = await proof(secret, 'phone', hello.game, device, nonces)
 			if (this.#hello !== hello) return
-			return right ? this.#send({ is: 'prove', proof: mine }) : this.#turnAway('false-host')
+			if (!right) return this.#turnAway('false-host')
+			this.#proved = true
+			return this.#send({ is: 'prove', proof: mine })
 		}
+		if (!this.#proved) return
 		if (raw.is === 'view') this.#gather(raw.view as View)
 		if (raw.is === 'result' && this.#queue[0]?.id === raw.id) {
 			if (raw.why) return this.#finish(raw.why as Refusal)
@@ -160,7 +197,11 @@ export class Client {
 		this.#see({ ...this.#half, characters })
 	}
 	#turnAway(why: Refused): void {
+		// Trying again by itself would only ask the GM again; and who sat at the table must see that it is over.
+		if (this.status === 'joined' || (this.status === 'retrying' && why === 'declined')) return this.#stop('lost', why)
+		this.#away = this.#host
 		this.#host = this.#hello = undefined
+		this.#proved = false
 		this.options.onStatus(this.status, why)
 	}
 	#see(view: View): void {

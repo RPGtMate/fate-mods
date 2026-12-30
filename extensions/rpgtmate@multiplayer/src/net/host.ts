@@ -67,7 +67,11 @@ export class Host {
 		this.game = game
 		for (const [peer, device] of this.#who) {
 			if (game.devices.some(d => d.id === device)) this.#show(peer, device)
-			else this.#who.delete(peer)
+			else {
+				// Its place went to another phone.
+				this.#who.delete(peer)
+				this.#send(peer, { is: 'refuse', why: 'forgotten' })
+			}
 		}
 		this.changed()
 		return true
@@ -98,7 +102,7 @@ export class Host {
 		const greeting = this.#greetings.get(peer), known = (id: string) => this.game.devices.find(d => d.id === id && id !== this.game.host)
 		const enter = async (secret: string, nick: string): Promise<void> => {
 			if (!greeting || this.#greetings.get(peer) !== greeting) return
-			const answer = admit(this.game, { id: greeting.device, secret, nick })
+			const answer = admit(this.game, { id: greeting.device, secret, nick }, this.game.devices.some(d => !this.online(d.id)))
 			if ('refused' in answer) return refuse(answer.refused)
 			if (answer.game !== this.game && !(await this.#keep(answer.game))) return refuse('not-saved')
 			if (this.#greetings.get(peer) !== greeting) return
@@ -121,7 +125,11 @@ export class Host {
 		if (raw.is === 'join' && greeting) {
 			const secret = text(raw.secret, 128), nick = text(raw.nick, 40)
 			// The table does not stand still while the GM looks at the code.
-			void this.confirm(nick, this.transport!.code(peer)).then(yes => this.#inLine(() => (yes ? enter(secret, nick) : Promise.resolve(refuse('declined')))))
+			void this.confirm(nick, this.transport!.code(peer)).then(yes => this.#inLine(async () => {
+				// The phone may have hung up and called again meanwhile: that is a new question.
+				if (this.#greetings.get(peer) !== greeting) return
+				return yes ? enter(secret, nick) : refuse('declined')
+			}))
 			return
 		}
 		if (raw.is === 'prove' && greeting) {

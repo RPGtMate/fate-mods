@@ -14,7 +14,7 @@ import { presetName, presets, skillsOf, withRules } from './rules'
 import { funnyName, label, t, why } from './text'
 
 /** A game of somebody else in which this phone sits. After Exit it stays only for its key, so that coming back works. */
-export type Seat = { id: string; name: string; medium: Medium; key: GameKey; unsent: Unsent[]; left: boolean }
+export type Seat = { id: string; name: string; medium: Medium; address?: string; key: GameKey; unsent: Unsent[]; left: boolean }
 
 // Big things are replaced, never changed in place, and stay plain objects: the database cannot store Vue's wrappers.
 export const games = shallowRef<Game[]>([])
@@ -131,6 +131,8 @@ export const mediaErrors = ref<Partial<Record<Medium, string>>>({})
 export const hosting = ref(false)
 export const refused = ref<Refused>()
 let host: Host | undefined, client: Client | undefined, air: Nearby | undefined, own: Own | undefined
+/** The table before this one, still writing down what it had got. */
+let closing: Promise<unknown> = Promise.resolve()
 export const unsent = () => client?.unsent.length ?? 0
 
 export async function send(command: Command): Promise<Refusal | 'left' | undefined> { return host ? host.act(command) : client ? client.act(command) : 'left' }
@@ -153,7 +155,7 @@ const shelf = (): Shelf => ({
 const withOwn = () => new Own(shelf(), links, () => write({ links }), { view: () => view.value, act: send }, async uuid => {
 	const name = view.value?.characters.find(c => c.id === uuid)?.name ?? ''
 	return (await ask(t('askBoth', name), [{ id: 'game', label: t('keepGame') }, { id: 'mine', label: t('keepMine') }])).button === 'mine' ? 'mine' : 'game'
-})
+}, closing)
 export async function bring(id: number): Promise<void> {
 	const answer = await own?.bring(id)
 	if (answer && answer !== 'left') say(why('refused', answer))
@@ -234,13 +236,14 @@ export function connect(medium: Medium, id: string, name: string): void {
 	refused.value = undefined
 	code.value = t('connecting')
 	if (!client) sit(medium)
+	client!.turnTo(`${medium}:${id}`)
 	air.connect(medium, id)
 }
 /** Back into a game where this phone already sits. */
 export function openSeat(id: string): void {
 	const seat = seats.value.find(s => s.id === id)
 	if (!seat) return
-	air = nearby({ medium: seat.medium, name: seat.name })
+	air = nearby({ medium: seat.medium, name: seat.name, address: seat.address })
 	view.value = undefined
 	page.value = 'table'
 	sit(seat.medium, seat)
@@ -259,11 +262,11 @@ function sit(medium: Medium, seat?: Seat): void {
 		key: async id => {
 			const old = known(id)
 			if (old) return old.key
-			const fresh: Seat = { id, name: air?.home?.name ?? '', medium, key: { secret: crypto.randomUUID() + crypto.randomUUID(), used: false }, unsent: [], left: true }
+			const fresh: Seat = { id, name: air?.home?.name ?? '', medium, address: air?.home?.address, key: { secret: crypto.randomUUID() + crypto.randomUUID(), used: false }, unsent: [], left: true }
 			await setSeat(fresh)
 			return fresh.key
 		},
-		onKeyUsed: id => kept(setSeat({ ...known(id)!, medium, left: false, key: { ...known(id)!.key, used: true } })),
+		onKeyUsed: id => kept(setSeat({ ...known(id)!, medium, address: air?.home?.address ?? known(id)!.address, left: false, key: { ...known(id)!.key, used: true } })),
 		// After the app was killed only sheet changes of lent characters are sent again: an old joke or roll would come out of nowhere, and own characters are compared anyway.
 		onUnsent: all => {
 			const old = known(client?.view?.id ?? seat?.id ?? '')
@@ -302,7 +305,8 @@ export async function joinAsNew(): Promise<void> {
 /** Closes the table; the seat or the game stays on the phone. */
 export async function leaveTable(next: 'home' | 'join' = 'home'): Promise<void> {
 	const old = air
-	own?.close()
+	closing = own?.close() ?? closing
+	client?.close()
 	host = client = air = own = undefined
 	view.value = undefined
 	found.value = []

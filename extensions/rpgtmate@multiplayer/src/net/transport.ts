@@ -6,6 +6,8 @@ export interface Transport {
 	onPeer(handler: (peer: string, up: boolean) => void): void
 	/** Try to bring a lost phone back. */
 	seek(on: boolean): void
+	/** Hang up. The handlers of `onPeer` hear of it at once. */
+	drop(peer: string): void
 	/** Four digits that both phones show for this connection. They differ if somebody sits in between. */
 	code(peer: string): string
 }

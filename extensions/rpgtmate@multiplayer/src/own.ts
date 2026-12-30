@@ -22,21 +22,30 @@ export class Own {
 	#line: Promise<unknown> = Promise.resolve()
 	#asked = new Set<string>()
 	#closed = false
+	/** What the table looked like when it was closed. */
+	#last: View | undefined
 
 	/** `ask`: both sides changed the same thing, so the person must choose. */
-	constructor(private readonly shelf: Shelf, private readonly links: Links, private readonly keep: () => Promise<void>, private readonly table: Table, private readonly ask: (uuid: string) => Promise<'mine' | 'game'>) {}
+	constructor(private readonly shelf: Shelf, private readonly links: Links, private readonly keep: () => Promise<void>, private readonly table: Table, private readonly ask: (uuid: string) => Promise<'mine' | 'game'>, after: Promise<unknown> = Promise.resolve()) { this.#line = after.catch(() => undefined) }
 
-	close(): void { this.#closed = true }
+	/** Nothing new is taken up, but what has already arrived is still written into the app's list. Done when that is done; the next table waits for it (`after`). */
+	close(): Promise<unknown> {
+		if (!this.#closed) this.#last = this.table.view()
+		this.#closed = true
+		return this.#line
+	}
+	#view(): View | undefined { return this.#closed ? this.#last : this.table.view() }
+	#act(command: Command): Promise<Refusal | 'left' | undefined> { return this.#closed ? Promise.resolve('left') : this.table.act(command) }
 	/** After every view, and when the app saved the character with this number. */
 	sync(id?: number): Promise<void> {
 		return this.#inLine(async () => {
-			const view = this.table.view()
+			const view = this.#view()
 			for (const c of view?.characters ?? []) if (c.owner === view!.me && c.sheet && (id === undefined || this.links[c.id]?.id === id)) await this.#one(c.id)
 		})
 	}
 	async bring(id: number): Promise<Refusal | 'left' | undefined> {
 		return this.#inLine(async () => {
-			const character = await this.shelf.get(id), view = this.table.view()
+			const character = await this.shelf.get(id), view = this.#view()
 			if (!character || !view) return undefined
 			const uuid = Object.keys(this.links).find(key => this.links[key]!.id === id) ?? crypto.randomUUID()
 			this.links[uuid] ??= { id, agreed: {} }
@@ -46,7 +55,8 @@ export class Own {
 	}
 
 	#inLine<T>(work: () => Promise<T>): Promise<T | undefined> {
-		const mine = this.#line.then(() => (this.#closed ? undefined : work()))
+		if (this.#closed) return Promise.resolve(undefined)
+		const mine = this.#line.then(work)
 		this.#line = mine.catch(e => console.error('[table] an own character was not kept in step', e))
 		return mine
 	}
@@ -55,14 +65,14 @@ export class Own {
 		await this.keep()
 	}
 	/** The app's version in place of the game's. */
-	async #give(uuid: string, game: string, sheet: Doc): Promise<Refusal | 'left' | undefined> {
-		const why = await this.table.act({ do: 'bring', id: uuid, sheet })
+	async #give(uuid: string, game: string, sheet: Doc, over?: number): Promise<Refusal | 'left' | undefined> {
+		const why = await this.#act({ do: 'bring', id: uuid, sheet, over })
 		if (!why) await this.#agree(uuid, game, sheet)
 		return why
 	}
 	async #one(uuid: string): Promise<void> {
-		for (let round = 0; round < ROUNDS && !this.#closed; round++) {
-			const view = this.table.view(), there = view?.characters.find(c => c.id === uuid && c.owner === view.me)?.sheet
+		for (let round = 0; round < ROUNDS; round++) {
+			const view = this.#view(), there = view?.characters.find(c => c.id === uuid && c.owner === view.me)?.sheet
 			if (!view || !there) return
 			const link = this.links[uuid]
 			if (!link) {
@@ -81,7 +91,7 @@ export class Own {
 			}
 			const met = base && meet(base, here, there)
 			if (!met) {
-				if (this.#asked.has(uuid)) return
+				if (this.#closed || this.#asked.has(uuid)) return
 				this.#asked.add(uuid)
 				// The answer may take minutes; meanwhile the others go on.
 				void this.ask(uuid).then(side => {
@@ -91,10 +101,10 @@ export class Own {
 				return
 			}
 			if (met.out.length) {
-				const why = await this.table.act({ do: 'edit', id: uuid, ops: met.out })
+				const why = await this.#act({ do: 'edit', id: uuid, ops: met.out })
 				if (why && why !== 'changed') return
 				// The game now has all of `here`. What the person did meanwhile, also taking it back, is a change since then.
-				if (!why && !this.#closed) await this.#agree(uuid, view.id, here)
+				if (!why) await this.#agree(uuid, view.id, here)
 				continue
 			}
 			await this.#take(link.id, base, there)
@@ -105,22 +115,21 @@ export class Own {
 	/** What was typed since the comparison is not lost: then nothing is written, and the next round sees it. */
 	#take(id: number, base: Doc, there: Doc): Promise<unknown> {
 		return this.shelf.change(id, character => {
-			if (this.#closed) return
 			const here = docOf(character), met = meet(base, here, there)
 			if (met && !met.out.length) patch(character, diff(here, there))
 		})
 	}
 	/** `mine`, `theirs`: what the person chose between. If the side that is given up has changed since, the choice is not valid for it. */
 	async #choose(uuid: string, side: 'mine' | 'game', mine: Doc, theirs: Doc): Promise<void> {
-		const view = this.table.view(), link = this.links[uuid], there = view?.characters.find(c => c.id === uuid && c.owner === view.me)?.sheet
+		const view = this.#view(), link = this.links[uuid], seen = view?.characters.find(c => c.id === uuid && c.owner === view.me), there = seen?.sheet
 		const character = link && (await this.shelf.get(link.id))
 		if (!view || !there || !character) return
 		if (side === 'mine') {
-			if (print(there) === print(theirs) && (await this.#give(uuid, view.id, docOf(character)))) return
+			if (print(there) === print(theirs) && (await this.#give(uuid, view.id, docOf(character), seen!.sheetRev))) return
 		} else {
 			let written = false
 			await this.shelf.change(link.id, one => {
-				if (this.#closed || print(docOf(one)) !== print(mine)) return
+				if (print(docOf(one)) !== print(mine)) return
 				written = patch(one, diff(docOf(one), there))
 			})
 			if (written) await this.#agree(uuid, view.id, there)

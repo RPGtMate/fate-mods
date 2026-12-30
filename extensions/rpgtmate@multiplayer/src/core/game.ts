@@ -30,7 +30,8 @@ export type Command =
 	| ({ do: 'change-roll'; line: string } & ChangeAsk)
 	/** The GM's phone only: other rules for the next NPCs. */
 	| { do: 'preset'; preset: string }
-	| { do: 'bring'; id: string; sheet: Doc }
+	/** `over`: the `sheetRev` it was compared with; if the sheet has changed since, it is not replaced. */
+	| { do: 'bring'; id: string; sheet: Doc; over?: number }
 	| { do: 'add-npc'; sheet: Doc }
 	| { do: 'character'; id: string; edit: CharacterEdit }
 	| { do: 'assign'; id: string; device: string }
@@ -59,12 +60,12 @@ export function newGame(name: string, preset: string, host: { id: string; nick: 
 }
 export const isGm = (game: Game, device: string) => device === game.host || game.devices.some(d => d.id === device && d.coGm)
 
-/** A phone joins, or comes back and proves with its secret that it is the same one. */
-export function admit(game: Game, who: { id: string; secret: string; nick: string }): { game: Game } | { refused: 'identity' | 'full' } {
+/** A phone joins, or comes back and proves with its secret that it is the same one. `spare`: somebody is away, so one more may come in to take over a lost phone. */
+export function admit(game: Game, who: { id: string; secret: string; nick: string }, spare = false): { game: Game } | { refused: 'identity' | 'full' } {
 	if (!who.id || !who.secret || who.id === game.host) return { refused: 'identity' }
 	const known = game.devices.find(d => d.id === who.id)
 	if (known) return known.secret === who.secret ? { game } : { refused: 'identity' }
-	if (game.devices.length >= DEVICES_MAX) return { refused: 'full' }
+	if (game.devices.length >= DEVICES_MAX + (spare ? 1 : 0)) return { refused: 'full' }
 	return { game: { ...game, rev: game.rev + 1, devices: [...game.devices, { id: who.id, secret: who.secret, nick: who.nick.trim().slice(0, 40) || '?', coGm: false }] } }
 }
 
@@ -164,6 +165,7 @@ function run(game: Game, by: string, c: Command, world: World): void {
 			const old = game.characters.find(x => x.id === c.id)
 			if (old) {
 				need(old.owner === by)
+				if (c.over !== undefined && c.over !== old.sheetRev) throw new No('changed')
 				old.sheet = c.sheet
 				wrote(old)
 				break
@@ -315,7 +317,7 @@ export function readCommand(raw: unknown): Command | undefined {
 			const sheet = readDoc(raw.sheet)
 			if (!sheet) return undefined
 			if (raw.do === 'add-npc') return { do: 'add-npc', sheet }
-			return id(raw.id) ? { do: 'bring', id: id(raw.id), sheet } : undefined
+			return id(raw.id) ? { do: 'bring', id: id(raw.id), sheet, ...(typeof raw.over === 'number' ? { over: raw.over } : {}) } : undefined
 		}
 		case 'edit': {
 			const ops = readOps(raw.ops)
